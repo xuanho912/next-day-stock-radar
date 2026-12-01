@@ -1,6 +1,6 @@
 {
   "version": "radar_agency_review_v1",
-  "generated_at": "2026-12-01T12:02:08.123182+00:00",
+  "generated_at": "2026-12-01T17:53:57.122728+00:00",
   "source_framework": "msitarzewski/agency-agents",
   "source_method": "specialist_agents_quality_gates_evidence_review",
   "overall_decision": "观察",
@@ -11,13 +11,13 @@
     "top5_count": 3,
     "strong_edge_count": 0,
     "moderate_edge_count": 3,
-    "avg_top5_elasticity_score": 40.17,
-    "avg_top5_confluence_score": 75.17,
-    "avg_top5_expectation_gap_score": 66.34,
-    "avg_top5_payoff_quality_score": 61.54,
-    "avg_top5_execution_quality_score": 61.02,
-    "avg_top5_risk_score": 2.67,
-    "min_top5_confluence_score": 71.61,
+    "avg_top5_elasticity_score": 44.48,
+    "avg_top5_confluence_score": 72.4,
+    "avg_top5_expectation_gap_score": 64.38,
+    "avg_top5_payoff_quality_score": 58.27,
+    "avg_top5_execution_quality_score": 57.87,
+    "avg_top5_risk_score": 5.5,
+    "min_top5_confluence_score": 68.0,
     "min_top5_expectation_gap_score": 58.0,
     "top_sector": "Nuclear / Power",
     "top_sector_count": 1,
@@ -56,7 +56,7 @@
       "agent_name": "预期差代理",
       "status": "warn",
       "conclusion": "验证催化、成交和价格是否真的形成超预期，而不是只靠热度。",
-      "evidence": "avg_top5_gap=66.34; min_top5_gap=58.0; confirmed_signal_count=3",
+      "evidence": "avg_top5_gap=64.38; min_top5_gap=58.0; confirmed_signal_count=3",
       "warnings": [
         "Top 5 平均预期差尚可，但最低预期差偏弱。"
       ]
@@ -65,7 +65,7 @@
       "agent_name": "执行质量代理",
       "status": "pass",
       "conclusion": "检查触发价、失效价、赔率质量和流动性是否可执行。",
-      "evidence": "avg_payoff=61.54; avg_execution=61.02; avg_risk=2.67",
+      "evidence": "avg_payoff=58.27; avg_execution=57.87; avg_risk=5.5",
       "warnings": []
     },
     {
@@ -120,7 +120,7 @@
       "ticker": "CEG",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 77.47; 预期差 58; 赔率 60.89; 风险 0; 闸门 不具备高置信优势; 信号 confirmed",
+      "key_check": "共振 77.49; 预期差 58; 赔率 61.39; 风险 0; 闸门 不具备高置信优势; 信号 confirmed",
       "trigger": 242.8087,
       "invalidation": 230.53,
       "warnings": [
@@ -131,14 +131,13 @@
     },
     {
       "rank": 2,
-      "ticker": "ADBE",
+      "ticker": "LLY",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 76.42; 预期差 65.31; 赔率 62.11; 风险 8.0; 闸门 不具备高置信优势; 信号 confirmed",
-      "trigger": 229.0856,
-      "invalidation": 216.95,
+      "key_check": "共振 71.7; 预期差 77.14; 赔率 62.17; 风险 0; 闸门 不具备高置信优势; 信号 confirmed",
+      "trigger": 1409.1025,
+      "invalidation": 1333.22,
       "warnings": [
-        "风险标记：weak_close_distribution_risk",
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
         "精准闸门未通过"
@@ -146,12 +145,12 @@
     },
     {
       "rank": 3,
-      "ticker": "LLY",
+      "ticker": "ORCL",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 71.61; 预期差 75.7; 赔率 61.61; 风险 0; 闸门 不具备高置信优势; 信号 confirmed",
-      "trigger": 1409.1025,
-      "invalidation": 1333.22,
+      "key_check": "共振 68; 预期差 58; 赔率 51.24; 风险 16.5; 闸门 不具备高置信优势; 信号 confirmed",
+      "trigger": 112.1011,
+      "invalidation": 99.34,
       "warnings": [
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
