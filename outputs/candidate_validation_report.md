@@ -1,8 +1,8 @@
 # 候选验证报告
 
 - validation_status: `early_evidence`
-- pending_forecasts: `27`
-- completed_next_day_forecasts: `2466`
-- top5_hit_rate: `0.078998`
-- avg_trigger_condition_return: `0.033623`
-- avg_max_drawdown: `-0.008222`
+- pending_forecasts: `20`
+- completed_next_day_forecasts: `2493`
+- top5_hit_rate: `0.078095`
+- avg_trigger_condition_return: `0.033344`
+- avg_max_drawdown: `-0.008375`
