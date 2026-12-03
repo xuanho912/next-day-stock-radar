@@ -1,6 +1,6 @@
 {
   "version": "radar_agency_review_v1",
-  "generated_at": "2026-12-02T23:08:31.376099+00:00",
+  "generated_at": "2026-12-03T15:41:57.510042+00:00",
   "source_framework": "msitarzewski/agency-agents",
   "source_method": "specialist_agents_quality_gates_evidence_review",
   "overall_decision": "观察",
@@ -11,16 +11,16 @@
     "top5_count": 3,
     "strong_edge_count": 0,
     "moderate_edge_count": 3,
-    "avg_top5_elasticity_score": 31.11,
-    "avg_top5_confluence_score": 69.23,
-    "avg_top5_expectation_gap_score": 61.6,
-    "avg_top5_payoff_quality_score": 52.61,
-    "avg_top5_execution_quality_score": 57.46,
-    "avg_top5_risk_score": 10.0,
-    "min_top5_confluence_score": 67.0,
-    "min_top5_expectation_gap_score": 50.88,
-    "top_sector": "Cloud Software",
-    "top_sector_count": 2,
+    "avg_top5_elasticity_score": 39.85,
+    "avg_top5_confluence_score": 68.0,
+    "avg_top5_expectation_gap_score": 58.0,
+    "avg_top5_payoff_quality_score": 54.43,
+    "avg_top5_execution_quality_score": 69.54,
+    "avg_top5_risk_score": 5.5,
+    "min_top5_confluence_score": 68.0,
+    "min_top5_expectation_gap_score": 58.0,
+    "top_sector": "Healthcare Quality",
+    "top_sector_count": 1,
     "top_candidate_type": "pullback_reversal_setup",
     "top_candidate_type_count": 3,
     "top5_high_liquidity_risk_count": 0,
@@ -28,12 +28,12 @@
     "top10_high_volatility_risk_count": 0,
     "top10_low_sample_warning_count": 3,
     "top10_proxy_squeeze_count": 3,
-    "top10_quote_confirming_count": 0,
+    "top10_quote_confirming_count": 1,
     "top10_quote_failed_count": 0,
     "top10_quote_missing_count": 0,
-    "top10_signal_confirmed_count": 1,
+    "top10_signal_confirmed_count": 3,
     "top10_signal_partial_count": 0,
-    "top10_signal_blocked_count": 2
+    "top10_signal_blocked_count": 0
   },
   "agent_findings": [
     {
@@ -49,14 +49,14 @@
       "agent_name": "板块主线代理",
       "status": "pass",
       "conclusion": "先判断资金主线，再允许个股进入高等级机会。",
-      "evidence": "top_sector=Cloud Software(2); top_type=pullback_reversal_setup(3)",
+      "evidence": "top_sector=Healthcare Quality(1); top_type=pullback_reversal_setup(3)",
       "warnings": []
     },
     {
       "agent_name": "预期差代理",
       "status": "warn",
       "conclusion": "验证催化、成交和价格是否真的形成超预期，而不是只靠热度。",
-      "evidence": "avg_top5_gap=61.6; min_top5_gap=50.88; confirmed_signal_count=1",
+      "evidence": "avg_top5_gap=58.0; min_top5_gap=58.0; confirmed_signal_count=3",
       "warnings": [
         "Top 5 平均预期差尚可，但最低预期差偏弱。"
       ]
@@ -65,14 +65,14 @@
       "agent_name": "执行质量代理",
       "status": "pass",
       "conclusion": "检查触发价、失效价、赔率质量和流动性是否可执行。",
-      "evidence": "avg_payoff=52.61; avg_execution=57.46; avg_risk=10.0",
+      "evidence": "avg_payoff=54.43; avg_execution=69.54; avg_risk=5.5",
       "warnings": []
     },
     {
       "agent_name": "当前价确认代理",
       "status": "warn",
       "conclusion": "检查 Finnhub quote 是否支持 Top 候选仍沿主路径运行。",
-      "evidence": "confirming=0; failed=0; missing=0",
+      "evidence": "confirming=1; failed=0; missing=0",
       "warnings": [
         "当前价确认数量偏少，盘前/盘中需要再次刷新。"
       ]
@@ -117,12 +117,12 @@
   "top_candidate_agent_notes": [
     {
       "rank": 1,
-      "ticker": "MSFT",
+      "ticker": "LLY",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 73.69; 预期差 50.88; 赔率 52.69; 风险 11.0; 闸门 不具备高置信优势; 信号 confirmed",
-      "trigger": 481.9182,
-      "invalidation": 467.9623,
+      "key_check": "共振 68; 预期差 58; 赔率 56.68; 风险 0; 闸门 不具备高置信优势; 信号 confirmed",
+      "trigger": 1425.6697,
+      "invalidation": 1333.22,
       "warnings": [
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
@@ -131,33 +131,30 @@
     },
     {
       "rank": 2,
-      "ticker": "CRM",
+      "ticker": "V",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 67; 预期差 75.93; 赔率 53.87; 风险 19.0; 闸门 不具备高置信优势; 信号 blocked",
-      "trigger": 194.7263,
-      "invalidation": 179.92,
+      "key_check": "共振 68; 预期差 58; 赔率 53.23; 风险 16.5; 闸门 不具备高置信优势; 信号 confirmed",
+      "trigger": 437.4441,
+      "invalidation": 400.74,
       "warnings": [
-        "风险标记：weak_close_distribution_risk",
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
-        "精准闸门未通过",
-        "信号闸门：blocked"
+        "精准闸门未通过"
       ]
     },
     {
       "rank": 3,
-      "ticker": "ADBE",
+      "ticker": "CEG",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 67; 预期差 58; 赔率 51.28; 风险 0; 闸门 不具备高置信优势; 信号 blocked",
-      "trigger": 225.4258,
-      "invalidation": 216.95,
+      "key_check": "共振 68; 预期差 58; 赔率 53.39; 风险 0; 闸门 不具备高置信优势; 信号 confirmed",
+      "trigger": 264.4494,
+      "invalidation": 230.53,
       "warnings": [
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
-        "精准闸门未通过",
-        "信号闸门：blocked"
+        "精准闸门未通过"
       ]
     }
   ],
