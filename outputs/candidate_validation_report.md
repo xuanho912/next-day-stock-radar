@@ -5,4 +5,4 @@
 - completed_next_day_forecasts: `2493`
 - top5_hit_rate: `0.078095`
 - avg_trigger_condition_return: `0.033344`
-- avg_max_drawdown: `-0.008375`
+- avg_max_drawdown: `-0.008374`
