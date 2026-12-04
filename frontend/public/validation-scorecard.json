@@ -1,13 +1,13 @@
 {
   "version": "validation_scorecard_v2",
-  "generated_at": "2026-12-04T21:53:02.331757+00:00",
+  "generated_at": "2026-12-04T22:40:04.157149+00:00",
   "validation_status": "early_evidence",
   "not_high_precision_warning": "Do not call this high precision until forward validation proves it.",
-  "pending_forecasts": 20,
+  "pending_forecasts": 21,
   "completed_next_day_forecasts": 2514,
   "baseline": {
-    "total_forecasts": 2534,
-    "pending_forecasts": 20,
+    "total_forecasts": 2535,
+    "pending_forecasts": 21,
     "completed_next_day_forecasts": 2514,
     "top_10_avg_next_day_volatility": 0.088316,
     "top_10_next_day_direction_hit_rate": 0.120112,
@@ -17,7 +17,7 @@
     "primary_scenario_hit_rate": 0.008751,
     "avg_next_day_high_gain": 0.033064,
     "avg_next_day_close_gain": 0.010262,
-    "avg_max_drawdown": -0.008549,
+    "avg_max_drawdown": -0.008548,
     "avg_open_condition_return": -0.000803,
     "avg_trigger_condition_return": 0.032969,
     "profit_factor": 5.139091406198356,
@@ -38,8 +38,8 @@
     "high_risk_candidates_more_volatile": false
   },
   "challenger": {
-    "total_forecasts": 2535,
-    "pending_forecasts": 20,
+    "total_forecasts": 2536,
+    "pending_forecasts": 21,
     "completed_next_day_forecasts": 2515,
     "top_10_avg_next_day_volatility": 0.089107,
     "top_10_next_day_direction_hit_rate": 0.103641,
@@ -112,8 +112,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "defense": {
-      "total_forecasts": 1207,
-      "pending_forecasts": 20,
+      "total_forecasts": 1208,
+      "pending_forecasts": 21,
       "completed_next_day_forecasts": 1187,
       "top_10_avg_next_day_volatility": 0.137885,
       "top_10_next_day_direction_hit_rate": 0.014286,
@@ -147,7 +147,7 @@
       "total_forecasts": 1235,
       "pending_forecasts": 0,
       "completed_next_day_forecasts": 1235,
-      "top_10_avg_next_day_volatility": 0.045895,
+      "top_10_avg_next_day_volatility": 0.045894,
       "top_10_next_day_direction_hit_rate": 0.191176,
       "top5_hit_rate": 0.059925,
       "top10_hit_rate": 0.068015,
@@ -155,7 +155,7 @@
       "primary_scenario_hit_rate": 0.001619,
       "avg_next_day_high_gain": 0.02124,
       "avg_next_day_close_gain": 0.000217,
-      "avg_max_drawdown": -0.019837,
+      "avg_max_drawdown": -0.019836,
       "avg_open_condition_return": -0.000385,
       "avg_trigger_condition_return": 0.005718,
       "profit_factor": 1.7525151110892265,
@@ -172,7 +172,7 @@
       "low_payoff_quality_avg_return": 0.001264,
       "high_payoff_quality_beats_low": false,
       "high_risk_avg_volatility": 0.026279,
-      "lower_risk_avg_volatility": 0.048557,
+      "lower_risk_avg_volatility": 0.048556,
       "high_risk_candidates_more_volatile": false
     }
   },
@@ -498,8 +498,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "Consumer Internet": {
-      "total_forecasts": 131,
-      "pending_forecasts": 2,
+      "total_forecasts": 132,
+      "pending_forecasts": 3,
       "completed_next_day_forecasts": 129,
       "top_10_avg_next_day_volatility": 0.036961,
       "top_10_next_day_direction_hit_rate": 0.050847,
@@ -661,7 +661,7 @@
       "total_forecasts": 35,
       "pending_forecasts": 1,
       "completed_next_day_forecasts": 34,
-      "top_10_avg_next_day_volatility": 0.082562,
+      "top_10_avg_next_day_volatility": 0.0825,
       "top_10_next_day_direction_hit_rate": 0.111111,
       "top5_hit_rate": 0.2,
       "top10_hit_rate": 0.111111,
@@ -669,7 +669,7 @@
       "primary_scenario_hit_rate": 0.088235,
       "avg_next_day_high_gain": 0.09211,
       "avg_next_day_close_gain": 0.052568,
-      "avg_max_drawdown": 0.020387,
+      "avg_max_drawdown": 0.020404,
       "avg_open_condition_return": -0.005872,
       "avg_trigger_condition_return": 0.106601,
       "profit_factor": 17.27529791798919,
@@ -686,7 +686,7 @@
       "low_payoff_quality_avg_return": 0.055044,
       "high_payoff_quality_beats_low": false,
       "high_risk_avg_volatility": null,
-      "lower_risk_avg_volatility": 0.178132,
+      "lower_risk_avg_volatility": 0.178116,
       "high_risk_candidates_more_volatile": false
     },
     "Healthcare Quality": {
@@ -1044,10 +1044,10 @@
       "high_risk_candidates_more_volatile": false
     },
     "no_edge": {
-      "total_forecasts": 2191,
-      "pending_forecasts": 20,
+      "total_forecasts": 2192,
+      "pending_forecasts": 21,
       "completed_next_day_forecasts": 2171,
-      "top_10_avg_next_day_volatility": 0.052736,
+      "top_10_avg_next_day_volatility": 0.052735,
       "top_10_next_day_direction_hit_rate": 0.0,
       "top5_hit_rate": 0.075075,
       "top10_hit_rate": 0.091593,
@@ -1206,10 +1206,10 @@
       "high_risk_candidates_more_volatile": false
     },
     "NO_EDGE": {
-      "total_forecasts": 2233,
-      "pending_forecasts": 20,
+      "total_forecasts": 2234,
+      "pending_forecasts": 21,
       "completed_next_day_forecasts": 2213,
-      "top_10_avg_next_day_volatility": 0.103457,
+      "top_10_avg_next_day_volatility": 0.103456,
       "top_10_next_day_direction_hit_rate": 0.013447,
       "top5_hit_rate": 0.075581,
       "top10_hit_rate": 0.094132,
@@ -1234,7 +1234,7 @@
       "low_payoff_quality_avg_return": 0.013933,
       "high_payoff_quality_beats_low": false,
       "high_risk_avg_volatility": 0.039326,
-      "lower_risk_avg_volatility": 0.085159,
+      "lower_risk_avg_volatility": 0.085158,
       "high_risk_candidates_more_volatile": false
     },
     "STRONG_EDGE": {
