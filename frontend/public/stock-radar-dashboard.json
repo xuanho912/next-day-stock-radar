@@ -1,6 +1,6 @@
 {
   "version": "stock_radar_dashboard_v1",
-  "generated_at": "2026-12-04T11:15:59.981199+00:00",
+  "generated_at": "2026-12-04T11:38:49.604371+00:00",
   "latest_data_date": "2026-12-03",
   "expected_latest_trading_date": "2026-12-03",
   "data_freshness_status": "partial_fallback",
@@ -66,9 +66,9 @@
     "version": "automation_status_v1",
     "status": "running",
     "status_label": "自动更新正常",
-    "generated_at_utc": "2026-12-04T11:15:59.981204+00:00",
+    "generated_at_utc": "2026-12-04T11:38:49.604377+00:00",
     "github_event_name": "schedule",
-    "github_run_id": "47323456600",
+    "github_run_id": "47326900126",
     "github_run_attempt": "1",
     "schedule_utc": [
       "13:00 UTC 周一至周五盘前刷新",
@@ -98,7 +98,7 @@
     ]
   },
   "market_context": {
-    "generated_at": "2026-12-04T11:15:17.520514+00:00",
+    "generated_at": "2026-12-04T11:38:07.964713+00:00",
     "latest_data_date": "2026-12-03",
     "expected_latest_trading_date": "2026-12-03",
     "forecast_target_trading_dates": [
@@ -571,7 +571,7 @@
         "primary_headline": "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.28,
+        "primary_event_age_hours": 11.66,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -586,7 +586,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fe207bb6c965c75650a84037db5ec3c7db6ef1ce00ee606f842c74d873522271",
             "published_at": "2026-12-04T09:42:08+00:00",
-            "age_hours": 1.56,
+            "age_hours": 1.94,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -597,7 +597,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c3701a7c195b460e3b5f903b811d7644d7f7ca911617fcf125323fa4932b1464",
             "published_at": "2026-12-04T07:46:00+00:00",
-            "age_hours": 3.5,
+            "age_hours": 3.88,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -608,7 +608,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=17d0a91c35805db42826ff85744f2c9e1eb4de0148fc09d03c407713cf663d37",
             "published_at": "2026-12-04T04:35:02+00:00",
-            "age_hours": 6.68,
+            "age_hours": 7.06,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -619,7 +619,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8ef99af1cde6b93ff8140b0f9dae15ff718ede3c1dd47beb51b1be3c2f4ddf5b",
             "published_at": "2026-12-04T01:42:59+00:00",
-            "age_hours": 9.55,
+            "age_hours": 9.93,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -630,7 +630,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e1b190d1f9bc892479d893d02ad1e5fdc322e20bae5d39423a4a3fa1f7f23bb7",
             "published_at": "2026-12-03T23:59:00+00:00",
-            "age_hours": 11.28,
+            "age_hours": 11.66,
             "score_contribution": 22.5,
             "strong": true,
             "relevance": "direct"
@@ -641,7 +641,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=33ee3b536a62f8a15b4c45b100f7b7ea223d74453e2535aa8c2164ef22a1e852",
             "published_at": "2026-12-03T23:25:02+00:00",
-            "age_hours": 11.85,
+            "age_hours": 12.23,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -652,7 +652,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=22298d5719de34c3b1273446901f250cb796499c2adf9b7e15ecd7c076fdfac4",
             "published_at": "2026-12-03T23:15:26+00:00",
-            "age_hours": 12.01,
+            "age_hours": 12.39,
             "score_contribution": 22.5,
             "strong": true,
             "relevance": "direct"
@@ -663,7 +663,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a018d43eb4fb4f8c36918dc12b5de39c660a89a576841ebc90378f7d45ae709f",
             "published_at": "2026-12-03T22:57:50+00:00",
-            "age_hours": 12.3,
+            "age_hours": 12.68,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -2358,7 +2358,7 @@
         "primary_headline": "Datadog Just Dropped 14% in a Month. Is One AI Customer Really That Bad?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 3.05,
+        "primary_event_age_hours": 3.43,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -2371,7 +2371,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e390b769074cc6433c29685a84a8bde38d1ee471874589e6894611a0a2aa5c22",
             "published_at": "2026-12-04T08:12:43+00:00",
-            "age_hours": 3.05,
+            "age_hours": 3.43,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -2382,7 +2382,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ac4f376535909bbd74258a4ab4544e0e4094b9f3a3265562e171b6a9ed4ed5fc",
             "published_at": "2026-12-04T07:14:53+00:00",
-            "age_hours": 4.02,
+            "age_hours": 4.4,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -2393,7 +2393,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2ee0227344993a3d90f08312cb428b9c75bc01285a461efd7c475de639d91300",
             "published_at": "2026-12-04T02:14:32+00:00",
-            "age_hours": 9.02,
+            "age_hours": 9.4,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -2404,7 +2404,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a018d43eb4fb4f8c36918dc12b5de39c660a89a576841ebc90378f7d45ae709f",
             "published_at": "2026-12-03T22:57:50+00:00",
-            "age_hours": 12.3,
+            "age_hours": 12.68,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -2415,7 +2415,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c39d104556829fc405510b1baf1a1ef003dd930ca6a3ca6fd773a61104b2f25e",
             "published_at": "2026-12-03T21:45:03+00:00",
-            "age_hours": 13.52,
+            "age_hours": 13.9,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -2426,7 +2426,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=437d7e8bacf8913050879cc01c92795997545259407c19354e6813996a7e9c01",
             "published_at": "2026-12-03T19:06:06+00:00",
-            "age_hours": 16.16,
+            "age_hours": 16.55,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -2437,7 +2437,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7be974aeaea489b6052a57536eff904b9fbe6e9904aeb1e5fee05590ffc963c6",
             "published_at": "2026-12-03T15:47:35+00:00",
-            "age_hours": 19.47,
+            "age_hours": 19.85,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -2448,7 +2448,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=11fe1e23a4ff0fb24eb22cb661ed51b59669545a06f6376524fc958856303af7",
             "published_at": "2026-12-03T15:15:01+00:00",
-            "age_hours": 20.02,
+            "age_hours": 20.4,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -4144,7 +4144,7 @@
         "primary_headline": "Adobe Q4 Results Seen Matching Consensus as Investors Focus on 2027 Outlook, RBC Says",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 18.56,
+        "primary_event_age_hours": 18.94,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -4159,7 +4159,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=73751bd29c8668150b6a06fb64cde7bec8a598337e3f5979ef6b01ef2abef127",
             "published_at": "2026-12-03T18:48:25+00:00",
-            "age_hours": 16.46,
+            "age_hours": 16.84,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -4170,7 +4170,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8bc6b4409ee77d9caec904a80450362cfc9ff4fdb8f78798f3be13c30ad14115",
             "published_at": "2026-12-03T18:22:35+00:00",
-            "age_hours": 16.89,
+            "age_hours": 17.27,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -4181,7 +4181,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8b65a8e2abe714e095ef23c3f8dade02611ef71d794c07202412ddb917f38747",
             "published_at": "2026-12-03T18:01:01+00:00",
-            "age_hours": 17.25,
+            "age_hours": 17.63,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -4192,7 +4192,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b277eb597b5ad43f3fdb232a34f9591313a1cc5e1c8d0333afd8c145e9e75146",
             "published_at": "2026-12-03T16:42:37+00:00",
-            "age_hours": 18.56,
+            "age_hours": 18.94,
             "score_contribution": 22.5,
             "strong": true,
             "relevance": "direct"
@@ -4203,7 +4203,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cc7e68f418bd2f9b148799293b2e379731a121f61cfe9301881517784fdb5fae",
             "published_at": "2026-12-03T16:32:18+00:00",
-            "age_hours": 18.73,
+            "age_hours": 19.11,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -4214,7 +4214,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7bfc4a50731c6426a50b92c09c99b748d785c4383234f10d67c065cf6e08a9d7",
             "published_at": "2026-12-03T14:57:18+00:00",
-            "age_hours": 20.31,
+            "age_hours": 20.69,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -4225,7 +4225,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c47ba52ad9293ba18552f42be067079e68730d804c3df40207f649183d8ad892",
             "published_at": "2026-12-03T14:00:00+00:00",
-            "age_hours": 21.27,
+            "age_hours": 21.65,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -4236,7 +4236,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b0f07f1b8c6e150b824b1f5e66b7f2d3980e911232b4e840c53e03c17737433a",
             "published_at": "2026-12-02T23:16:47+00:00",
-            "age_hours": 35.99,
+            "age_hours": 36.37,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -4249,7 +4249,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1200c557673af2bbb0c3625840f3da6beb4eacdb0f17de222a91330727099a29",
             "published_at": "2026-12-02T22:15:02+00:00",
-            "age_hours": 37.02,
+            "age_hours": 37.4,
             "score_contribution": 16.0,
             "relevance": "provider_related"
           }
@@ -5950,7 +5950,7 @@
         "primary_headline": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 14.43,
+        "primary_event_age_hours": 14.81,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -5963,7 +5963,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d986f0981b9abb45608d1253d871ee422cb870513975b8fab256a3614fbb0eb7",
             "published_at": "2026-12-03T20:50:02+00:00",
-            "age_hours": 14.43,
+            "age_hours": 14.81,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -5974,7 +5974,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=98b844edb904962b4cfb914fa7d806dcce016c5b9ab6ddfdb7dd4a89aa082ed4",
             "published_at": "2026-12-03T05:14:25+00:00",
-            "age_hours": 30.03,
+            "age_hours": 30.41,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -5985,7 +5985,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1c84ee12a655c7dcac2491ff151206859f392fe6c761346863ccbe7a37247b1f",
             "published_at": "2026-12-02T20:35:16+00:00",
-            "age_hours": 38.68,
+            "age_hours": 39.06,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -5996,7 +5996,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6a85e07f8cc94acb11c293b7fcd4ac7d5e0f9e6c12ed93e00a23fe7bfb2e50c7",
             "published_at": "2026-12-02T20:28:12+00:00",
-            "age_hours": 38.8,
+            "age_hours": 39.18,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -6007,7 +6007,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=649a0232ca01ddba79e71bb63427470425b8db2a5a9ce166718f5a06fd8a4b0d",
             "published_at": "2026-12-02T17:35:02+00:00",
-            "age_hours": 41.68,
+            "age_hours": 42.06,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -6018,7 +6018,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ea24c4d995724dd43835f5b0d12e3f5eb7df64a39ae5523cfa62901b600fd3c7",
             "published_at": "2026-12-02T16:25:01+00:00",
-            "age_hours": 42.85,
+            "age_hours": 43.23,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -6029,7 +6029,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5a68f9fb9d0ace3a06f8a47761416cee8aa499839c3e1093605fb57372d15eae",
             "published_at": "2026-12-02T16:05:19+00:00",
-            "age_hours": 43.18,
+            "age_hours": 43.56,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -6040,7 +6040,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c3ac6bc000d1092ed53820669a10c87f8b5018ee39988addab1f59b8d7942ef2",
             "published_at": "2026-12-02T15:01:00+00:00",
-            "age_hours": 44.25,
+            "age_hours": 44.63,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -7741,7 +7741,7 @@
         "primary_headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 5.1,
+        "primary_event_age_hours": 5.48,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -7754,7 +7754,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f",
             "published_at": "2026-12-04T06:10:13+00:00",
-            "age_hours": 5.1,
+            "age_hours": 5.48,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -7765,7 +7765,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400",
             "published_at": "2026-12-04T04:58:00+00:00",
-            "age_hours": 6.3,
+            "age_hours": 6.68,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -7776,7 +7776,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=541825a93af1985330c30b2c0bb2c42777badadef73b4feed0b1bd4052c2d15b",
             "published_at": "2026-12-04T03:47:08+00:00",
-            "age_hours": 7.48,
+            "age_hours": 7.86,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -7787,7 +7787,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=81f3842a09ce62e5dd38d71b3cda25391271b87cbc014ed7df4d6b063731b06d",
             "published_at": "2026-12-04T02:06:12+00:00",
-            "age_hours": 9.16,
+            "age_hours": 9.54,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -7798,7 +7798,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=97854ba461ab13341603c829348d3eb433daa1bd5fd17b8d79ee6862aa4e7e82",
             "published_at": "2026-12-04T01:09:11+00:00",
-            "age_hours": 10.11,
+            "age_hours": 10.49,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -7809,7 +7809,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fbfcf67536687caae65ce7a615398274518f64d0820efed7a52af0a16b0ce035",
             "published_at": "2026-12-03T22:54:44+00:00",
-            "age_hours": 12.35,
+            "age_hours": 12.73,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -7820,7 +7820,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=910807ba426a50a065d70e08ca1fef4a060729ba7c728c260c2efbd04dccb8aa",
             "published_at": "2026-12-03T21:29:41+00:00",
-            "age_hours": 13.77,
+            "age_hours": 14.15,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -7831,7 +7831,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e9193882bc8692d5491ac4bc48f4513b48a83f6ac7d0c6d8ad319c2faca852c4",
             "published_at": "2026-12-03T21:03:00+00:00",
-            "age_hours": 14.22,
+            "age_hours": 14.6,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -9534,7 +9534,7 @@
         "primary_headline": "Merck (MRK) Completes $11.3 Billion Acquisition Of Bio Techne",
         "primary_event_type": "mna_or_strategic_review",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 14.1,
+        "primary_event_age_hours": 14.48,
         "catalyst_type": "mna_or_strategic_review",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -9549,7 +9549,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a217ef9904e95c7617871d237b0c651e9c7ce7d1e59291b48ae3bf069cb81809",
             "published_at": "2026-12-04T01:13:52+00:00",
-            "age_hours": 10.04,
+            "age_hours": 10.42,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -9560,7 +9560,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=eea2f234004642ba87645fe810c9e67b83ef2000b78dae5b355205b713d25cf1",
             "published_at": "2026-12-03T22:35:37+00:00",
-            "age_hours": 12.67,
+            "age_hours": 13.05,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -9571,7 +9571,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bc60b044e2304a8649c7e5740df1b15513edb716f69f99eafbe1654831d4ef8a",
             "published_at": "2026-12-03T21:10:02+00:00",
-            "age_hours": 14.1,
+            "age_hours": 14.48,
             "score_contribution": 20.0,
             "strong": true,
             "relevance": "direct"
@@ -9582,7 +9582,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=31b118c35b5431070859b918cfb9eb06958508cb3910fc3b311a7fc2a7d63131",
             "published_at": "2026-12-03T19:28:00+00:00",
-            "age_hours": 15.8,
+            "age_hours": 16.18,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -9593,7 +9593,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9017077f5f9517a99b63435a2fb656e6235e271805b6448103e134d87e74b91b",
             "published_at": "2026-12-03T19:01:41+00:00",
-            "age_hours": 16.24,
+            "age_hours": 16.62,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -9604,7 +9604,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ea7941af5a3698462f8cb8ee111f894a214e281a1ab9194a3dd545c17da6664c",
             "published_at": "2026-12-03T18:11:26+00:00",
-            "age_hours": 17.08,
+            "age_hours": 17.46,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -9615,7 +9615,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2765ca904f6f14054a99e7a92dd64c7efbaffece72e65b77e8205555f4b57496",
             "published_at": "2026-12-03T17:46:02+00:00",
-            "age_hours": 17.5,
+            "age_hours": 17.88,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -9626,7 +9626,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cc7e68f418bd2f9b148799293b2e379731a121f61cfe9301881517784fdb5fae",
             "published_at": "2026-12-03T16:32:18+00:00",
-            "age_hours": 18.73,
+            "age_hours": 19.11,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -9639,7 +9639,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d53e741d25e27fdf97dc82691718093e60ecf039bb1575fdcf68c15e030b015c",
             "published_at": "2026-12-03T16:20:00+00:00",
-            "age_hours": 18.93,
+            "age_hours": 19.31,
             "score_contribution": 30.0,
             "relevance": "direct"
           }
@@ -11341,7 +11341,7 @@
         "primary_headline": "Robinhood (HOOD) Beats Expectations Driven by Record Net New Deposits and Revenue",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 19.26,
+        "primary_event_age_hours": 19.64,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -11354,7 +11354,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6f9c6e84172707357f2584ee0d388440c3fb2c25a977316d76c1955c7ab2e81b",
             "published_at": "2026-12-04T01:22:00+00:00",
-            "age_hours": 9.9,
+            "age_hours": 10.28,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -11365,7 +11365,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d6a02f51f232311cbff2b8fb397e356020365979826e452c5df0507a3d60322b",
             "published_at": "2026-12-03T22:00:21+00:00",
-            "age_hours": 13.26,
+            "age_hours": 13.64,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -11376,7 +11376,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a44505b289ea152eb3342a4433f31f8547fc8681b6d9017872eb574596967db9",
             "published_at": "2026-12-03T20:53:02+00:00",
-            "age_hours": 14.38,
+            "age_hours": 14.76,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -11387,7 +11387,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=437d7e8bacf8913050879cc01c92795997545259407c19354e6813996a7e9c01",
             "published_at": "2026-12-03T19:06:06+00:00",
-            "age_hours": 16.16,
+            "age_hours": 16.55,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -11398,7 +11398,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=674d065b8ab69ff3ff35e300cfb32bd11e70193f0c9cf806e72a73e5d20eaeef",
             "published_at": "2026-12-03T17:17:31+00:00",
-            "age_hours": 17.97,
+            "age_hours": 18.35,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -11409,7 +11409,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=46db44dc1ea8ec8b55da7373370a99ac985cbc31abc8fbc6f24bd0d28ebc9509",
             "published_at": "2026-12-03T16:13:00+00:00",
-            "age_hours": 19.05,
+            "age_hours": 19.43,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -11420,7 +11420,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=198f72d979302a63ff7329fc721ed7d742776045afed829d0e23eb76efc38e90",
             "published_at": "2026-12-03T16:00:28+00:00",
-            "age_hours": 19.26,
+            "age_hours": 19.64,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -11431,7 +11431,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ad024ac1f107e8a7389c4667fa5e5e82d57922a42aff3237f77fcbe11f14da5b",
             "published_at": "2026-12-03T15:24:54+00:00",
-            "age_hours": 19.85,
+            "age_hours": 20.23,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -14832,7 +14832,7 @@
         "primary_headline": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
         "primary_event_type": "analyst_upgrade",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 6.3,
+        "primary_event_age_hours": 6.68,
         "catalyst_type": "analyst_upgrade",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -14845,7 +14845,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8d7cca1a8b38e864441db92287329b051c085768de64d019e2fdde341316114c",
             "published_at": "2026-12-04T06:15:18+00:00",
-            "age_hours": 5.01,
+            "age_hours": 5.39,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -14856,7 +14856,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f7990eb3177c82b2073302243dc6d73dd0a82e370c16a04c81cc369096952539",
             "published_at": "2026-12-04T05:12:29+00:00",
-            "age_hours": 6.06,
+            "age_hours": 6.44,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -14867,7 +14867,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400",
             "published_at": "2026-12-04T04:58:00+00:00",
-            "age_hours": 6.3,
+            "age_hours": 6.68,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -14878,7 +14878,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9784239d9187545ef7d4ff07245a066f984a9e92537e5aaa5a2dfaf886967d7a",
             "published_at": "2026-12-04T02:16:14+00:00",
-            "age_hours": 9.0,
+            "age_hours": 9.38,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -14889,7 +14889,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=81f3842a09ce62e5dd38d71b3cda25391271b87cbc014ed7df4d6b063731b06d",
             "published_at": "2026-12-04T02:06:12+00:00",
-            "age_hours": 9.16,
+            "age_hours": 9.54,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -14900,7 +14900,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1ecd24483c85c36f8ee9bc0d2fcdd9907941d664472ab6bae52af0002e8827da",
             "published_at": "2026-12-03T21:20:25+00:00",
-            "age_hours": 13.93,
+            "age_hours": 14.31,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -14911,7 +14911,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4be36bcdff2d1344188aee7d3496e9e8f7727da19bda9d17d2afda06cd62eb36",
             "published_at": "2026-12-03T20:33:00+00:00",
-            "age_hours": 14.72,
+            "age_hours": 15.1,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -14922,7 +14922,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d80bd692749010f55126ecae9a0b76c1e2112a05e606b5f0cc55c68476de58d6",
             "published_at": "2026-12-03T19:50:13+00:00",
-            "age_hours": 15.43,
+            "age_hours": 15.81,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -16617,7 +16617,7 @@
         "primary_headline": "Is PDD Holdings (PDD) Still Trading At A Discount On Its Q3 2026 Earnings?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 13.03,
+        "primary_event_age_hours": 13.41,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -16630,7 +16630,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1dd30e20309cf1d5eef49206daa7b6f2698b7671cbcc5bbcfa5e3b19c77cdab0",
             "published_at": "2026-12-03T22:14:10+00:00",
-            "age_hours": 13.03,
+            "age_hours": 13.41,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -16641,7 +16641,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f4d7831db8b27da12e94deeb1dba0ee8fa05b72d349bd57e4d143679d1963595",
             "published_at": "2026-12-03T21:11:36+00:00",
-            "age_hours": 14.07,
+            "age_hours": 14.45,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -16652,7 +16652,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=4308859cdf319adf3732e66132f0e4a57701e0baa780d04a19101db95d587050",
             "published_at": "2026-12-03T04:58:27+00:00",
-            "age_hours": 30.29,
+            "age_hours": 30.67,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -16663,7 +16663,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=714e232122788c23758f18e1cd460b876bf05591abf5fb5f6435e49e2286b195",
             "published_at": "2026-12-02T20:51:41+00:00",
-            "age_hours": 38.41,
+            "age_hours": 38.79,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -16674,8 +16674,8 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=a6dfa5d79d22173352d09c305dd80dff4a7cb4175073003937efe64d7b78a740",
             "published_at": "2026-11-27T11:16:43+00:00",
-            "age_hours": 167.99,
-            "score_contribution": 4.08,
+            "age_hours": 168.37,
+            "score_contribution": 2.4,
             "strong": false,
             "relevance": "provider_related"
           }
@@ -18374,7 +18374,7 @@
         "primary_headline": "E-Commerce Today - Regal Logistics Introduces Comprehensive Port To Sale Fulfillment Service",
         "primary_event_type": "product_or_launch",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 22.64,
+        "primary_event_age_hours": 23.02,
         "catalyst_type": "product_or_launch",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -18387,7 +18387,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4813c33e4791524e956407a95334bc28c539990297cb038ee5a9dbbe2a6ff6dc",
             "published_at": "2026-12-04T10:35:02+00:00",
-            "age_hours": 0.68,
+            "age_hours": 1.06,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -18398,7 +18398,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6e9c57045b677d9718dab7fe44a7e93ca257b0838e6a6573d08ee635ea4ee9d7",
             "published_at": "2026-12-04T03:00:00+00:00",
-            "age_hours": 8.27,
+            "age_hours": 8.65,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -18409,7 +18409,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=766078d7b7f73531df40bf76ff2434cab637194701e564c4345248beff28fde3",
             "published_at": "2026-12-03T20:34:22+00:00",
-            "age_hours": 14.69,
+            "age_hours": 15.07,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -18420,7 +18420,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fb0aba112049a43a6a8a79d7face7c0866fd5df3afade19191c72c318a0c0799",
             "published_at": "2026-12-03T18:35:03+00:00",
-            "age_hours": 16.68,
+            "age_hours": 17.06,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -18431,7 +18431,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=16d578b89c5856cb584cc42aeb6965186425eabf16b3b48ae8b0fab7ee592870",
             "published_at": "2026-12-03T15:12:43+00:00",
-            "age_hours": 20.05,
+            "age_hours": 20.43,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -18442,7 +18442,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d95bcae7069705eb1edb82fc03719d8bf977a791b251ec3f6a82429de4cfe2df",
             "published_at": "2026-12-03T12:37:21+00:00",
-            "age_hours": 22.64,
+            "age_hours": 23.02,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -18453,7 +18453,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=36acf9fd4c1dc05bfffe5fbe9580038b7da3bedd4f82d742dee1777964e9b820",
             "published_at": "2026-12-03T12:14:30+00:00",
-            "age_hours": 23.02,
+            "age_hours": 23.41,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -18464,7 +18464,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=901f746b3b2b19e5378775103cf8b113831b5614caff4b849783033ac3a46e8f",
             "published_at": "2026-12-03T12:00:00+00:00",
-            "age_hours": 23.27,
+            "age_hours": 23.65,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -18477,7 +18477,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d95bcae7069705eb1edb82fc03719d8bf977a791b251ec3f6a82429de4cfe2df",
             "published_at": "2026-12-03T12:37:21+00:00",
-            "age_hours": 22.64,
+            "age_hours": 23.02,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -20188,7 +20188,7 @@
         "primary_headline": "Ford CEO Says Its $30,000 EV Will Be “Fully Competitive With BYD.” Congress Just Moved to Ban BYD’s Cars",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 48.17,
+        "primary_event_age_hours": 48.55,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -20201,7 +20201,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e371d1c66a83c0d578d7ca02dd36a24b0768353a7f92b7120fd7e80b1099250a",
             "published_at": "2026-12-03T21:10:07+00:00",
-            "age_hours": 14.1,
+            "age_hours": 14.48,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -20212,7 +20212,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=283163d1d1bd50bfbdde4b03f8582c0c27e9e9936b2d02785579fac6adb11802",
             "published_at": "2026-12-02T15:57:12+00:00",
-            "age_hours": 43.31,
+            "age_hours": 43.69,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -20223,7 +20223,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=493d9291a4d04bfd6d1e534b70d235680c1b30644a26c32fddb8d7187c0c7d8d",
             "published_at": "2026-12-02T11:05:32+00:00",
-            "age_hours": 48.17,
+            "age_hours": 48.55,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -20234,7 +20234,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7b3ad317679b605fddc629bfecb577ea3c7efe2b5c3910755ddbe171747bbe96",
             "published_at": "2026-12-01T17:03:26+00:00",
-            "age_hours": 66.21,
+            "age_hours": 66.59,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -20245,7 +20245,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1d193201bb016a9be9167de7b1efee83019ae07a01f770ce80bb4efecbd52fd8",
             "published_at": "2026-12-01T14:59:40+00:00",
-            "age_hours": 68.27,
+            "age_hours": 68.65,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -20256,7 +20256,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fa5e3982e3b48814e93f2ee9cec0b9d6d446eb7a120b39c0f6ce2dbf3a5bd3cb",
             "published_at": "2026-12-01T08:07:38+00:00",
-            "age_hours": 75.14,
+            "age_hours": 75.52,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -20267,7 +20267,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=898edd2e4596b3ba37026e6a5266c6208c8ec5cd89004c8636836e2a25725cfa",
             "published_at": "2026-11-30T16:25:40+00:00",
-            "age_hours": 90.84,
+            "age_hours": 91.22,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -20278,7 +20278,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f132f1ce7c0511ab16e8085500b2a3888ca1d9cbb3fe5c32c928fec486fe8228",
             "published_at": "2026-11-28T20:46:49+00:00",
-            "age_hours": 134.49,
+            "age_hours": 134.87,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -21975,7 +21975,7 @@
         "primary_headline": "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 10.12,
+        "primary_event_age_hours": 10.5,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -21988,7 +21988,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f71417ab3fc76a8bc46a52e8f7759cf0e2e100fd11266da137827090e1d49311",
             "published_at": "2026-12-04T05:26:00+00:00",
-            "age_hours": 5.83,
+            "age_hours": 6.21,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -21999,7 +21999,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=70cc3f417a759dfae963eacbc38364eeaa67310e70c92518d06460c2bcd13d36",
             "published_at": "2026-12-04T01:08:58+00:00",
-            "age_hours": 10.12,
+            "age_hours": 10.5,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -22010,7 +22010,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f503f2c4566dc081102fd8cf6e4d20c4493b0bdddcea08017e2e3592ed08ccdd",
             "published_at": "2026-12-03T21:57:00+00:00",
-            "age_hours": 13.32,
+            "age_hours": 13.7,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -22021,7 +22021,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=272c804819f5017dedb4b182cf11668936736578624f0aeb405acfac47ec053f",
             "published_at": "2026-12-03T21:45:02+00:00",
-            "age_hours": 13.52,
+            "age_hours": 13.9,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -22032,7 +22032,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cd1655da5982e2f0755c2850b7f2d1f21681b25af87d51c1f4fe50569d8f7bbd",
             "published_at": "2026-12-03T21:30:29+00:00",
-            "age_hours": 13.76,
+            "age_hours": 14.14,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -22043,7 +22043,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=39bcffae9064ada5292e6c2c471c06497cd15a47a69bf2f066c252f7ea704b4c",
             "published_at": "2026-12-03T19:08:19+00:00",
-            "age_hours": 16.13,
+            "age_hours": 16.51,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -22054,7 +22054,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=28dc0b54f9ff210fa9410c913dc39b117cd0514e693bf0fcd1278dacfbc36b25",
             "published_at": "2026-12-03T18:38:49+00:00",
-            "age_hours": 16.62,
+            "age_hours": 17.0,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -22065,7 +22065,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ba500003b1bd1d801f39b2f1e16a02145a7020f5c59f530cbec317781263e2c8",
             "published_at": "2026-12-03T16:41:46+00:00",
-            "age_hours": 18.57,
+            "age_hours": 18.95,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -22078,7 +22078,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=39bcffae9064ada5292e6c2c471c06497cd15a47a69bf2f066c252f7ea704b4c",
             "published_at": "2026-12-03T19:08:19+00:00",
-            "age_hours": 16.13,
+            "age_hours": 16.51,
             "score_contribution": 20.0,
             "relevance": "direct"
           },
@@ -22088,7 +22088,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=28dc0b54f9ff210fa9410c913dc39b117cd0514e693bf0fcd1278dacfbc36b25",
             "published_at": "2026-12-03T18:38:49+00:00",
-            "age_hours": 16.62,
+            "age_hours": 17.0,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -25512,7 +25512,7 @@
         "primary_headline": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
         "primary_event_type": "theme_buzz",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 7.09,
+        "primary_event_age_hours": 7.47,
         "catalyst_type": "theme_buzz",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -25525,7 +25525,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b541b45d266c621aff027e8c1fe129e975955b6097c5e2668b5e1bf1163370a9",
             "published_at": "2026-12-04T04:10:50+00:00",
-            "age_hours": 7.09,
+            "age_hours": 7.47,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -25536,7 +25536,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0c9b620b1ba690d1b906255eb483751d6ac786c93541386edd2a26f0d5af6f2c",
             "published_at": "2026-12-03T21:45:03+00:00",
-            "age_hours": 13.52,
+            "age_hours": 13.9,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -25547,7 +25547,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=88b8fdb9d9ac54ee2fa102fc81f94259b5bd044b9bcb6321e7fc8a1a7e291ee4",
             "published_at": "2026-11-30T18:39:00+00:00",
-            "age_hours": 88.62,
+            "age_hours": 89.0,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "provider_related"
@@ -25558,7 +25558,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=42842f07faf742a3474c4ca5e79c2e795897dbc2868e19a7d51b988c43d446d5",
             "published_at": "2026-11-29T15:00:00+00:00",
-            "age_hours": 116.27,
+            "age_hours": 116.65,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "provider_related"
@@ -25569,7 +25569,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=00b96d04821a6895cd26bbf76a98d76ad7a070952dd3bbdf92b97f770e559a4a",
             "published_at": "2026-11-27T05:39:47+00:00",
-            "age_hours": 173.6,
+            "age_hours": 173.98,
             "score_contribution": 3.2,
             "strong": false,
             "relevance": "direct"
@@ -25580,7 +25580,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=5633c464d0507cf883f5a52e34d897949d42cf3eaddca89f2653b80699257149",
             "published_at": "2026-11-27T02:26:40+00:00",
-            "age_hours": 176.82,
+            "age_hours": 177.2,
             "score_contribution": 2.4,
             "strong": false,
             "relevance": "provider_related"
@@ -25593,7 +25593,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b541b45d266c621aff027e8c1fe129e975955b6097c5e2668b5e1bf1163370a9",
             "published_at": "2026-12-04T04:10:50+00:00",
-            "age_hours": 7.09,
+            "age_hours": 7.47,
             "score_contribution": 20.0,
             "relevance": "direct"
           },
@@ -25603,7 +25603,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0a26ab251a10bd99835e76fc1f6cee094387905a12dfc006c06b96ea18f7f777",
             "published_at": "2026-12-04T03:24:18+00:00",
-            "age_hours": 7.86,
+            "age_hours": 8.24,
             "score_contribution": 20.0,
             "relevance": "direct"
           }
@@ -27309,7 +27309,7 @@
         "primary_headline": "LUMIQ Launches ClaimsCone 360, Built on AWS, to Bring Agentic AI to the Full Insurance Claims Lifecycle across P&C, Motor, Life and General Insurance",
         "primary_event_type": "product_or_launch",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 7.77,
+        "primary_event_age_hours": 8.15,
         "catalyst_type": "product_or_launch",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -27322,7 +27322,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=42b277df7612ced2ae7aab5f87b80ceee91b0142d59a12e13d02afed14d91139",
             "published_at": "2026-12-04T07:31:42+00:00",
-            "age_hours": 3.74,
+            "age_hours": 4.12,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -27333,7 +27333,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f",
             "published_at": "2026-12-04T06:10:13+00:00",
-            "age_hours": 5.1,
+            "age_hours": 5.48,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -27344,7 +27344,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400",
             "published_at": "2026-12-04T04:58:00+00:00",
-            "age_hours": 6.3,
+            "age_hours": 6.68,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -27355,7 +27355,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8ac72acd408066c17b2568849b9fb09b32e9a89420d63fad9d9121e7ff220709",
             "published_at": "2026-12-04T03:30:06+00:00",
-            "age_hours": 7.76,
+            "age_hours": 8.15,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -27366,7 +27366,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cb8a26c2ad90312e5eb407c617fef622381d0c896561bf07db6cfa8a9a26df77",
             "published_at": "2026-12-04T03:30:00+00:00",
-            "age_hours": 7.77,
+            "age_hours": 8.15,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -27377,7 +27377,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=75a3c9678c0639a99340db30b6c6d9a7a047788897092d046fd8e7b43677f862",
             "published_at": "2026-12-04T03:21:21+00:00",
-            "age_hours": 7.91,
+            "age_hours": 8.29,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -27388,7 +27388,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9784239d9187545ef7d4ff07245a066f984a9e92537e5aaa5a2dfaf886967d7a",
             "published_at": "2026-12-04T02:16:14+00:00",
-            "age_hours": 9.0,
+            "age_hours": 9.38,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -27399,7 +27399,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=81f3842a09ce62e5dd38d71b3cda25391271b87cbc014ed7df4d6b063731b06d",
             "published_at": "2026-12-04T02:06:12+00:00",
-            "age_hours": 9.16,
+            "age_hours": 9.54,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -27412,7 +27412,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4a0e2acac3f6bb8252ddbc9210bc9538b04c4c5dc6dab5d2099aeb75e837b941",
             "published_at": "2026-12-04T01:11:52+00:00",
-            "age_hours": 10.07,
+            "age_hours": 10.45,
             "score_contribution": 30.0,
             "relevance": "direct"
           }
@@ -29107,7 +29107,7 @@
         "primary_headline": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 21.75,
+        "primary_event_age_hours": 22.13,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -29120,7 +29120,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fb38bbb5022fcdd36140c6b2a43fbdb0adecd22ec277d3004d5032a7d72e9a00",
             "published_at": "2026-12-03T21:26:00+00:00",
-            "age_hours": 13.83,
+            "age_hours": 14.21,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -29131,7 +29131,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2f8343f5ee7d492857cfcfb1e7b05f87114521293ed209636285ec47830498a2",
             "published_at": "2026-12-03T17:11:00+00:00",
-            "age_hours": 18.08,
+            "age_hours": 18.46,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -29142,7 +29142,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2dbf04b06753431b45f39f86bad6bd66d6533309e398b8f8ce2da89e732e27b2",
             "published_at": "2026-12-03T13:31:00+00:00",
-            "age_hours": 21.75,
+            "age_hours": 22.13,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -29153,7 +29153,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a4372edf30da3fb8820ad17402a0b9e340b4d810c77136d76ef25d23fbb098ee",
             "published_at": "2026-12-03T13:11:30+00:00",
-            "age_hours": 22.07,
+            "age_hours": 22.46,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -29164,7 +29164,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d49693933b8b3613d858018baf2f0f89b100cbfca3789c9f48edfeccd94dd0bf",
             "published_at": "2026-12-03T12:25:05+00:00",
-            "age_hours": 22.85,
+            "age_hours": 23.23,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -29175,7 +29175,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=93d4535bdc45c28b01f0048df8f0aeb883d9f3c27c7c075dea204ac9c21aba10",
             "published_at": "2026-12-03T11:50:55+00:00",
-            "age_hours": 23.42,
+            "age_hours": 23.8,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -29186,7 +29186,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=006ffea21394eb451815984a00c68899fb81679813d3a55534c1b075c052eada",
             "published_at": "2026-12-03T11:47:35+00:00",
-            "age_hours": 23.47,
+            "age_hours": 23.85,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -29197,7 +29197,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d6b04789a0beac218bd6c206e34828bfcf7f550ffb8c178b476deab5dd272ffb",
             "published_at": "2026-12-02T20:47:28+00:00",
-            "age_hours": 38.48,
+            "age_hours": 38.86,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -29210,7 +29210,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=261c686f8f2f1d8347b42805ec363d4a680481f4913ad7b3df3a98272fba65ad",
             "published_at": "2026-12-03T12:26:00+00:00",
-            "age_hours": 22.83,
+            "age_hours": 23.21,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -30905,7 +30905,7 @@
         "primary_headline": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 18.08,
+        "primary_event_age_hours": 18.46,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -30918,7 +30918,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e17ca91cfe8953ed987b4ff102b451bdd6f758862830ec76f49aca9796b14765",
             "published_at": "2026-12-03T21:26:11+00:00",
-            "age_hours": 13.83,
+            "age_hours": 14.21,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -30929,7 +30929,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2f8343f5ee7d492857cfcfb1e7b05f87114521293ed209636285ec47830498a2",
             "published_at": "2026-12-03T17:11:00+00:00",
-            "age_hours": 18.08,
+            "age_hours": 18.46,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -30940,7 +30940,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f8a9c3e7e7500fc1a6853e69fcceb178667dd364fcc58f56d0f88d4bf6671ddb",
             "published_at": "2026-12-03T17:00:00+00:00",
-            "age_hours": 18.27,
+            "age_hours": 18.65,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -30951,7 +30951,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2dbf04b06753431b45f39f86bad6bd66d6533309e398b8f8ce2da89e732e27b2",
             "published_at": "2026-12-03T13:31:00+00:00",
-            "age_hours": 21.75,
+            "age_hours": 22.13,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -30962,7 +30962,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a4372edf30da3fb8820ad17402a0b9e340b4d810c77136d76ef25d23fbb098ee",
             "published_at": "2026-12-03T13:11:30+00:00",
-            "age_hours": 22.07,
+            "age_hours": 22.46,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -30973,7 +30973,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ee60971fd7e3eac8cbcf2143f051827d86648d9cef0a881c4a7ba6cf45dffc56",
             "published_at": "2026-12-03T12:30:00+00:00",
-            "age_hours": 22.77,
+            "age_hours": 23.15,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -30984,7 +30984,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=006ffea21394eb451815984a00c68899fb81679813d3a55534c1b075c052eada",
             "published_at": "2026-12-03T11:47:35+00:00",
-            "age_hours": 23.47,
+            "age_hours": 23.85,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -30995,7 +30995,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d6b04789a0beac218bd6c206e34828bfcf7f550ffb8c178b476deab5dd272ffb",
             "published_at": "2026-12-02T20:47:28+00:00",
-            "age_hours": 38.48,
+            "age_hours": 38.86,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -31008,7 +31008,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=261c686f8f2f1d8347b42805ec363d4a680481f4913ad7b3df3a98272fba65ad",
             "published_at": "2026-12-03T12:26:00+00:00",
-            "age_hours": 22.83,
+            "age_hours": 23.21,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -32717,7 +32717,7 @@
         "primary_headline": "Joby Aviation Slides 5% as Air Taxi Stocks Retreat; EHang Drops 5%, Archer Aviation Declines 2% Despite Closing Boeing’s Wisk Deal",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 42.37,
+        "primary_event_age_hours": 42.75,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -32730,7 +32730,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ba2458ff2fb594210008c921aeeb938da93dc40af0c022c6763b3362c6ca3d87",
             "published_at": "2026-12-03T13:47:25+00:00",
-            "age_hours": 21.48,
+            "age_hours": 21.86,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -32741,7 +32741,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e3cadbbd1e926b0b9c2ed2e0bb94da84327d3e3f00feaf2adaa01c57a3383f46",
             "published_at": "2026-12-02T21:49:01+00:00",
-            "age_hours": 37.45,
+            "age_hours": 37.83,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "direct"
@@ -32752,7 +32752,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3d695476b5a0e9b1f1884cbf148d610c627851047665d527d9b64f9e34490027",
             "published_at": "2026-12-02T16:53:32+00:00",
-            "age_hours": 42.37,
+            "age_hours": 42.75,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -32763,7 +32763,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=bc1b0119045497154c558ad1a33a169404f8a3ef21620c4237c7a3acd3bdc3ff",
             "published_at": "2026-12-02T14:00:04+00:00",
-            "age_hours": 45.27,
+            "age_hours": 45.65,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -32774,7 +32774,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=92f76aeeb628a621f206060e1cfb646a16949add4a803110b38485a3524f20cc",
             "published_at": "2026-12-02T07:13:27+00:00",
-            "age_hours": 52.04,
+            "age_hours": 52.42,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -32785,7 +32785,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ac0c0a73faa068cbbf9ae7ebcfcecdf34e547f9049f7f19c9229085b1299ed50",
             "published_at": "2026-12-02T06:10:45+00:00",
-            "age_hours": 53.09,
+            "age_hours": 53.47,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -32796,7 +32796,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b3e792618ab5677d3c374648f60ae3eaa3726187d8eed3e52aefcf061f99e913",
             "published_at": "2026-12-01T18:17:13+00:00",
-            "age_hours": 64.98,
+            "age_hours": 65.36,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -32807,7 +32807,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e10b3ca77a409f8b491070aae4ac9558778f343c36f6c6cebe7edaf53d454a3f",
             "published_at": "2026-12-01T17:58:27+00:00",
-            "age_hours": 65.29,
+            "age_hours": 65.67,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -32820,7 +32820,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f00c6539dc47574ce2a3bacb790d653ed28467d5d40eb66010e5663fde90130e",
             "published_at": "2026-12-03T16:33:35+00:00",
-            "age_hours": 18.71,
+            "age_hours": 19.09,
             "score_contribution": 30.0,
             "relevance": "direct"
           }
@@ -34528,7 +34528,7 @@
         "primary_headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 5.1,
+        "primary_event_age_hours": 5.48,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -34541,7 +34541,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f",
             "published_at": "2026-12-04T06:10:13+00:00",
-            "age_hours": 5.1,
+            "age_hours": 5.48,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -34552,7 +34552,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a5fd83bdd9da856e6b79ac24a04bb7f45387ae7aa08df5009f8767eb79e2b1b6",
             "published_at": "2026-12-03T22:28:02+00:00",
-            "age_hours": 12.8,
+            "age_hours": 13.18,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -34563,7 +34563,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1249c3a2cb72a972bf3d85eb371a96ec0d211481bfaeca57f18c00a201028e86",
             "published_at": "2026-12-03T22:10:33+00:00",
-            "age_hours": 13.09,
+            "age_hours": 13.47,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -34574,7 +34574,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5695aa61cc2ca464314e71976058db2ac9c9e4df174bf37c5f708524e446106a",
             "published_at": "2026-12-03T21:42:00+00:00",
-            "age_hours": 13.57,
+            "age_hours": 13.95,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -34585,7 +34585,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5ed1b7312b7c89bde725eda20b90655bf09ffae97394b70a16240db565602a71",
             "published_at": "2026-12-03T19:12:44+00:00",
-            "age_hours": 16.05,
+            "age_hours": 16.43,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -34596,7 +34596,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f62046c647d37d8dfe0ca6efc0302cdd714ee7ebce7eb303700c0b76c42ee3dd",
             "published_at": "2026-12-03T18:12:17+00:00",
-            "age_hours": 17.06,
+            "age_hours": 17.44,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -34607,7 +34607,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b4dc3dc867837668bfba6af28d5cdd300a4fd26a6deef0c8db366f927737f225",
             "published_at": "2026-12-03T16:20:37+00:00",
-            "age_hours": 18.92,
+            "age_hours": 19.3,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -34618,7 +34618,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7131191c32e32d99a16d0edc30d2ce8a04eaf0fbfab9f04a1f24c6f9071f49f2",
             "published_at": "2026-12-03T16:13:40+00:00",
-            "age_hours": 19.04,
+            "age_hours": 19.42,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -36323,7 +36323,7 @@
         "primary_headline": "Jensen Huang’s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 1.56,
+        "primary_event_age_hours": 1.94,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -36336,7 +36336,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fe207bb6c965c75650a84037db5ec3c7db6ef1ce00ee606f842c74d873522271",
             "published_at": "2026-12-04T09:42:08+00:00",
-            "age_hours": 1.56,
+            "age_hours": 1.94,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -36347,7 +36347,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=86ce2cade39aaea712e5bb80f604e9605efffaa48ff7c7d8eab07aa8a12059d1",
             "published_at": "2026-12-04T09:29:24+00:00",
-            "age_hours": 1.78,
+            "age_hours": 2.16,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -36358,7 +36358,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1beecfc8389eac147c314141aed38f45917928bb6a3e2a306bb2dddd754a56ea",
             "published_at": "2026-12-04T09:25:02+00:00",
-            "age_hours": 1.85,
+            "age_hours": 2.23,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -36369,7 +36369,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e51bce26b271c500437682ecda4e3c51c761d07fac8d6cffe057516d7a7e0d79",
             "published_at": "2026-12-04T09:20:14+00:00",
-            "age_hours": 1.93,
+            "age_hours": 2.31,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -36380,7 +36380,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cbeb83170c1677aa841308221f82998f8c67bfecd5cd8bf2f537156005fc0f67",
             "published_at": "2026-12-04T09:13:42+00:00",
-            "age_hours": 2.04,
+            "age_hours": 2.42,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -36391,7 +36391,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d5ad67d6df5472f412538500ab1d179c6fb79b69d7998fd44b9974b44d70d050",
             "published_at": "2026-12-04T09:04:32+00:00",
-            "age_hours": 2.19,
+            "age_hours": 2.57,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -36402,7 +36402,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2e6e441d8c421044b01e2458dcc297eb57556aff4634c6d27dc50e85cde45d7a",
             "published_at": "2026-12-04T08:48:59+00:00",
-            "age_hours": 2.45,
+            "age_hours": 2.83,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -36413,7 +36413,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ffe0ea4372077b96c78e29f31140189296cf430de41a0dee194b10f8d7e054d1",
             "published_at": "2026-12-04T08:40:44+00:00",
-            "age_hours": 2.59,
+            "age_hours": 2.97,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -38122,7 +38122,7 @@
         "primary_headline": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
         "primary_event_type": "product_or_launch",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 12.07,
+        "primary_event_age_hours": 12.45,
         "catalyst_type": "product_or_launch",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -38135,7 +38135,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6131bedb69dd60f4d4833b4c395d5191afb119ce5afe448119c17e16f770e6e6",
             "published_at": "2026-12-04T07:50:02+00:00",
-            "age_hours": 3.43,
+            "age_hours": 3.81,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -38146,7 +38146,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=170e044f725af7aedd52f66c82351565a6d276fdb7d55bb10ea5a802b190c63e",
             "published_at": "2026-12-04T06:09:48+00:00",
-            "age_hours": 5.1,
+            "age_hours": 5.48,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -38157,7 +38157,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400",
             "published_at": "2026-12-04T04:58:00+00:00",
-            "age_hours": 6.3,
+            "age_hours": 6.68,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -38168,7 +38168,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=75a3c9678c0639a99340db30b6c6d9a7a047788897092d046fd8e7b43677f862",
             "published_at": "2026-12-04T03:21:21+00:00",
-            "age_hours": 7.91,
+            "age_hours": 8.29,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -38179,7 +38179,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=49303b63b0fd5291925de04ae3b7e0cc987c7c62805c41f92724cacc80cd3cc5",
             "published_at": "2026-12-04T02:30:06+00:00",
-            "age_hours": 8.76,
+            "age_hours": 9.15,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -38190,7 +38190,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9784239d9187545ef7d4ff07245a066f984a9e92537e5aaa5a2dfaf886967d7a",
             "published_at": "2026-12-04T02:16:14+00:00",
-            "age_hours": 9.0,
+            "age_hours": 9.38,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -38201,7 +38201,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=81f3842a09ce62e5dd38d71b3cda25391271b87cbc014ed7df4d6b063731b06d",
             "published_at": "2026-12-04T02:06:12+00:00",
-            "age_hours": 9.16,
+            "age_hours": 9.54,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -38212,7 +38212,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a60fd45d4706f96ad6b0d2aee4c8f7274048a3494fcfb25c9f7f3e1ff8f6bcbc",
             "published_at": "2026-12-04T00:45:00+00:00",
-            "age_hours": 10.52,
+            "age_hours": 10.9,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -38225,7 +38225,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8e79f0301d0327b95d48e9ff43a8953a81fb5ed7f31a18ab2cbf7540822da017",
             "published_at": "2026-12-03T21:46:02+00:00",
-            "age_hours": 13.5,
+            "age_hours": 13.88,
             "score_contribution": 30.0,
             "relevance": "direct"
           }
@@ -39932,7 +39932,7 @@
         "primary_headline": "Nano Nuclear Energy Inc. (NNE) Upgraded to Buy: Here's What You Should Know",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 19.27,
+        "primary_event_age_hours": 19.65,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -39945,7 +39945,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d0c205b2f4602f5c021e7199d7fb19f792492d57bdb1265c329544f2b2c1a204",
             "published_at": "2026-12-03T16:00:03+00:00",
-            "age_hours": 19.27,
+            "age_hours": 19.65,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -39956,7 +39956,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b831d7b903c220665b2edc1c026db49a7f9ea53003b4091b079c799343eb45e3",
             "published_at": "2026-12-03T13:30:00+00:00",
-            "age_hours": 21.77,
+            "age_hours": 22.15,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -39967,7 +39967,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6b98e40c7de54b1727b08e0c1c0fd321917b856cfae9b09f0553ab5398d74511",
             "published_at": "2026-12-03T13:29:00+00:00",
-            "age_hours": 21.78,
+            "age_hours": 22.16,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -39978,7 +39978,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c27c2b46ff32b454097d88c7aecc3525dfc74261104dc32af53b5c0da080abac",
             "published_at": "2026-12-02T14:07:00+00:00",
-            "age_hours": 45.15,
+            "age_hours": 45.53,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -39989,7 +39989,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=de37f14d1a2ba83c5b955d650ba1c2d0ba58ad088e4383dfb69115cdedd5bb99",
             "published_at": "2026-12-02T07:21:25+00:00",
-            "age_hours": 51.91,
+            "age_hours": 52.29,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -40000,7 +40000,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c191d772e6d18ca4af6b3a68d24bf1b31f349b055910a7f0b8dd18fe0950dc28",
             "published_at": "2026-12-01T15:58:08+00:00",
-            "age_hours": 67.3,
+            "age_hours": 67.68,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -40011,7 +40011,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=7e1648061cf88ba679fa77e339ab0a6a9cae0d803a8b48ac3210c75d2c044081",
             "published_at": "2026-12-01T13:40:33+00:00",
-            "age_hours": 69.59,
+            "age_hours": 69.97,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -40022,7 +40022,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=3874bb221cf9057586a5ec8f0468d2b41bb69c9a8a60624b50a4254ee943de13",
             "published_at": "2026-12-01T13:32:39+00:00",
-            "age_hours": 69.72,
+            "age_hours": 70.1,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -40035,7 +40035,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=493fcfa09982f325b0fa9c8eeb29c82c260435fe11fb97ea69c12d79eff025d6",
             "published_at": "2026-12-01T15:53:39+00:00",
-            "age_hours": 67.37,
+            "age_hours": 67.75,
             "score_contribution": 24.0,
             "relevance": "provider_related"
           }
@@ -41739,7 +41739,7 @@
         "primary_headline": "Robinhood (HOOD) Beats Expectations Driven by Record Net New Deposits and Revenue",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 19.26,
+        "primary_event_age_hours": 19.64,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -41752,7 +41752,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6f9c6e84172707357f2584ee0d388440c3fb2c25a977316d76c1955c7ab2e81b",
             "published_at": "2026-12-04T01:22:00+00:00",
-            "age_hours": 9.9,
+            "age_hours": 10.28,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -41763,7 +41763,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d6a02f51f232311cbff2b8fb397e356020365979826e452c5df0507a3d60322b",
             "published_at": "2026-12-03T22:00:21+00:00",
-            "age_hours": 13.26,
+            "age_hours": 13.64,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -41774,7 +41774,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a44505b289ea152eb3342a4433f31f8547fc8681b6d9017872eb574596967db9",
             "published_at": "2026-12-03T20:53:02+00:00",
-            "age_hours": 14.38,
+            "age_hours": 14.76,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -41785,7 +41785,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=437d7e8bacf8913050879cc01c92795997545259407c19354e6813996a7e9c01",
             "published_at": "2026-12-03T19:06:06+00:00",
-            "age_hours": 16.16,
+            "age_hours": 16.55,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -41796,7 +41796,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=674d065b8ab69ff3ff35e300cfb32bd11e70193f0c9cf806e72a73e5d20eaeef",
             "published_at": "2026-12-03T17:17:31+00:00",
-            "age_hours": 17.97,
+            "age_hours": 18.35,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -41807,7 +41807,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=46db44dc1ea8ec8b55da7373370a99ac985cbc31abc8fbc6f24bd0d28ebc9509",
             "published_at": "2026-12-03T16:13:00+00:00",
-            "age_hours": 19.05,
+            "age_hours": 19.43,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -41818,7 +41818,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=198f72d979302a63ff7329fc721ed7d742776045afed829d0e23eb76efc38e90",
             "published_at": "2026-12-03T16:00:28+00:00",
-            "age_hours": 19.26,
+            "age_hours": 19.64,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -41829,7 +41829,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ad024ac1f107e8a7389c4667fa5e5e82d57922a42aff3237f77fcbe11f14da5b",
             "published_at": "2026-12-03T15:24:54+00:00",
-            "age_hours": 19.85,
+            "age_hours": 20.23,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -45230,7 +45230,7 @@
         "primary_headline": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
         "primary_event_type": "analyst_upgrade",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 6.3,
+        "primary_event_age_hours": 6.68,
         "catalyst_type": "analyst_upgrade",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -45243,7 +45243,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8d7cca1a8b38e864441db92287329b051c085768de64d019e2fdde341316114c",
             "published_at": "2026-12-04T06:15:18+00:00",
-            "age_hours": 5.01,
+            "age_hours": 5.39,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -45254,7 +45254,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f7990eb3177c82b2073302243dc6d73dd0a82e370c16a04c81cc369096952539",
             "published_at": "2026-12-04T05:12:29+00:00",
-            "age_hours": 6.06,
+            "age_hours": 6.44,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -45265,7 +45265,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400",
             "published_at": "2026-12-04T04:58:00+00:00",
-            "age_hours": 6.3,
+            "age_hours": 6.68,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -45276,7 +45276,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9784239d9187545ef7d4ff07245a066f984a9e92537e5aaa5a2dfaf886967d7a",
             "published_at": "2026-12-04T02:16:14+00:00",
-            "age_hours": 9.0,
+            "age_hours": 9.38,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -45287,7 +45287,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=81f3842a09ce62e5dd38d71b3cda25391271b87cbc014ed7df4d6b063731b06d",
             "published_at": "2026-12-04T02:06:12+00:00",
-            "age_hours": 9.16,
+            "age_hours": 9.54,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -45298,7 +45298,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1ecd24483c85c36f8ee9bc0d2fcdd9907941d664472ab6bae52af0002e8827da",
             "published_at": "2026-12-03T21:20:25+00:00",
-            "age_hours": 13.93,
+            "age_hours": 14.31,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -45309,7 +45309,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4be36bcdff2d1344188aee7d3496e9e8f7727da19bda9d17d2afda06cd62eb36",
             "published_at": "2026-12-03T20:33:00+00:00",
-            "age_hours": 14.72,
+            "age_hours": 15.1,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -45320,7 +45320,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d80bd692749010f55126ecae9a0b76c1e2112a05e606b5f0cc55c68476de58d6",
             "published_at": "2026-12-03T19:50:13+00:00",
-            "age_hours": 15.43,
+            "age_hours": 15.81,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -47015,7 +47015,7 @@
         "primary_headline": "Is PDD Holdings (PDD) Still Trading At A Discount On Its Q3 2026 Earnings?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 13.03,
+        "primary_event_age_hours": 13.41,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -47028,7 +47028,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1dd30e20309cf1d5eef49206daa7b6f2698b7671cbcc5bbcfa5e3b19c77cdab0",
             "published_at": "2026-12-03T22:14:10+00:00",
-            "age_hours": 13.03,
+            "age_hours": 13.41,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -47039,7 +47039,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f4d7831db8b27da12e94deeb1dba0ee8fa05b72d349bd57e4d143679d1963595",
             "published_at": "2026-12-03T21:11:36+00:00",
-            "age_hours": 14.07,
+            "age_hours": 14.45,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -47050,7 +47050,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=4308859cdf319adf3732e66132f0e4a57701e0baa780d04a19101db95d587050",
             "published_at": "2026-12-03T04:58:27+00:00",
-            "age_hours": 30.29,
+            "age_hours": 30.67,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -47061,7 +47061,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=714e232122788c23758f18e1cd460b876bf05591abf5fb5f6435e49e2286b195",
             "published_at": "2026-12-02T20:51:41+00:00",
-            "age_hours": 38.41,
+            "age_hours": 38.79,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -47072,8 +47072,8 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=a6dfa5d79d22173352d09c305dd80dff4a7cb4175073003937efe64d7b78a740",
             "published_at": "2026-11-27T11:16:43+00:00",
-            "age_hours": 167.99,
-            "score_contribution": 4.08,
+            "age_hours": 168.37,
+            "score_contribution": 2.4,
             "strong": false,
             "relevance": "provider_related"
           }
@@ -48772,7 +48772,7 @@
         "primary_headline": "E-Commerce Today - Regal Logistics Introduces Comprehensive Port To Sale Fulfillment Service",
         "primary_event_type": "product_or_launch",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 22.64,
+        "primary_event_age_hours": 23.02,
         "catalyst_type": "product_or_launch",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -48785,7 +48785,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4813c33e4791524e956407a95334bc28c539990297cb038ee5a9dbbe2a6ff6dc",
             "published_at": "2026-12-04T10:35:02+00:00",
-            "age_hours": 0.68,
+            "age_hours": 1.06,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -48796,7 +48796,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6e9c57045b677d9718dab7fe44a7e93ca257b0838e6a6573d08ee635ea4ee9d7",
             "published_at": "2026-12-04T03:00:00+00:00",
-            "age_hours": 8.27,
+            "age_hours": 8.65,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -48807,7 +48807,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=766078d7b7f73531df40bf76ff2434cab637194701e564c4345248beff28fde3",
             "published_at": "2026-12-03T20:34:22+00:00",
-            "age_hours": 14.69,
+            "age_hours": 15.07,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -48818,7 +48818,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fb0aba112049a43a6a8a79d7face7c0866fd5df3afade19191c72c318a0c0799",
             "published_at": "2026-12-03T18:35:03+00:00",
-            "age_hours": 16.68,
+            "age_hours": 17.06,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -48829,7 +48829,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=16d578b89c5856cb584cc42aeb6965186425eabf16b3b48ae8b0fab7ee592870",
             "published_at": "2026-12-03T15:12:43+00:00",
-            "age_hours": 20.05,
+            "age_hours": 20.43,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -48840,7 +48840,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d95bcae7069705eb1edb82fc03719d8bf977a791b251ec3f6a82429de4cfe2df",
             "published_at": "2026-12-03T12:37:21+00:00",
-            "age_hours": 22.64,
+            "age_hours": 23.02,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -48851,7 +48851,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=36acf9fd4c1dc05bfffe5fbe9580038b7da3bedd4f82d742dee1777964e9b820",
             "published_at": "2026-12-03T12:14:30+00:00",
-            "age_hours": 23.02,
+            "age_hours": 23.41,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -48862,7 +48862,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=901f746b3b2b19e5378775103cf8b113831b5614caff4b849783033ac3a46e8f",
             "published_at": "2026-12-03T12:00:00+00:00",
-            "age_hours": 23.27,
+            "age_hours": 23.65,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -48875,7 +48875,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d95bcae7069705eb1edb82fc03719d8bf977a791b251ec3f6a82429de4cfe2df",
             "published_at": "2026-12-03T12:37:21+00:00",
-            "age_hours": 22.64,
+            "age_hours": 23.02,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -50586,7 +50586,7 @@
         "primary_headline": "Ford CEO Says Its $30,000 EV Will Be “Fully Competitive With BYD.” Congress Just Moved to Ban BYD’s Cars",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 48.17,
+        "primary_event_age_hours": 48.55,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -50599,7 +50599,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e371d1c66a83c0d578d7ca02dd36a24b0768353a7f92b7120fd7e80b1099250a",
             "published_at": "2026-12-03T21:10:07+00:00",
-            "age_hours": 14.1,
+            "age_hours": 14.48,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -50610,7 +50610,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=283163d1d1bd50bfbdde4b03f8582c0c27e9e9936b2d02785579fac6adb11802",
             "published_at": "2026-12-02T15:57:12+00:00",
-            "age_hours": 43.31,
+            "age_hours": 43.69,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -50621,7 +50621,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=493d9291a4d04bfd6d1e534b70d235680c1b30644a26c32fddb8d7187c0c7d8d",
             "published_at": "2026-12-02T11:05:32+00:00",
-            "age_hours": 48.17,
+            "age_hours": 48.55,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -50632,7 +50632,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7b3ad317679b605fddc629bfecb577ea3c7efe2b5c3910755ddbe171747bbe96",
             "published_at": "2026-12-01T17:03:26+00:00",
-            "age_hours": 66.21,
+            "age_hours": 66.59,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -50643,7 +50643,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1d193201bb016a9be9167de7b1efee83019ae07a01f770ce80bb4efecbd52fd8",
             "published_at": "2026-12-01T14:59:40+00:00",
-            "age_hours": 68.27,
+            "age_hours": 68.65,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -50654,7 +50654,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fa5e3982e3b48814e93f2ee9cec0b9d6d446eb7a120b39c0f6ce2dbf3a5bd3cb",
             "published_at": "2026-12-01T08:07:38+00:00",
-            "age_hours": 75.14,
+            "age_hours": 75.52,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -50665,7 +50665,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=898edd2e4596b3ba37026e6a5266c6208c8ec5cd89004c8636836e2a25725cfa",
             "published_at": "2026-11-30T16:25:40+00:00",
-            "age_hours": 90.84,
+            "age_hours": 91.22,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -50676,7 +50676,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f132f1ce7c0511ab16e8085500b2a3888ca1d9cbb3fe5c32c928fec486fe8228",
             "published_at": "2026-11-28T20:46:49+00:00",
-            "age_hours": 134.49,
+            "age_hours": 134.87,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -52373,7 +52373,7 @@
         "primary_headline": "NWPX Infrastructure (NWPX) Stock Fair Value Moves Lower As Analysts Cut Growth Expectations",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 10.12,
+        "primary_event_age_hours": 10.5,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -52386,7 +52386,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f71417ab3fc76a8bc46a52e8f7759cf0e2e100fd11266da137827090e1d49311",
             "published_at": "2026-12-04T05:26:00+00:00",
-            "age_hours": 5.83,
+            "age_hours": 6.21,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -52397,7 +52397,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=70cc3f417a759dfae963eacbc38364eeaa67310e70c92518d06460c2bcd13d36",
             "published_at": "2026-12-04T01:08:58+00:00",
-            "age_hours": 10.12,
+            "age_hours": 10.5,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -52408,7 +52408,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f503f2c4566dc081102fd8cf6e4d20c4493b0bdddcea08017e2e3592ed08ccdd",
             "published_at": "2026-12-03T21:57:00+00:00",
-            "age_hours": 13.32,
+            "age_hours": 13.7,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -52419,7 +52419,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=272c804819f5017dedb4b182cf11668936736578624f0aeb405acfac47ec053f",
             "published_at": "2026-12-03T21:45:02+00:00",
-            "age_hours": 13.52,
+            "age_hours": 13.9,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -52430,7 +52430,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cd1655da5982e2f0755c2850b7f2d1f21681b25af87d51c1f4fe50569d8f7bbd",
             "published_at": "2026-12-03T21:30:29+00:00",
-            "age_hours": 13.76,
+            "age_hours": 14.14,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -52441,7 +52441,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=39bcffae9064ada5292e6c2c471c06497cd15a47a69bf2f066c252f7ea704b4c",
             "published_at": "2026-12-03T19:08:19+00:00",
-            "age_hours": 16.13,
+            "age_hours": 16.51,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -52452,7 +52452,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=28dc0b54f9ff210fa9410c913dc39b117cd0514e693bf0fcd1278dacfbc36b25",
             "published_at": "2026-12-03T18:38:49+00:00",
-            "age_hours": 16.62,
+            "age_hours": 17.0,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -52463,7 +52463,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ba500003b1bd1d801f39b2f1e16a02145a7020f5c59f530cbec317781263e2c8",
             "published_at": "2026-12-03T16:41:46+00:00",
-            "age_hours": 18.57,
+            "age_hours": 18.95,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -52476,7 +52476,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=39bcffae9064ada5292e6c2c471c06497cd15a47a69bf2f066c252f7ea704b4c",
             "published_at": "2026-12-03T19:08:19+00:00",
-            "age_hours": 16.13,
+            "age_hours": 16.51,
             "score_contribution": 20.0,
             "relevance": "direct"
           },
@@ -52486,7 +52486,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=28dc0b54f9ff210fa9410c913dc39b117cd0514e693bf0fcd1278dacfbc36b25",
             "published_at": "2026-12-03T18:38:49+00:00",
-            "age_hours": 16.62,
+            "age_hours": 17.0,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -55910,7 +55910,7 @@
         "primary_headline": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
         "primary_event_type": "theme_buzz",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 7.09,
+        "primary_event_age_hours": 7.47,
         "catalyst_type": "theme_buzz",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -55923,7 +55923,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b541b45d266c621aff027e8c1fe129e975955b6097c5e2668b5e1bf1163370a9",
             "published_at": "2026-12-04T04:10:50+00:00",
-            "age_hours": 7.09,
+            "age_hours": 7.47,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -55934,7 +55934,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0c9b620b1ba690d1b906255eb483751d6ac786c93541386edd2a26f0d5af6f2c",
             "published_at": "2026-12-03T21:45:03+00:00",
-            "age_hours": 13.52,
+            "age_hours": 13.9,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -55945,7 +55945,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=88b8fdb9d9ac54ee2fa102fc81f94259b5bd044b9bcb6321e7fc8a1a7e291ee4",
             "published_at": "2026-11-30T18:39:00+00:00",
-            "age_hours": 88.62,
+            "age_hours": 89.0,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "provider_related"
@@ -55956,7 +55956,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=42842f07faf742a3474c4ca5e79c2e795897dbc2868e19a7d51b988c43d446d5",
             "published_at": "2026-11-29T15:00:00+00:00",
-            "age_hours": 116.27,
+            "age_hours": 116.65,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "provider_related"
@@ -55967,7 +55967,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=00b96d04821a6895cd26bbf76a98d76ad7a070952dd3bbdf92b97f770e559a4a",
             "published_at": "2026-11-27T05:39:47+00:00",
-            "age_hours": 173.6,
+            "age_hours": 173.98,
             "score_contribution": 3.2,
             "strong": false,
             "relevance": "direct"
@@ -55978,7 +55978,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=5633c464d0507cf883f5a52e34d897949d42cf3eaddca89f2653b80699257149",
             "published_at": "2026-11-27T02:26:40+00:00",
-            "age_hours": 176.82,
+            "age_hours": 177.2,
             "score_contribution": 2.4,
             "strong": false,
             "relevance": "provider_related"
@@ -55991,7 +55991,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b541b45d266c621aff027e8c1fe129e975955b6097c5e2668b5e1bf1163370a9",
             "published_at": "2026-12-04T04:10:50+00:00",
-            "age_hours": 7.09,
+            "age_hours": 7.47,
             "score_contribution": 20.0,
             "relevance": "direct"
           },
@@ -56001,7 +56001,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0a26ab251a10bd99835e76fc1f6cee094387905a12dfc006c06b96ea18f7f777",
             "published_at": "2026-12-04T03:24:18+00:00",
-            "age_hours": 7.86,
+            "age_hours": 8.24,
             "score_contribution": 20.0,
             "relevance": "direct"
           }
@@ -57707,7 +57707,7 @@
         "primary_headline": "LUMIQ Launches ClaimsCone 360, Built on AWS, to Bring Agentic AI to the Full Insurance Claims Lifecycle across P&C, Motor, Life and General Insurance",
         "primary_event_type": "product_or_launch",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 7.77,
+        "primary_event_age_hours": 8.15,
         "catalyst_type": "product_or_launch",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -57720,7 +57720,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=42b277df7612ced2ae7aab5f87b80ceee91b0142d59a12e13d02afed14d91139",
             "published_at": "2026-12-04T07:31:42+00:00",
-            "age_hours": 3.74,
+            "age_hours": 4.12,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -57731,7 +57731,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f",
             "published_at": "2026-12-04T06:10:13+00:00",
-            "age_hours": 5.1,
+            "age_hours": 5.48,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -57742,7 +57742,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400",
             "published_at": "2026-12-04T04:58:00+00:00",
-            "age_hours": 6.3,
+            "age_hours": 6.68,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -57753,7 +57753,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8ac72acd408066c17b2568849b9fb09b32e9a89420d63fad9d9121e7ff220709",
             "published_at": "2026-12-04T03:30:06+00:00",
-            "age_hours": 7.76,
+            "age_hours": 8.15,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -57764,7 +57764,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cb8a26c2ad90312e5eb407c617fef622381d0c896561bf07db6cfa8a9a26df77",
             "published_at": "2026-12-04T03:30:00+00:00",
-            "age_hours": 7.77,
+            "age_hours": 8.15,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -57775,7 +57775,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=75a3c9678c0639a99340db30b6c6d9a7a047788897092d046fd8e7b43677f862",
             "published_at": "2026-12-04T03:21:21+00:00",
-            "age_hours": 7.91,
+            "age_hours": 8.29,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -57786,7 +57786,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9784239d9187545ef7d4ff07245a066f984a9e92537e5aaa5a2dfaf886967d7a",
             "published_at": "2026-12-04T02:16:14+00:00",
-            "age_hours": 9.0,
+            "age_hours": 9.38,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -57797,7 +57797,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=81f3842a09ce62e5dd38d71b3cda25391271b87cbc014ed7df4d6b063731b06d",
             "published_at": "2026-12-04T02:06:12+00:00",
-            "age_hours": 9.16,
+            "age_hours": 9.54,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -57810,7 +57810,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4a0e2acac3f6bb8252ddbc9210bc9538b04c4c5dc6dab5d2099aeb75e837b941",
             "published_at": "2026-12-04T01:11:52+00:00",
-            "age_hours": 10.07,
+            "age_hours": 10.45,
             "score_contribution": 30.0,
             "relevance": "direct"
           }
@@ -59505,7 +59505,7 @@
         "primary_headline": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 21.75,
+        "primary_event_age_hours": 22.13,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -59518,7 +59518,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fb38bbb5022fcdd36140c6b2a43fbdb0adecd22ec277d3004d5032a7d72e9a00",
             "published_at": "2026-12-03T21:26:00+00:00",
-            "age_hours": 13.83,
+            "age_hours": 14.21,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -59529,7 +59529,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2f8343f5ee7d492857cfcfb1e7b05f87114521293ed209636285ec47830498a2",
             "published_at": "2026-12-03T17:11:00+00:00",
-            "age_hours": 18.08,
+            "age_hours": 18.46,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -59540,7 +59540,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2dbf04b06753431b45f39f86bad6bd66d6533309e398b8f8ce2da89e732e27b2",
             "published_at": "2026-12-03T13:31:00+00:00",
-            "age_hours": 21.75,
+            "age_hours": 22.13,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -59551,7 +59551,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a4372edf30da3fb8820ad17402a0b9e340b4d810c77136d76ef25d23fbb098ee",
             "published_at": "2026-12-03T13:11:30+00:00",
-            "age_hours": 22.07,
+            "age_hours": 22.46,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -59562,7 +59562,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d49693933b8b3613d858018baf2f0f89b100cbfca3789c9f48edfeccd94dd0bf",
             "published_at": "2026-12-03T12:25:05+00:00",
-            "age_hours": 22.85,
+            "age_hours": 23.23,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -59573,7 +59573,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=93d4535bdc45c28b01f0048df8f0aeb883d9f3c27c7c075dea204ac9c21aba10",
             "published_at": "2026-12-03T11:50:55+00:00",
-            "age_hours": 23.42,
+            "age_hours": 23.8,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -59584,7 +59584,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=006ffea21394eb451815984a00c68899fb81679813d3a55534c1b075c052eada",
             "published_at": "2026-12-03T11:47:35+00:00",
-            "age_hours": 23.47,
+            "age_hours": 23.85,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -59595,7 +59595,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d6b04789a0beac218bd6c206e34828bfcf7f550ffb8c178b476deab5dd272ffb",
             "published_at": "2026-12-02T20:47:28+00:00",
-            "age_hours": 38.48,
+            "age_hours": 38.86,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -59608,7 +59608,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=261c686f8f2f1d8347b42805ec363d4a680481f4913ad7b3df3a98272fba65ad",
             "published_at": "2026-12-03T12:26:00+00:00",
-            "age_hours": 22.83,
+            "age_hours": 23.21,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -61303,7 +61303,7 @@
         "primary_headline": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 18.08,
+        "primary_event_age_hours": 18.46,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -61316,7 +61316,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e17ca91cfe8953ed987b4ff102b451bdd6f758862830ec76f49aca9796b14765",
             "published_at": "2026-12-03T21:26:11+00:00",
-            "age_hours": 13.83,
+            "age_hours": 14.21,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -61327,7 +61327,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2f8343f5ee7d492857cfcfb1e7b05f87114521293ed209636285ec47830498a2",
             "published_at": "2026-12-03T17:11:00+00:00",
-            "age_hours": 18.08,
+            "age_hours": 18.46,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -61338,7 +61338,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f8a9c3e7e7500fc1a6853e69fcceb178667dd364fcc58f56d0f88d4bf6671ddb",
             "published_at": "2026-12-03T17:00:00+00:00",
-            "age_hours": 18.27,
+            "age_hours": 18.65,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -61349,7 +61349,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2dbf04b06753431b45f39f86bad6bd66d6533309e398b8f8ce2da89e732e27b2",
             "published_at": "2026-12-03T13:31:00+00:00",
-            "age_hours": 21.75,
+            "age_hours": 22.13,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -61360,7 +61360,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a4372edf30da3fb8820ad17402a0b9e340b4d810c77136d76ef25d23fbb098ee",
             "published_at": "2026-12-03T13:11:30+00:00",
-            "age_hours": 22.07,
+            "age_hours": 22.46,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -61371,7 +61371,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ee60971fd7e3eac8cbcf2143f051827d86648d9cef0a881c4a7ba6cf45dffc56",
             "published_at": "2026-12-03T12:30:00+00:00",
-            "age_hours": 22.77,
+            "age_hours": 23.15,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -61382,7 +61382,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=006ffea21394eb451815984a00c68899fb81679813d3a55534c1b075c052eada",
             "published_at": "2026-12-03T11:47:35+00:00",
-            "age_hours": 23.47,
+            "age_hours": 23.85,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -61393,7 +61393,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d6b04789a0beac218bd6c206e34828bfcf7f550ffb8c178b476deab5dd272ffb",
             "published_at": "2026-12-02T20:47:28+00:00",
-            "age_hours": 38.48,
+            "age_hours": 38.86,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -61406,7 +61406,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=261c686f8f2f1d8347b42805ec363d4a680481f4913ad7b3df3a98272fba65ad",
             "published_at": "2026-12-03T12:26:00+00:00",
-            "age_hours": 22.83,
+            "age_hours": 23.21,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -64550,7 +64550,7 @@
   },
   "validation": {
     "version": "validation_scorecard_v2",
-    "generated_at": "2026-12-04T11:15:59.738016+00:00",
+    "generated_at": "2026-12-04T11:38:49.392151+00:00",
     "validation_status": "early_evidence",
     "not_high_precision_warning": "Do not call this high precision until forward validation proves it.",
     "pending_forecasts": 21,
@@ -65861,7 +65861,7 @@
   },
   "model_leaderboard": {
     "version": "stock_model_leaderboard_v1",
-    "generated_at": "2026-12-04T11:15:59.980592+00:00",
+    "generated_at": "2026-12-04T11:38:49.603724+00:00",
     "active_baseline": "stock_radar_baseline_v1",
     "validation_status": "validated",
     "models": [
@@ -65968,7 +65968,7 @@
   },
   "data_quality": {
     "version": "data_quality_report_v1",
-    "generated_at": "2026-12-04T11:15:59.980650+00:00",
+    "generated_at": "2026-12-04T11:38:49.603784+00:00",
     "score": 66,
     "latest_data_date": "2026-12-03",
     "expected_latest_trading_date": "2026-12-03",
@@ -66022,7 +66022,7 @@
   },
   "agency_review": {
     "version": "radar_agency_review_v1",
-    "generated_at": "2026-12-04T11:15:59.983746+00:00",
+    "generated_at": "2026-12-04T11:38:49.619079+00:00",
     "source_framework": "msitarzewski/agency-agents",
     "source_method": "specialist_agents_quality_gates_evidence_review",
     "overall_decision": "观察",
