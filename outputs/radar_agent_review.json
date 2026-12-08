@@ -1,25 +1,25 @@
 {
   "version": "radar_agency_review_v1",
-  "generated_at": "2026-12-05T09:36:03.043452+00:00",
+  "generated_at": "2026-12-08T02:49:47.457340+00:00",
   "source_framework": "msitarzewski/agency-agents",
   "source_method": "specialist_agents_quality_gates_evidence_review",
   "overall_decision": "防守",
-  "agency_quality_gate": "不通过",
+  "agency_quality_gate": "谨慎通过",
   "market_permission": "防守优先；候选降级，避免把弱信号当成机会。",
   "top10_metric_snapshot": {
     "top10_count": 3,
     "top5_count": 3,
     "strong_edge_count": 0,
     "moderate_edge_count": 3,
-    "avg_top5_elasticity_score": 20.38,
-    "avg_top5_confluence_score": 58.45,
-    "avg_top5_expectation_gap_score": 51.99,
-    "avg_top5_payoff_quality_score": 51.7,
-    "avg_top5_execution_quality_score": 54.21,
-    "avg_top5_risk_score": 26.13,
-    "min_top5_confluence_score": 49.56,
-    "min_top5_expectation_gap_score": 43.98,
-    "top_sector": "Cloud Software",
+    "avg_top5_elasticity_score": 38.74,
+    "avg_top5_confluence_score": 63.29,
+    "avg_top5_expectation_gap_score": 59.51,
+    "avg_top5_payoff_quality_score": 51.96,
+    "avg_top5_execution_quality_score": 57.19,
+    "avg_top5_risk_score": 15.67,
+    "min_top5_confluence_score": 53.51,
+    "min_top5_expectation_gap_score": 54.0,
+    "top_sector": "Crypto Proxy",
     "top_sector_count": 1,
     "top_candidate_type": "pullback_reversal_setup",
     "top_candidate_type_count": 3,
@@ -31,9 +31,9 @@
     "top10_quote_confirming_count": 0,
     "top10_quote_failed_count": 0,
     "top10_quote_missing_count": 0,
-    "top10_signal_confirmed_count": 1,
-    "top10_signal_partial_count": 0,
-    "top10_signal_blocked_count": 2
+    "top10_signal_confirmed_count": 0,
+    "top10_signal_partial_count": 2,
+    "top10_signal_blocked_count": 1
   },
   "agent_findings": [
     {
@@ -49,23 +49,23 @@
       "agent_name": "板块主线代理",
       "status": "pass",
       "conclusion": "先判断资金主线，再允许个股进入高等级机会。",
-      "evidence": "top_sector=Cloud Software(1); top_type=pullback_reversal_setup(3)",
+      "evidence": "top_sector=Crypto Proxy(1); top_type=pullback_reversal_setup(3)",
       "warnings": []
     },
     {
       "agent_name": "预期差代理",
-      "status": "fail",
+      "status": "warn",
       "conclusion": "验证催化、成交和价格是否真的形成超预期，而不是只靠热度。",
-      "evidence": "avg_top5_gap=51.99; min_top5_gap=43.98; confirmed_signal_count=1",
+      "evidence": "avg_top5_gap=59.51; min_top5_gap=54.0; confirmed_signal_count=0",
       "warnings": [
-        "预期差不足，容易变成表面热闹但没有交易价值。"
+        "Top 5 平均预期差尚可，但最低预期差偏弱。"
       ]
     },
     {
       "agent_name": "执行质量代理",
       "status": "pass",
       "conclusion": "检查触发价、失效价、赔率质量和流动性是否可执行。",
-      "evidence": "avg_payoff=51.7; avg_execution=54.21; avg_risk=26.13",
+      "evidence": "avg_payoff=51.96; avg_execution=57.19; avg_risk=15.67",
       "warnings": []
     },
     {
@@ -84,14 +84,15 @@
       "evidence": "proxy_squeeze=3; low_sample=3; liquidity_risk=0",
       "warnings": [
         "部分逼空/期权信号仍是 proxy，不能当成真实空头或期权数据。",
-        "部分历史相似样本不足，不能把相似样本结论当作验证。"
+        "部分历史相似样本不足，不能把相似样本结论当作验证。",
+        "Top 10 没有真实共振候选，只能观察，不能进攻。"
       ]
     },
     {
       "agent_name": "验证代理",
       "status": "warn",
       "conclusion": "检查 Forecast Ledger、Baseline/Challenger 和前向样本是否支持模型升级。",
-      "evidence": "validation=early_evidence; completed=2514; leaderboard=validated",
+      "evidence": "validation=early_evidence; completed=2535; leaderboard=validated",
       "warnings": [
         "已有早期样本，但还没有达到 30-60 个交易日前向验证标准。"
       ]
@@ -117,48 +118,45 @@
   "top_candidate_agent_notes": [
     {
       "rank": 1,
-      "ticker": "ADBE",
+      "ticker": "MSTR",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 57.78; 预期差 58; 赔率 52.65; 风险 36.5; 闸门 不具备高置信优势; 信号 blocked",
-      "trigger": 221.2197,
-      "invalidation": 213.38,
-      "warnings": [
-        "风险标记：weak_close_distribution_risk",
-        "历史相似样本不足",
-        "逼空/期权相关数据为 proxy",
-        "精准闸门未通过",
-        "信号闸门：技术结构未确认 / 成交量没有形成确认 / 板块主线不够强"
-      ]
-    },
-    {
-      "rank": 2,
-      "ticker": "NFLX",
-      "candidate_type": "pullback_reversal_setup",
-      "agency_verdict": "可观察候选",
-      "key_check": "共振 49.56; 预期差 43.98; 赔率 56.25; 风险 20.0; 闸门 不具备高置信优势; 信号 blocked",
-      "trigger": 58.7767,
-      "invalidation": 56.56,
-      "warnings": [
-        "风险标记：weak_close_distribution_risk",
-        "历史相似样本不足",
-        "逼空/期权相关数据为 proxy",
-        "精准闸门未通过",
-        "信号闸门：催化不足或没有确认新闻 / 技术结构未确认 / 成交量没有形成确认 / 板块主线不够强 / 预期差不足"
-      ]
-    },
-    {
-      "rank": 3,
-      "ticker": "LLY",
-      "candidate_type": "pullback_reversal_setup",
-      "agency_verdict": "可观察候选",
-      "key_check": "共振 68; 预期差 54; 赔率 46.2; 风险 21.9; 闸门 不具备高置信优势; 信号 confirmed",
-      "trigger": 1439.477,
-      "invalidation": 1333.22,
+      "key_check": "共振 76.4; 预期差 66.54; 赔率 51.27; 风险 12.0; 闸门 不具备高置信优势; 信号 partial",
+      "trigger": 66.1111,
+      "invalidation": 62.8446,
       "warnings": [
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
         "精准闸门未通过"
+      ]
+    },
+    {
+      "rank": 2,
+      "ticker": "MSFT",
+      "candidate_type": "pullback_reversal_setup",
+      "agency_verdict": "可观察候选",
+      "key_check": "共振 59.97; 预期差 54; 赔率 50.87; 风险 23.0; 闸门 不具备高置信优势; 信号 partial",
+      "trigger": 463.8674,
+      "invalidation": 446.13,
+      "warnings": [
+        "历史相似样本不足",
+        "逼空/期权相关数据为 proxy",
+        "精准闸门未通过"
+      ]
+    },
+    {
+      "rank": 3,
+      "ticker": "ARM",
+      "candidate_type": "pullback_reversal_setup",
+      "agency_verdict": "可观察候选",
+      "key_check": "共振 53.51; 预期差 58; 赔率 53.75; 风险 12.0; 闸门 不具备高置信优势; 信号 blocked",
+      "trigger": 156.3116,
+      "invalidation": 143.55,
+      "warnings": [
+        "历史相似样本不足",
+        "逼空/期权相关数据为 proxy",
+        "精准闸门未通过",
+        "信号闸门：催化不足或没有确认新闻 / 技术结构未确认 / 成交量没有形成确认 / 板块主线不够强"
       ]
     }
   ],
@@ -167,7 +165,8 @@
     "逼空/期权相关评分包含 proxy，不是真实 short interest / options 数据。",
     "市场路径偏防守，个股信号必须降级处理。",
     "部分逼空/期权信号仍是 proxy，不能当成真实空头或期权数据。",
-    "部分历史相似样本不足，不能把相似样本结论当作验证。"
+    "部分历史相似样本不足，不能把相似样本结论当作验证。",
+    "Top 10 没有真实共振候选，只能观察，不能进攻。"
   ],
   "not_trading_advice": "这是次日高弹性概率雷达，不是投资建议、买卖指令或仓位建议。"
 }
