@@ -1,6 +1,6 @@
 {
   "version": "radar_agency_review_v1",
-  "generated_at": "2026-12-09T00:34:57.574689+00:00",
+  "generated_at": "2026-12-09T01:22:11.805208+00:00",
   "source_framework": "msitarzewski/agency-agents",
   "source_method": "specialist_agents_quality_gates_evidence_review",
   "overall_decision": "防守",
@@ -11,24 +11,24 @@
     "top5_count": 3,
     "strong_edge_count": 0,
     "moderate_edge_count": 3,
-    "avg_top5_elasticity_score": 34.59,
-    "avg_top5_confluence_score": 70.15,
-    "avg_top5_expectation_gap_score": 58.0,
-    "avg_top5_payoff_quality_score": 57.51,
-    "avg_top5_execution_quality_score": 59.78,
-    "avg_top5_risk_score": 21.9,
-    "min_top5_confluence_score": 67.0,
+    "avg_top5_elasticity_score": 38.86,
+    "avg_top5_confluence_score": 66.11,
+    "avg_top5_expectation_gap_score": 60.61,
+    "avg_top5_payoff_quality_score": 58.32,
+    "avg_top5_execution_quality_score": 60.89,
+    "avg_top5_risk_score": 12.0,
+    "min_top5_confluence_score": 50.88,
     "min_top5_expectation_gap_score": 58.0,
     "top_sector": "Mega Cap Tech",
     "top_sector_count": 1,
     "top_candidate_type": "pullback_reversal_setup",
-    "top_candidate_type_count": 3,
+    "top_candidate_type_count": 2,
     "top5_high_liquidity_risk_count": 0,
     "top10_high_liquidity_risk_count": 0,
     "top10_high_volatility_risk_count": 0,
     "top10_low_sample_warning_count": 3,
     "top10_proxy_squeeze_count": 3,
-    "top10_quote_confirming_count": 0,
+    "top10_quote_confirming_count": 1,
     "top10_quote_failed_count": 0,
     "top10_quote_missing_count": 0,
     "top10_signal_confirmed_count": 0,
@@ -42,6 +42,7 @@
       "conclusion": "检查 SPY/QQQ/IWM/VIX 与数据新鲜度是否支持次日机会筛选。",
       "evidence": "market_state=defense; freshness=partial_fallback; strong_edge_count=0",
       "warnings": [
+        "存在数据新鲜度或降级警告，需要盘前再次刷新确认。",
         "市场路径偏防守，个股信号必须降级处理。"
       ]
     },
@@ -49,14 +50,14 @@
       "agent_name": "板块主线代理",
       "status": "pass",
       "conclusion": "先判断资金主线，再允许个股进入高等级机会。",
-      "evidence": "top_sector=Mega Cap Tech(1); top_type=pullback_reversal_setup(3)",
+      "evidence": "top_sector=Mega Cap Tech(1); top_type=pullback_reversal_setup(2)",
       "warnings": []
     },
     {
       "agent_name": "预期差代理",
       "status": "warn",
       "conclusion": "验证催化、成交和价格是否真的形成超预期，而不是只靠热度。",
-      "evidence": "avg_top5_gap=58.0; min_top5_gap=58.0; confirmed_signal_count=0",
+      "evidence": "avg_top5_gap=60.61; min_top5_gap=58.0; confirmed_signal_count=0",
       "warnings": [
         "Top 5 平均预期差尚可，但最低预期差偏弱。"
       ]
@@ -65,14 +66,14 @@
       "agent_name": "执行质量代理",
       "status": "pass",
       "conclusion": "检查触发价、失效价、赔率质量和流动性是否可执行。",
-      "evidence": "avg_payoff=57.51; avg_execution=59.78; avg_risk=21.9",
+      "evidence": "avg_payoff=58.32; avg_execution=60.89; avg_risk=12.0",
       "warnings": []
     },
     {
       "agent_name": "当前价确认代理",
       "status": "warn",
       "conclusion": "检查 Finnhub quote 是否支持 Top 候选仍沿主路径运行。",
-      "evidence": "confirming=0; failed=0; missing=0",
+      "evidence": "confirming=1; failed=0; missing=0",
       "warnings": [
         "当前价确认数量偏少，盘前/盘中需要再次刷新。"
       ]
@@ -83,6 +84,7 @@
       "conclusion": "默认怀疑一切表面强势，专查旧数据、proxy、流动性、小样本和冲高回落风险。",
       "evidence": "proxy_squeeze=3; low_sample=3; liquidity_risk=0",
       "warnings": [
+        "页面必须显示 stale warning；不能把降级数据伪装成今日预测。",
         "部分逼空/期权信号仍是 proxy，不能当成真实空头或期权数据。",
         "部分历史相似样本不足，不能把相似样本结论当作验证。",
         "Top 10 没有真实共振候选，只能观察，不能进攻。"
@@ -121,9 +123,9 @@
       "ticker": "AAPL",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 75.57; 预期差 58; 赔率 66.02; 风险 12.0; 闸门 不具备高置信优势; 信号 partial",
-      "trigger": 357.6298,
-      "invalidation": 340.56,
+      "key_check": "共振 75.64; 预期差 58; 赔率 61.78; 风险 12.0; 闸门 不具备高置信优势; 信号 partial",
+      "trigger": 352.9969,
+      "invalidation": 338.3,
       "warnings": [
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
@@ -132,14 +134,13 @@
     },
     {
       "rank": 2,
-      "ticker": "ADBE",
+      "ticker": "ORCL",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 67.89; 预期差 58; 赔率 53.24; 风险 41.7; 闸门 不具备高置信优势; 信号 partial",
-      "trigger": 223.2133,
-      "invalidation": 213.38,
+      "key_check": "共振 71.81; 预期差 65.82; 赔率 56.48; 风险 12.0; 闸门 不具备高置信优势; 信号 partial",
+      "trigger": 96.2967,
+      "invalidation": 91.9945,
       "warnings": [
-        "风险标记：news_reversal_or_event_risk",
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
         "精准闸门未通过"
@@ -147,24 +148,26 @@
     },
     {
       "rank": 3,
-      "ticker": "SMCI",
-      "candidate_type": "pullback_reversal_setup",
+      "ticker": "NVDA",
+      "candidate_type": "oversold_bounce",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 67; 预期差 58; 赔率 53.28; 风险 12.0; 闸门 不具备高置信优势; 信号 blocked",
-      "trigger": 22.6974,
-      "invalidation": 21.02,
+      "key_check": "共振 50.88; 预期差 58; 赔率 56.69; 风险 12.0; 闸门 不具备高置信优势; 信号 blocked",
+      "trigger": 132.9639,
+      "invalidation": 124.5,
       "warnings": [
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
         "精准闸门未通过",
-        "信号闸门：板块主线不够强"
+        "信号闸门：催化不足或没有确认新闻 / 技术结构未确认 / 成交量没有形成确认 / 板块主线不够强"
       ]
     }
   ],
   "hard_warnings": [
+    "存在 stale warning 或数据源降级，页面不得假装是完全新鲜数据。",
     "市场路径偏防守，所有个股等级应自动压低。",
     "逼空/期权相关评分包含 proxy，不是真实 short interest / options 数据。",
     "市场路径偏防守，个股信号必须降级处理。",
+    "页面必须显示 stale warning；不能把降级数据伪装成今日预测。",
     "部分逼空/期权信号仍是 proxy，不能当成真实空头或期权数据。",
     "部分历史相似样本不足，不能把相似样本结论当作验证。",
     "Top 10 没有真实共振候选，只能观察，不能进攻。"
