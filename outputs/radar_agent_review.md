@@ -2,7 +2,7 @@
 
 - version: `radar_agency_review_v1`
 - source_framework: `msitarzewski/agency-agents`
-- generated_at: `2026-12-10T10:47:29.390429+00:00`
+- generated_at: `2026-12-10T11:27:35.642202+00:00`
 - overall_decision: `防守`
 - agency_quality_gate: `不通过`
 - market_permission: `防守优先；候选降级，避免把弱信号当成机会。`
@@ -35,14 +35,14 @@
 
 - status: `fail`
 - conclusion: 验证催化、成交和价格是否真的形成超预期，而不是只靠热度。
-- evidence: avg_top5_gap=51.01; min_top5_gap=45.03; confirmed_signal_count=0
+- evidence: avg_top5_gap=53.4; min_top5_gap=52.19; confirmed_signal_count=0
 - warning: 预期差不足，容易变成表面热闹但没有交易价值。
 
 ### 执行质量代理
 
 - status: `pass`
 - conclusion: 检查触发价、失效价、赔率质量和流动性是否可执行。
-- evidence: avg_payoff=63.42; avg_execution=59.95; avg_risk=22.73
+- evidence: avg_payoff=64.22; avg_execution=60.76; avg_risk=19.06
 
 ### 当前价确认代理
 
@@ -85,7 +85,7 @@
 
 | Rank | Ticker | Verdict | Key Check | Warnings |
 | ---: | --- | --- | --- | --- |
-| 1 | JPM | 可观察候选 | 共振 61.85; 预期差 45.03; 赔率 59.2; 风险 23.0; 闸门 不具备高置信优势; 信号 blocked | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 / 信号闸门：板块主线不够强 |
+| 1 | JPM | 可观察候选 | 共振 67; 预期差 52.19; 赔率 61.61; 风险 12.0; 闸门 不具备高置信优势; 信号 blocked | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 / 信号闸门：板块主线不够强 |
 | 2 | AAPL | 可观察候选 | 共振 63; 预期差 54; 赔率 60.55; 风险 24.38; 闸门 不具备高置信优势; 信号 blocked | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 / 信号闸门：催化不足或没有确认新闻 / 成交量没有形成确认 / 板块主线不够强 / 预期差不足 |
 | 3 | COST | 可观察候选 | 共振 47.48; 预期差 54; 赔率 70.5; 风险 20.8; 闸门 不具备高置信优势; 信号 blocked | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 / 信号闸门：催化不足或没有确认新闻 / 技术结构未确认 / 成交量没有形成确认 / 板块主线不够强 / 预期差不足 |
 
