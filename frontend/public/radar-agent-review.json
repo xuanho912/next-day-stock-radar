@@ -1,24 +1,24 @@
 {
   "version": "radar_agency_review_v1",
-  "generated_at": "2026-12-15T15:05:42.749212+00:00",
+  "generated_at": "2026-12-15T16:13:53.985790+00:00",
   "source_framework": "msitarzewski/agency-agents",
   "source_method": "specialist_agents_quality_gates_evidence_review",
   "overall_decision": "防守",
-  "agency_quality_gate": "谨慎通过",
+  "agency_quality_gate": "不通过",
   "market_permission": "防守优先；候选降级，避免把弱信号当成机会。",
   "top10_metric_snapshot": {
     "top10_count": 3,
     "top5_count": 3,
     "strong_edge_count": 0,
     "moderate_edge_count": 3,
-    "avg_top5_elasticity_score": 29.12,
-    "avg_top5_confluence_score": 62.85,
-    "avg_top5_expectation_gap_score": 58.72,
-    "avg_top5_payoff_quality_score": 54.57,
-    "avg_top5_execution_quality_score": 56.17,
-    "avg_top5_risk_score": 21.17,
-    "min_top5_confluence_score": 59.02,
-    "min_top5_expectation_gap_score": 54.0,
+    "avg_top5_elasticity_score": 27.47,
+    "avg_top5_confluence_score": 60.79,
+    "avg_top5_expectation_gap_score": 54.19,
+    "avg_top5_payoff_quality_score": 53.34,
+    "avg_top5_execution_quality_score": 58.12,
+    "avg_top5_risk_score": 23.46,
+    "min_top5_confluence_score": 56.08,
+    "min_top5_expectation_gap_score": 40.4,
     "top_sector": "Nuclear / Power",
     "top_sector_count": 1,
     "top_candidate_type": "pullback_reversal_setup",
@@ -32,8 +32,8 @@
     "top10_quote_failed_count": 0,
     "top10_quote_missing_count": 0,
     "top10_signal_confirmed_count": 0,
-    "top10_signal_partial_count": 0,
-    "top10_signal_blocked_count": 3
+    "top10_signal_partial_count": 1,
+    "top10_signal_blocked_count": 2
   },
   "agent_findings": [
     {
@@ -54,18 +54,18 @@
     },
     {
       "agent_name": "预期差代理",
-      "status": "warn",
+      "status": "fail",
       "conclusion": "验证催化、成交和价格是否真的形成超预期，而不是只靠热度。",
-      "evidence": "avg_top5_gap=58.72; min_top5_gap=54.0; confirmed_signal_count=0",
+      "evidence": "avg_top5_gap=54.19; min_top5_gap=40.4; confirmed_signal_count=0",
       "warnings": [
-        "Top 5 平均预期差尚可，但最低预期差偏弱。"
+        "预期差不足，容易变成表面热闹但没有交易价值。"
       ]
     },
     {
       "agent_name": "执行质量代理",
       "status": "pass",
       "conclusion": "检查触发价、失效价、赔率质量和流动性是否可执行。",
-      "evidence": "avg_payoff=54.57; avg_execution=56.17; avg_risk=21.17",
+      "evidence": "avg_payoff=53.34; avg_execution=58.12; avg_risk=23.46",
       "warnings": []
     },
     {
@@ -136,7 +136,7 @@
       "ticker": "LLY",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 59.02; 预期差 58; 赔率 69.36; 风险 23.0; 闸门 不具备高置信优势; 信号 blocked",
+      "key_check": "共振 59.29; 预期差 58; 赔率 69.49; 风险 20.8; 闸门 不具备高置信优势; 信号 blocked",
       "trigger": 1377.9269,
       "invalidation": 1338.8097,
       "warnings": [
@@ -148,17 +148,17 @@
     },
     {
       "rank": 3,
-      "ticker": "TSLA",
+      "ticker": "NOW",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 62.53; 预期差 54; 赔率 45.08; 风险 28.5; 闸门 不具备高置信优势; 信号 blocked",
-      "trigger": 367.3759,
-      "invalidation": 343.6,
+      "key_check": "共振 56.08; 预期差 40.4; 赔率 41.25; 风险 37.58; 闸门 不具备高置信优势; 信号 partial",
+      "trigger": 79.0036,
+      "invalidation": 75.48,
       "warnings": [
+        "风险标记：news_reversal_or_event_risk",
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
-        "精准闸门未通过",
-        "信号闸门：板块主线不够强"
+        "精准闸门未通过"
       ]
     }
   ],
