@@ -2,9 +2,9 @@
 
 - score: `66`
 - latest_data_date: `2026-12-14`
-- expected_latest_trading_date: `2026-12-14`
+- expected_latest_trading_date: `2026-12-15`
 - data_freshness_status: `partial_fallback`
-- stale_warning: `False`
+- stale_warning: `True`
 - candidate_count: `62`
 
 ## 数据源状态
