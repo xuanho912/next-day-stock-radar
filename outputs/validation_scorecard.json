@@ -1,13 +1,13 @@
 {
   "version": "validation_scorecard_v2",
-  "generated_at": "2026-12-16T22:43:15.553344+00:00",
+  "generated_at": "2026-12-17T01:29:42.623309+00:00",
   "validation_status": "early_evidence",
   "not_high_precision_warning": "Do not call this high precision until forward validation proves it.",
-  "pending_forecasts": 21,
+  "pending_forecasts": 41,
   "completed_next_day_forecasts": 2678,
   "baseline": {
-    "total_forecasts": 2699,
-    "pending_forecasts": 21,
+    "total_forecasts": 2719,
+    "pending_forecasts": 41,
     "completed_next_day_forecasts": 2678,
     "top_10_avg_next_day_volatility": 0.086194,
     "top_10_next_day_direction_hit_rate": 0.112664,
@@ -38,8 +38,8 @@
     "high_risk_candidates_more_volatile": false
   },
   "challenger": {
-    "total_forecasts": 2700,
-    "pending_forecasts": 21,
+    "total_forecasts": 2720,
+    "pending_forecasts": 41,
     "completed_next_day_forecasts": 2679,
     "top_10_avg_next_day_volatility": 0.08693,
     "top_10_next_day_direction_hit_rate": 0.097198,
@@ -112,8 +112,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "defense": {
-      "total_forecasts": 1372,
-      "pending_forecasts": 21,
+      "total_forecasts": 1392,
+      "pending_forecasts": 41,
       "completed_next_day_forecasts": 1351,
       "top_10_avg_next_day_volatility": 0.127278,
       "top_10_next_day_direction_hit_rate": 0.012478,
@@ -178,8 +178,8 @@
   },
   "by_sector": {
     "AI / Semiconductors": {
-      "total_forecasts": 458,
-      "pending_forecasts": 3,
+      "total_forecasts": 462,
+      "pending_forecasts": 7,
       "completed_next_day_forecasts": 455,
       "top_10_avg_next_day_volatility": 0.208372,
       "top_10_next_day_direction_hit_rate": 0.166667,
@@ -242,8 +242,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "AI Software": {
-      "total_forecasts": 126,
-      "pending_forecasts": 0,
+      "total_forecasts": 127,
+      "pending_forecasts": 1,
       "completed_next_day_forecasts": 126,
       "top_10_avg_next_day_volatility": 0.087531,
       "top_10_next_day_direction_hit_rate": 0.035088,
@@ -306,8 +306,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "Biotech": {
-      "total_forecasts": 115,
-      "pending_forecasts": 0,
+      "total_forecasts": 116,
+      "pending_forecasts": 1,
       "completed_next_day_forecasts": 115,
       "top_10_avg_next_day_volatility": 0.072374,
       "top_10_next_day_direction_hit_rate": 0.061224,
@@ -370,8 +370,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "China ADR": {
-      "total_forecasts": 90,
-      "pending_forecasts": 0,
+      "total_forecasts": 91,
+      "pending_forecasts": 1,
       "completed_next_day_forecasts": 90,
       "top_10_avg_next_day_volatility": 0.044041,
       "top_10_next_day_direction_hit_rate": 0.102564,
@@ -402,8 +402,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "China ADR / AI": {
-      "total_forecasts": 72,
-      "pending_forecasts": 1,
+      "total_forecasts": 73,
+      "pending_forecasts": 2,
       "completed_next_day_forecasts": 71,
       "top_10_avg_next_day_volatility": 0.035122,
       "top_10_next_day_direction_hit_rate": 0.054054,
@@ -498,8 +498,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "Consumer Internet": {
-      "total_forecasts": 145,
-      "pending_forecasts": 2,
+      "total_forecasts": 148,
+      "pending_forecasts": 5,
       "completed_next_day_forecasts": 143,
       "top_10_avg_next_day_volatility": 0.037633,
       "top_10_next_day_direction_hit_rate": 0.044776,
@@ -562,8 +562,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "Crypto Miners": {
-      "total_forecasts": 64,
-      "pending_forecasts": 2,
+      "total_forecasts": 65,
+      "pending_forecasts": 3,
       "completed_next_day_forecasts": 62,
       "top_10_avg_next_day_volatility": 0.120353,
       "top_10_next_day_direction_hit_rate": 0.068966,
@@ -626,8 +626,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "Financial Leaders": {
-      "total_forecasts": 182,
-      "pending_forecasts": 3,
+      "total_forecasts": 183,
+      "pending_forecasts": 4,
       "completed_next_day_forecasts": 179,
       "top_10_avg_next_day_volatility": 0.02154,
       "top_10_next_day_direction_hit_rate": 0.126437,
@@ -658,8 +658,8 @@
       "high_risk_candidates_more_volatile": true
     },
     "Fintech / Trading": {
-      "total_forecasts": 42,
-      "pending_forecasts": 1,
+      "total_forecasts": 43,
+      "pending_forecasts": 2,
       "completed_next_day_forecasts": 41,
       "top_10_avg_next_day_volatility": 0.075626,
       "top_10_next_day_direction_hit_rate": 0.083333,
@@ -722,8 +722,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "High Beta / EV": {
-      "total_forecasts": 140,
-      "pending_forecasts": 1,
+      "total_forecasts": 142,
+      "pending_forecasts": 3,
       "completed_next_day_forecasts": 139,
       "top_10_avg_next_day_volatility": 0.063137,
       "top_10_next_day_direction_hit_rate": 0.145833,
@@ -818,8 +818,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "Nuclear / Power": {
-      "total_forecasts": 214,
-      "pending_forecasts": 2,
+      "total_forecasts": 218,
+      "pending_forecasts": 6,
       "completed_next_day_forecasts": 212,
       "top_10_avg_next_day_volatility": 0.063079,
       "top_10_next_day_direction_hit_rate": 0.193548,
@@ -1044,8 +1044,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "no_edge": {
-      "total_forecasts": 2356,
-      "pending_forecasts": 21,
+      "total_forecasts": 2376,
+      "pending_forecasts": 41,
       "completed_next_day_forecasts": 2335,
       "top_10_avg_next_day_volatility": 0.05277,
       "top_10_next_day_direction_hit_rate": 0.0,
@@ -1206,8 +1206,8 @@
       "high_risk_candidates_more_volatile": false
     },
     "NO_EDGE": {
-      "total_forecasts": 2398,
-      "pending_forecasts": 21,
+      "total_forecasts": 2418,
+      "pending_forecasts": 41,
       "completed_next_day_forecasts": 2377,
       "top_10_avg_next_day_volatility": 0.099515,
       "top_10_next_day_direction_hit_rate": 0.012373,
