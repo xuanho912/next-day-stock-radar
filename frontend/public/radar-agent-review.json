@@ -1,6 +1,6 @@
 {
   "version": "radar_agency_review_v1",
-  "generated_at": "2026-12-18T19:55:14.929486+00:00",
+  "generated_at": "2026-12-18T23:46:34.147145+00:00",
   "source_framework": "msitarzewski/agency-agents",
   "source_method": "specialist_agents_quality_gates_evidence_review",
   "overall_decision": "观察",
@@ -11,15 +11,15 @@
     "top5_count": 3,
     "strong_edge_count": 0,
     "moderate_edge_count": 3,
-    "avg_top5_elasticity_score": 28.73,
-    "avg_top5_confluence_score": 76.78,
-    "avg_top5_expectation_gap_score": 55.33,
-    "avg_top5_payoff_quality_score": 60.31,
-    "avg_top5_execution_quality_score": 65.47,
-    "avg_top5_risk_score": 15.77,
-    "min_top5_confluence_score": 76.32,
+    "avg_top5_elasticity_score": 38.11,
+    "avg_top5_confluence_score": 77.55,
+    "avg_top5_expectation_gap_score": 65.41,
+    "avg_top5_payoff_quality_score": 59.74,
+    "avg_top5_execution_quality_score": 74.9,
+    "avg_top5_risk_score": 26.03,
+    "min_top5_confluence_score": 76.48,
     "min_top5_expectation_gap_score": 54.0,
-    "top_sector": "Financial Leaders",
+    "top_sector": "Consumer Quality",
     "top_sector_count": 1,
     "top_candidate_type": "pullback_reversal_setup",
     "top_candidate_type_count": 3,
@@ -28,11 +28,11 @@
     "top10_high_volatility_risk_count": 0,
     "top10_low_sample_warning_count": 3,
     "top10_proxy_squeeze_count": 3,
-    "top10_quote_confirming_count": 1,
+    "top10_quote_confirming_count": 0,
     "top10_quote_failed_count": 0,
     "top10_quote_missing_count": 0,
-    "top10_signal_confirmed_count": 1,
-    "top10_signal_partial_count": 2,
+    "top10_signal_confirmed_count": 3,
+    "top10_signal_partial_count": 0,
     "top10_signal_blocked_count": 0
   },
   "agent_findings": [
@@ -49,14 +49,14 @@
       "agent_name": "板块主线代理",
       "status": "pass",
       "conclusion": "先判断资金主线，再允许个股进入高等级机会。",
-      "evidence": "top_sector=Financial Leaders(1); top_type=pullback_reversal_setup(3)",
+      "evidence": "top_sector=Consumer Quality(1); top_type=pullback_reversal_setup(3)",
       "warnings": []
     },
     {
       "agent_name": "预期差代理",
       "status": "warn",
       "conclusion": "验证催化、成交和价格是否真的形成超预期，而不是只靠热度。",
-      "evidence": "avg_top5_gap=55.33; min_top5_gap=54.0; confirmed_signal_count=1",
+      "evidence": "avg_top5_gap=65.41; min_top5_gap=54.0; confirmed_signal_count=3",
       "warnings": [
         "Top 5 平均预期差尚可，但最低预期差偏弱。"
       ]
@@ -65,14 +65,14 @@
       "agent_name": "执行质量代理",
       "status": "pass",
       "conclusion": "检查触发价、失效价、赔率质量和流动性是否可执行。",
-      "evidence": "avg_payoff=60.31; avg_execution=65.47; avg_risk=15.77",
+      "evidence": "avg_payoff=59.74; avg_execution=74.9; avg_risk=26.03",
       "warnings": []
     },
     {
       "agent_name": "当前价确认代理",
       "status": "warn",
       "conclusion": "检查 Finnhub quote 是否支持 Top 候选仍沿主路径运行。",
-      "evidence": "confirming=1; failed=0; missing=0",
+      "evidence": "confirming=0; failed=0; missing=0",
       "warnings": [
         "当前价确认数量偏少，盘前/盘中需要再次刷新。"
       ]
@@ -91,7 +91,7 @@
       "agent_name": "验证代理",
       "status": "warn",
       "conclusion": "检查 Forecast Ledger、Baseline/Challenger 和前向样本是否支持模型升级。",
-      "evidence": "validation=early_evidence; completed=2726; leaderboard=validated",
+      "evidence": "validation=early_evidence; completed=2756; leaderboard=validated",
       "warnings": [
         "已有早期样本，但还没有达到 30-60 个交易日前向验证标准。"
       ]
@@ -117,12 +117,12 @@
   "top_candidate_agent_notes": [
     {
       "rank": 1,
-      "ticker": "MA",
+      "ticker": "COST",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 77.21; 预期差 54; 赔率 59.28; 风险 13.2; 闸门 不具备高置信优势; 信号 partial",
-      "trigger": 652.2277,
-      "invalidation": 624.11,
+      "key_check": "共振 78.74; 预期差 88.23; 赔率 60.89; 风险 17.6; 闸门 不具备高置信优势; 信号 confirmed",
+      "trigger": 1051.4302,
+      "invalidation": 997.06,
       "warnings": [
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
@@ -131,13 +131,14 @@
     },
     {
       "rank": 2,
-      "ticker": "AAPL",
+      "ticker": "ADBE",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 76.32; 预期差 54; 赔率 62.81; 风险 16.5; 闸门 不具备高置信优势; 信号 confirmed",
-      "trigger": 332.0173,
-      "invalidation": 322.8129,
+      "key_check": "共振 77.44; 预期差 54; 赔率 57.25; 风险 33.0; 闸门 不具备高置信优势; 信号 confirmed",
+      "trigger": 207.5572,
+      "invalidation": 194.89,
       "warnings": [
+        "风险标记：news_reversal_or_event_risk",
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
         "精准闸门未通过"
@@ -145,13 +146,14 @@
     },
     {
       "rank": 3,
-      "ticker": "COST",
+      "ticker": "AAPL",
       "candidate_type": "pullback_reversal_setup",
       "agency_verdict": "可观察候选",
-      "key_check": "共振 76.8; 预期差 58; 赔率 58.83; 风险 17.6; 闸门 不具备高置信优势; 信号 partial",
-      "trigger": 1029.897,
-      "invalidation": 997.06,
+      "key_check": "共振 76.48; 预期差 54; 赔率 61.08; 风险 27.5; 闸门 不具备高置信优势; 信号 confirmed",
+      "trigger": 341.1379,
+      "invalidation": 323.2,
       "warnings": [
+        "风险标记：news_reversal_or_event_risk",
         "历史相似样本不足",
         "逼空/期权相关数据为 proxy",
         "精准闸门未通过"
