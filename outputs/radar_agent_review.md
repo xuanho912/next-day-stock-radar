@@ -2,21 +2,17 @@
 
 - version: `radar_agency_review_v1`
 - source_framework: `msitarzewski/agency-agents`
-- generated_at: `2026-12-18T01:45:18.944063+00:00`
-- overall_decision: `防守`
+- generated_at: `2026-12-18T02:38:05.347149+00:00`
+- overall_decision: `观察`
 - agency_quality_gate: `谨慎通过`
-- market_permission: `防守优先；候选降级，避免把弱信号当成机会。`
+- market_permission: `只观察候选，不强行追逐；等待盘前刷新和触发确认。`
 
 ## Hard Warnings
 
-- 存在 stale warning 或数据源降级，页面不得假装是完全新鲜数据。
-- 市场路径偏防守，所有个股等级应自动压低。
 - 逼空/期权相关评分包含 proxy，不是真实 short interest / options 数据。
-- 市场路径偏防守，个股信号必须降级处理。
-- 页面必须显示 stale warning；不能把降级数据伪装成今日预测。
+- 强优势候选数量不足，不能强行进攻。
 - 部分逼空/期权信号仍是 proxy，不能当成真实空头或期权数据。
 - 部分历史相似样本不足，不能把相似样本结论当作验证。
-- Top 10 没有真实共振候选，只能观察，不能进攻。
 
 ## Agent Findings
 
@@ -24,28 +20,27 @@
 
 - status: `warn`
 - conclusion: 检查 SPY/QQQ/IWM/VIX 与数据新鲜度是否支持次日机会筛选。
-- evidence: market_state=defense; freshness=partial_fallback; strong_edge_count=0
-- warning: 存在数据新鲜度或降级警告，需要盘前再次刷新确认。
-- warning: 市场路径偏防守，个股信号必须降级处理。
+- evidence: market_state=neutral; freshness=partial_fallback; strong_edge_count=0
+- warning: 强优势候选数量不足，不能强行进攻。
 
 ### 板块主线代理
 
 - status: `pass`
 - conclusion: 先判断资金主线，再允许个股进入高等级机会。
-- evidence: top_sector=Fintech / Trading(1); top_type=pullback_reversal_setup(3)
+- evidence: top_sector=Mega Cap Tech(2); top_type=pullback_reversal_setup(3)
 
 ### 预期差代理
 
 - status: `warn`
 - conclusion: 验证催化、成交和价格是否真的形成超预期，而不是只靠热度。
-- evidence: avg_top5_gap=62.91; min_top5_gap=58.0; confirmed_signal_count=0
+- evidence: avg_top5_gap=66.04; min_top5_gap=54.0; confirmed_signal_count=2
 - warning: Top 5 平均预期差尚可，但最低预期差偏弱。
 
 ### 执行质量代理
 
 - status: `pass`
 - conclusion: 检查触发价、失效价、赔率质量和流动性是否可执行。
-- evidence: avg_payoff=53.58; avg_execution=68.53; avg_risk=12.0
+- evidence: avg_payoff=62.44; avg_execution=67.76; avg_risk=4.4
 
 ### 当前价确认代理
 
@@ -59,16 +54,14 @@
 - status: `warn`
 - conclusion: 默认怀疑一切表面强势，专查旧数据、proxy、流动性、小样本和冲高回落风险。
 - evidence: proxy_squeeze=3; low_sample=3; liquidity_risk=0
-- warning: 页面必须显示 stale warning；不能把降级数据伪装成今日预测。
 - warning: 部分逼空/期权信号仍是 proxy，不能当成真实空头或期权数据。
 - warning: 部分历史相似样本不足，不能把相似样本结论当作验证。
-- warning: Top 10 没有真实共振候选，只能观察，不能进攻。
 
 ### 验证代理
 
 - status: `warn`
 - conclusion: 检查 Forecast Ledger、Baseline/Challenger 和前向样本是否支持模型升级。
-- evidence: validation=early_evidence; completed=2724; leaderboard=validated
+- evidence: validation=early_evidence; completed=2726; leaderboard=validated
 - warning: 已有早期样本，但还没有达到 30-60 个交易日前向验证标准。
 
 ### 数据质量代理
@@ -89,8 +82,8 @@
 
 | Rank | Ticker | Verdict | Key Check | Warnings |
 | ---: | --- | --- | --- | --- |
-| 1 | HOOD | 可观察候选 | 共振 76.57; 预期差 58; 赔率 49.89; 风险 12.0; 闸门 不具备高置信优势; 信号 partial | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
-| 2 | V | 可观察候选 | 共振 76.49; 预期差 58; 赔率 51.64; 风险 12.0; 闸门 不具备高置信优势; 信号 partial | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
-| 3 | NFLX | 可观察候选 | 共振 77; 预期差 72.72; 赔率 59.2; 风险 12.0; 闸门 不具备高置信优势; 信号 partial | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
+| 1 | AAPL | 可观察候选 | 共振 77.5; 预期差 71.84; 赔率 65.49; 风险 0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
+| 2 | MSFT | 可观察候选 | 共振 78.65; 预期差 72.29; 赔率 63.05; 风险 0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
+| 3 | MA | 可观察候选 | 共振 76.64; 预期差 54; 赔率 58.79; 风险 13.2; 闸门 不具备高置信优势; 信号 partial | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
 
 这是次日高弹性概率雷达，不是投资建议、买卖指令或仓位建议。
