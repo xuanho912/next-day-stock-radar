@@ -2,7 +2,7 @@
 
 - version: `radar_agency_review_v1`
 - source_framework: `msitarzewski/agency-agents`
-- generated_at: `2026-12-23T19:50:26.964206+00:00`
+- generated_at: `2026-12-23T20:49:24.565947+00:00`
 - overall_decision: `观察`
 - agency_quality_gate: `谨慎通过`
 - market_permission: `只观察候选，不强行追逐；等待盘前刷新和触发确认。`
@@ -43,7 +43,7 @@
 
 - status: `pass`
 - conclusion: 检查触发价、失效价、赔率质量和流动性是否可执行。
-- evidence: avg_payoff=55.31; avg_execution=62.39; avg_risk=13.93
+- evidence: avg_payoff=55.88; avg_execution=63.04; avg_risk=11.0
 
 ### 当前价确认代理
 
@@ -88,6 +88,6 @@
 | ---: | --- | --- | --- | --- |
 | 1 | MA | 可观察候选 | 共振 76.31; 预期差 54; 赔率 48.65; 风险 16.5; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
 | 2 | MRK | 可观察候选 | 共振 67; 预期差 58; 赔率 62.64; 风险 0; 闸门 不具备高置信优势; 信号 blocked | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 / 信号闸门：blocked |
-| 3 | LLY | 可观察候选 | 共振 63; 预期差 54; 赔率 54.64; 风险 25.3; 闸门 不具备高置信优势; 信号 blocked | 风险标记：news_reversal_or_event_risk / 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 / 信号闸门：催化不足或没有确认新闻 / 技术结构未确认 / 成交量没有形成确认 / 预期差不足 |
+| 3 | LLY | 可观察候选 | 共振 63; 预期差 54; 赔率 56.34; 风险 16.5; 闸门 不具备高置信优势; 信号 blocked | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 / 信号闸门：催化不足或没有确认新闻 / 技术结构未确认 / 成交量没有形成确认 / 预期差不足 |
 
 这是次日高弹性概率雷达，不是投资建议、买卖指令或仓位建议。
