@@ -5,5 +5,5 @@
 
 | Model | Role | Status | Completed | Top10 Volatility | Direction Hit | Range Hit | Primary Hit | Promotion |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| stock_radar_baseline_v1 | baseline | active | 223 | 0.055739 | 0.173913 | 0.950673 | 0.0 | active_baseline |
-| stock_radar_challenger_strict_v1 | challenger | shadow | 229 | 0.052295 | 0.145833 | 0.951965 | 0.0 | shadow_observation_required |
+| stock_radar_baseline_v1 | baseline | active | 228 | 0.052658 | 0.212766 | 0.947368 | 0.0 | active_baseline |
+| stock_radar_challenger_strict_v1 | challenger | shadow | 232 | 0.049426 | 0.1875 | 0.948276 | 0.0 | shadow_observation_required |
