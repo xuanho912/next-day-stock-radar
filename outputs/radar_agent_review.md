@@ -2,7 +2,7 @@
 
 - version: `radar_agency_review_v1`
 - source_framework: `msitarzewski/agency-agents`
-- generated_at: `2026-12-24T03:36:47.878190+00:00`
+- generated_at: `2026-12-24T07:44:38.137231+00:00`
 - overall_decision: `观察`
 - agency_quality_gate: `谨慎通过`
 - market_permission: `只观察候选，不强行追逐；等待盘前刷新和触发确认。`
@@ -40,7 +40,7 @@
 
 - status: `pass`
 - conclusion: 检查触发价、失效价、赔率质量和流动性是否可执行。
-- evidence: avg_payoff=57.64; avg_execution=60.47; avg_risk=3.67
+- evidence: avg_payoff=56.74; avg_execution=60.24; avg_risk=3.67
 
 ### 当前价确认代理
 
@@ -61,7 +61,7 @@
 
 - status: `warn`
 - conclusion: 检查 Forecast Ledger、Baseline/Challenger 和前向样本是否支持模型升级。
-- evidence: validation=early_evidence; completed=2826; leaderboard=validated
+- evidence: validation=early_evidence; completed=2831; leaderboard=validated
 - warning: 已有早期样本，但还没有达到 30-60 个交易日前向验证标准。
 
 ### 数据质量代理
@@ -84,6 +84,6 @@
 | ---: | --- | --- | --- | --- |
 | 1 | MRK | 可观察候选 | 共振 72.14; 预期差 58; 赔率 63.77; 风险 0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
 | 2 | LRCX | 可观察候选 | 共振 76.99; 预期差 54; 赔率 53.33; 风险 11.0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
-| 3 | BABA | 可观察候选 | 共振 76.87; 预期差 58; 赔率 55.82; 风险 0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
+| 3 | BABA | 可观察候选 | 共振 76.81; 预期差 58; 赔率 53.11; 风险 0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
 
 这是次日高弹性概率雷达，不是投资建议、买卖指令或仓位建议。
