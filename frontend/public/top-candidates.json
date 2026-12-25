@@ -1,6 +1,6 @@
 {
   "version": "top_candidates_v1",
-  "generated_at": "2026-12-25T00:26:48.415875+00:00",
+  "generated_at": "2026-12-25T02:46:31.438866+00:00",
   "model_version": "stock_radar_baseline_v1",
   "candidates": [
     {
@@ -13,8 +13,8 @@
       "raw_candidate_type": null,
       "edge_status": "MODERATE_EDGE",
       "rating": "A",
-      "elasticity_score": 29.06,
-      "elasticity_raw_potential": 17.6,
+      "elasticity_score": 29.05,
+      "elasticity_raw_potential": 17.59,
       "elasticity_confirmation_factor": 0.54,
       "elasticity_interpretation": "normal_volatility",
       "next_day_move_probability": 0.4603,
@@ -395,7 +395,7 @@
         "primary_headline": "Merck, Celestica and More on CNBC’s ‘Final Trades’",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Benzinga",
-        "primary_event_age_hours": 14.71,
+        "primary_event_age_hours": 17.04,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -410,7 +410,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c9212f6a83554caae72009ed150f63af62dcf61a3d925bccd9c5df33693b43c4",
             "published_at": "2026-12-24T16:22:27+00:00",
-            "age_hours": 8.07,
+            "age_hours": 10.4,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -421,7 +421,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=d4ebf67648930af64fe59fc3607fb255750c11b0b73fc62b3ddb3069fae14be3",
             "published_at": "2026-12-24T09:44:02+00:00",
-            "age_hours": 14.71,
+            "age_hours": 17.04,
             "score_contribution": 22.5,
             "strong": true,
             "relevance": "direct"
@@ -432,7 +432,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bc411f39dc31a60ef2018139e23ae26e40859a8d9cfad8776818951b7f4180db",
             "published_at": "2026-12-23T21:41:31+00:00",
-            "age_hours": 26.75,
+            "age_hours": 29.08,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -443,7 +443,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=03dda7a2c7644207ef7f329527d557ad10a32ee8d8821cf1eb6ac6300f9dcd81",
             "published_at": "2026-12-23T17:38:58+00:00",
-            "age_hours": 30.8,
+            "age_hours": 33.13,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -454,7 +454,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0e3d6e874cd977833044be32ab42ce545e92be2f881ddf84a7e8438213680a6f",
             "published_at": "2026-12-23T16:10:07+00:00",
-            "age_hours": 32.28,
+            "age_hours": 34.61,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -465,7 +465,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=eccb55c154ab5349f644ad4d745716f4a2044a7c56fe27828896c87197e79b31",
             "published_at": "2026-12-23T15:19:00+00:00",
-            "age_hours": 33.13,
+            "age_hours": 35.46,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "direct"
@@ -476,7 +476,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a506fb15ba9fff71d1bc374ed6fab3d19745a476385d248ee4980d5adaa55ba3",
             "published_at": "2026-12-23T13:37:00+00:00",
-            "age_hours": 34.83,
+            "age_hours": 37.16,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -500,7 +500,7 @@
       "relative_volume": 0.303,
       "volume_score": 39.03,
       "technical_score": 37.0,
-      "close_position": 0.803,
+      "close_position": 0.801,
       "dollar_volume_m": 507.686,
       "avg_dollar_volume_m": 1683.272,
       "atr_pct": 0.0197,
@@ -519,8 +519,8 @@
         "return_5d": 0.00703,
         "return_20d": -0.01019,
         "gap_pct": 0.00261,
-        "close_position": 0.803,
-        "intraday_range_pct": 0.01016,
+        "close_position": 0.801,
+        "intraday_range_pct": 0.01015,
         "range_10d_pct": 0.05012,
         "range_20d_pct": 0.0988,
         "compression_ratio": 0.50729,
@@ -535,7 +535,7 @@
         "recent_resistance": 147.52999877929688,
         "recent_support_50d": 131.36000061035156,
         "recent_resistance_50d": 154.02000427246094,
-        "vwap_proxy": 138.57460021972656,
+        "vwap_proxy": 138.57666524251303,
         "rsi_14": 42.76,
         "atr_pct": 0.0197,
         "realized_volatility_20d": 0.19286,
@@ -543,7 +543,7 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 3656102,
+        "volume": 3656100,
         "volume_avg20": 12052255.0,
         "volume_std20": 5279561.73,
         "relative_volume": 0.303,
@@ -1508,10 +1508,10 @@
         {
           "date": "2026-12-24",
           "open": 138.24000549316406,
-          "high": 139.1374969482422,
-          "low": 137.72630310058594,
+          "high": 139.13999938964844,
+          "low": 137.72999572753906,
           "close": 138.86000061035156,
-          "volume": 3656102
+          "volume": 3656100
         }
       ],
       "historical_analog": {
@@ -2176,7 +2176,7 @@
         "primary_headline": "Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
         "primary_event_type": "mna_or_strategic_review",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 6.39,
+        "primary_event_age_hours": 8.72,
         "catalyst_type": "mna_or_strategic_review",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -2189,7 +2189,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=247e6bf3a813bf5424195ed9788c1c38967aeb350c0d4f9cfa2b977fb414b9e5",
             "published_at": "2026-12-24T22:19:18+00:00",
-            "age_hours": 2.12,
+            "age_hours": 4.45,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -2200,7 +2200,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f4bfc73c059eeee55ccb7dc22507fd76661c3676c65e2a32eaceefefec1ee1a1",
             "published_at": "2026-12-24T18:32:21+00:00",
-            "age_hours": 5.91,
+            "age_hours": 8.24,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -2211,7 +2211,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fc831cd87668b9a14e2f14df86e3f5d857637fbb3669040ac244696ebc618605",
             "published_at": "2026-12-24T18:03:19+00:00",
-            "age_hours": 6.39,
+            "age_hours": 8.72,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -2222,7 +2222,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4993a836d67d63af71017265e40ef2f359bd77299d7c6b3f25b11bee7cd1123d",
             "published_at": "2026-12-24T17:38:18+00:00",
-            "age_hours": 6.81,
+            "age_hours": 9.14,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -2233,7 +2233,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=abd3321f555bbbb23d87a8839ec07500ed66bb4dbf260814db3e4796b507c7b1",
             "published_at": "2026-12-24T13:06:00+00:00",
-            "age_hours": 11.35,
+            "age_hours": 13.68,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -2244,7 +2244,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=de9e2d4702e379cf00a60822d732a6088f6d0fca3829b8041f9583db0d995f22",
             "published_at": "2026-12-24T13:05:00+00:00",
-            "age_hours": 11.36,
+            "age_hours": 13.69,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -2255,7 +2255,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=3d33fa99a65f2b8a3641de79e81a2c2a240c945921163ef83bcc7d829c7d8dc2",
             "published_at": "2026-12-24T09:54:28+00:00",
-            "age_hours": 14.54,
+            "age_hours": 16.87,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -2266,7 +2266,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4a14c3d50ff120255a0d14abdd75b781279e9733315a8f72bb8b0a091bd07b09",
             "published_at": "2026-12-24T06:27:16+00:00",
-            "age_hours": 17.99,
+            "age_hours": 20.32,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -2291,7 +2291,7 @@
       "volume_score": 38.96,
       "technical_score": 37.0,
       "close_position": 0.93,
-      "dollar_volume_m": 1222.616,
+      "dollar_volume_m": 1222.658,
       "avg_dollar_volume_m": 4185.611,
       "atr_pct": 0.02073,
       "realized_volatility_20d": 0.20233,
@@ -2325,7 +2325,7 @@
         "recent_resistance": 1451.260009765625,
         "recent_support_50d": 1174.239990234375,
         "recent_resistance_50d": 1475.25,
-        "vwap_proxy": 1344.4734293619792,
+        "vwap_proxy": 1344.4733479817708,
         "rsi_14": 40.34,
         "atr_pct": 0.02073,
         "realized_volatility_20d": 0.20233,
@@ -2333,13 +2333,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 905769,
+        "volume": 905800,
         "volume_avg20": 3055310.0,
         "volume_std20": 964542.75,
         "relative_volume": 0.296,
         "volume_z_score": -2.229,
         "volume_score": 38.96,
-        "dollar_volume_m": 1222.616,
+        "dollar_volume_m": 1222.658,
         "avg_dollar_volume_m": 4185.611
       },
       "price_history": [
@@ -3299,9 +3299,9 @@
           "date": "2026-12-24",
           "open": 1334.0,
           "high": 1351.1099853515625,
-          "low": 1332.500244140625,
+          "low": 1332.5,
           "close": 1349.81005859375,
-          "volume": 905769
+          "volume": 905800
         }
       ],
       "historical_analog": {
@@ -3967,7 +3967,7 @@
         "primary_headline": "3 Stocks That Deserve a Spot on Wall Street’s Nice List",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.28,
+        "primary_event_age_hours": 13.61,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -3980,7 +3980,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=40f5c39b3e907857373d0e73eaa6a6930e70dcc60599947d0d0933fdf9668493",
             "published_at": "2026-12-24T14:55:00+00:00",
-            "age_hours": 9.53,
+            "age_hours": 11.86,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -3991,7 +3991,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8eb8290d9f681c3af1b5a05b120d5c982b9226134fffceadc57e08b63c77f962",
             "published_at": "2026-12-24T14:29:00+00:00",
-            "age_hours": 9.96,
+            "age_hours": 12.29,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -4002,7 +4002,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0316baf50621454417e97d1393edd05f364d4ced8b313134eb8e79f20c16787e",
             "published_at": "2026-12-24T14:27:00+00:00",
-            "age_hours": 10.0,
+            "age_hours": 12.33,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -4013,7 +4013,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d84899c02d6323f2f96dadc3161a755da1e92eacdcef099c7d7b8f98f94410f9",
             "published_at": "2026-12-24T13:15:16+00:00",
-            "age_hours": 11.19,
+            "age_hours": 13.52,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -4024,7 +4024,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bc3609c6dcbd19d258c26c00cbce035120af806188d802fdfe02926259ee2ca6",
             "published_at": "2026-12-24T13:10:00+00:00",
-            "age_hours": 11.28,
+            "age_hours": 13.61,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -4035,7 +4035,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=efa96887a055ae87d9eb0a04be25793be65a14434b0251216d1b9beab1a48943",
             "published_at": "2026-12-24T11:00:00+00:00",
-            "age_hours": 13.45,
+            "age_hours": 15.78,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -4046,7 +4046,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b73f7ff45ac4df03195d0b32e2b9e7d55b5b89ab7570a6105ad126c8acc46dbd",
             "published_at": "2026-12-23T20:55:08+00:00",
-            "age_hours": 27.53,
+            "age_hours": 29.86,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -4057,7 +4057,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ed352e58aea09c476e2e9ddcf6489133ae2fb9f915cf97722158f2e67e2fb93f",
             "published_at": "2026-12-23T18:33:42+00:00",
-            "age_hours": 29.88,
+            "age_hours": 32.21,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -4082,7 +4082,7 @@
       "volume_score": 38.46,
       "technical_score": 40.0,
       "close_position": 0.709,
-      "dollar_volume_m": 671.582,
+      "dollar_volume_m": 671.594,
       "avg_dollar_volume_m": 2688.64,
       "atr_pct": 0.02031,
       "realized_volatility_20d": 0.23163,
@@ -4101,7 +4101,7 @@
         "return_20d": -0.01654,
         "gap_pct": 0.00515,
         "close_position": 0.709,
-        "intraday_range_pct": 0.00717,
+        "intraday_range_pct": 0.00716,
         "range_10d_pct": 0.07724,
         "range_20d_pct": 0.13425,
         "compression_ratio": 0.57532,
@@ -4116,7 +4116,7 @@
         "recent_resistance": 329.9100036621094,
         "recent_support_50d": 288.0899963378906,
         "recent_resistance_50d": 359.79998779296875,
-        "vwap_proxy": 311.1891682942708,
+        "vwap_proxy": 311.19000244140625,
         "rsi_14": 36.85,
         "atr_pct": 0.02031,
         "realized_volatility_20d": 0.23163,
@@ -4124,13 +4124,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 2155963,
+        "volume": 2156000,
         "volume_avg20": 8754350.0,
         "volume_std20": 3065629.33,
         "relative_volume": 0.246,
         "volume_z_score": -2.152,
         "volume_score": 38.46,
-        "dollar_volume_m": 671.582,
+        "dollar_volume_m": 671.594,
         "avg_dollar_volume_m": 2688.64
       },
       "price_history": [
@@ -5090,9 +5090,9 @@
           "date": "2026-12-24",
           "open": 310.5799865722656,
           "high": 312.1499938964844,
-          "low": 309.9175109863281,
+          "low": 309.9200134277344,
           "close": 311.5,
-          "volume": 2155963
+          "volume": 2156000
         }
       ],
       "historical_analog": {
@@ -5372,11 +5372,11 @@
       "raw_candidate_type": "pullback_reversal_setup",
       "edge_status": "NO_EDGE",
       "rating": "C",
-      "elasticity_score": 31.38,
-      "elasticity_raw_potential": 24.96,
+      "elasticity_score": 31.42,
+      "elasticity_raw_potential": 25.03,
       "elasticity_confirmation_factor": 0.46,
       "elasticity_interpretation": "normal_volatility",
-      "next_day_move_probability": 0.426,
+      "next_day_move_probability": 0.4262,
       "upside_momentum_score": 100.0,
       "bounce_score": 46.45,
       "downside_continuation_score": 25.0,
@@ -5526,7 +5526,7 @@
             "label": "价格结构",
             "status": "confirmed",
             "score": 64.0,
-            "reason": "技术分 64.0，低吸分 100.0，收盘位置 0.95，支撑距离 11.5%，20日回撤 6.8%",
+            "reason": "技术分 64.0，低吸分 100.0，收盘位置 0.94，支撑距离 11.5%，20日回撤 6.8%",
             "blocking": false,
             "data": {}
           },
@@ -5698,8 +5698,8 @@
         "failed_bounce_price": 418.67
       },
       "trigger_levels": {
-        "upside_trigger_level": 471.7065,
-        "downside_risk_level": 461.525,
+        "upside_trigger_level": 471.7069,
+        "downside_risk_level": 461.5232,
         "invalidation_level": 418.67,
         "gap_fill_level": 460.21,
         "breakout_level": 500.47,
@@ -5707,8 +5707,8 @@
         "nearest_support": 418.67,
         "nearest_resistance": 500.47
       },
-      "upside_trigger_level": 471.7065,
-      "downside_risk_level": 461.525,
+      "upside_trigger_level": 471.7069,
+      "downside_risk_level": 461.5232,
       "invalidation_level": 418.67,
       "gap_fill_level": 460.21,
       "breakout_level": 500.47,
@@ -5727,8 +5727,8 @@
         "actionable": false,
         "edge_status_note": "edge_status 是预测优势等级，不是交易建议。",
         "entry_condition": "无主动优势，仅观察",
-        "upside_trigger_level": 471.7065,
-        "downside_risk_level": 461.525,
+        "upside_trigger_level": 471.7069,
+        "downside_risk_level": 461.5232,
         "invalidation_level": 418.67,
         "gap_fill_level": 460.21,
         "breakout_level": 500.47,
@@ -5758,7 +5758,7 @@
         "primary_headline": "Microsoft Has More Demand Than It Can Supply",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 7.86,
+        "primary_event_age_hours": 10.18,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -5771,7 +5771,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9525168e19581eed9a47c1c312f4c4beccf3f425c3d9dbf4802999cae974e51b",
             "published_at": "2026-12-24T23:27:17+00:00",
-            "age_hours": 0.99,
+            "age_hours": 3.32,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -5782,7 +5782,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4d8afd60259c01dcfbea01e570c3666f90857ac6a6a081535dffc6801e3c554c",
             "published_at": "2026-12-24T18:24:43+00:00",
-            "age_hours": 6.03,
+            "age_hours": 8.36,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -5793,7 +5793,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ed442f39c197d9aa251c1e16ede3dcf8ac006051aeecb928c3500ca095e6a696",
             "published_at": "2026-12-24T17:35:04+00:00",
-            "age_hours": 6.86,
+            "age_hours": 9.19,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -5804,7 +5804,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=772802d00df93dd8bca372989a2ca1a6c26fc62988ac9d1bd104d410f5e68eda",
             "published_at": "2026-12-24T17:16:30+00:00",
-            "age_hours": 7.17,
+            "age_hours": 9.5,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -5815,7 +5815,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=80e45d8b022cc761129416ebbbe9263ab630fd1d46846998a7eecf99a84c82d2",
             "published_at": "2026-12-24T16:46:18+00:00",
-            "age_hours": 7.67,
+            "age_hours": 10.0,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -5826,7 +5826,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ccf3221d8e20819f1bdce78f61e569e9c7d963c2b83920fdd72f39aa024beaef",
             "published_at": "2026-12-24T16:35:28+00:00",
-            "age_hours": 7.86,
+            "age_hours": 10.18,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -5837,7 +5837,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=38ca7351033d9d32f5d418a8a7c2242f2a1b2c53a2fc7f5dedfb7dade99c29fa",
             "published_at": "2026-12-24T16:08:10+00:00",
-            "age_hours": 8.31,
+            "age_hours": 10.64,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -5848,7 +5848,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=34c1ed3181d52e47cb2239b7d978d7eecc2cf75f8a73170fd702892a387c15c6",
             "published_at": "2026-12-24T16:05:05+00:00",
-            "age_hours": 8.36,
+            "age_hours": 10.69,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -5872,17 +5872,17 @@
       "relative_volume": 0.259,
       "volume_score": 38.59,
       "technical_score": 64.0,
-      "close_position": 0.951,
-      "dollar_volume_m": 3389.695,
+      "close_position": 0.942,
+      "dollar_volume_m": 3389.694,
       "avg_dollar_volume_m": 12811.784,
-      "atr_pct": 0.02879,
+      "atr_pct": 0.0288,
       "realized_volatility_20d": 0.38206,
       "volume_z_score": -1.939,
       "technical_snapshot": {
         "latest_date": "2026-12-24",
         "last_close": 466.6300048828125,
         "previous_close": 460.2099914550781,
-        "open": 464.739990234375,
+        "open": 465.2799987792969,
         "ma20": 456.6315,
         "ma50": 495.6548,
         "ma20_distance_pct": 0.0219,
@@ -5890,12 +5890,12 @@
         "return_1d": 0.01395,
         "return_5d": 0.06245,
         "return_20d": -0.04756,
-        "gap_pct": 0.00984,
-        "close_position": 0.951,
-        "intraday_range_pct": 0.00913,
-        "range_10d_pct": 0.10323,
+        "gap_pct": 0.01102,
+        "close_position": 0.942,
+        "intraday_range_pct": 0.00922,
+        "range_10d_pct": 0.10332,
         "range_20d_pct": 0.1753,
-        "compression_ratio": 0.58888,
+        "compression_ratio": 0.58936,
         "distance_to_resistance_pct": 0.07252,
         "distance_to_support_pct": 0.11455,
         "pullback_from_20d_high_pct": -0.06762,
@@ -5907,21 +5907,21 @@
         "recent_resistance": 500.4700012207031,
         "recent_support_50d": 418.6700134277344,
         "recent_resistance_50d": 559.1500244140625,
-        "vwap_proxy": 465.34999593098956,
+        "vwap_proxy": 465.3633321126302,
         "rsi_14": 42.02,
-        "atr_pct": 0.02879,
+        "atr_pct": 0.0288,
         "realized_volatility_20d": 0.38206,
         "technical_score": 64.0
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 7264202,
+        "volume": 7264200,
         "volume_avg20": 28076045.0,
         "volume_std20": 10733605.95,
         "relative_volume": 0.259,
         "volume_z_score": -1.939,
         "volume_score": 38.59,
-        "dollar_volume_m": 3389.695,
+        "dollar_volume_m": 3389.694,
         "avg_dollar_volume_m": 12811.784
       },
       "price_history": [
@@ -6879,18 +6879,18 @@
         },
         {
           "date": "2026-12-24",
-          "open": 464.739990234375,
-          "high": 466.8399963378906,
+          "open": 465.2799987792969,
+          "high": 466.8800048828125,
           "low": 462.5799865722656,
           "close": 466.6300048828125,
-          "volume": 7264202
+          "volume": 7264200
         }
       ],
       "historical_analog": {
         "top_similar_dates": [
           {
             "date": "2026-09-02",
-            "distance": 0.6012,
+            "distance": 0.6025,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.02677,
@@ -6901,7 +6901,7 @@
           },
           {
             "date": "2026-10-21",
-            "distance": 0.61,
+            "distance": 0.6114,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.02227,
@@ -6912,7 +6912,7 @@
           },
           {
             "date": "2026-08-24",
-            "distance": 0.641,
+            "distance": 0.6419,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.00903,
@@ -6923,7 +6923,7 @@
           },
           {
             "date": "2026-08-25",
-            "distance": 0.6605,
+            "distance": 0.6618,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.00948,
@@ -6934,7 +6934,7 @@
           },
           {
             "date": "2026-10-23",
-            "distance": 0.7039,
+            "distance": 0.7053,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.01542,
@@ -6944,19 +6944,8 @@
             "max_adverse_excursion": -0.01937
           },
           {
-            "date": "2026-08-26",
-            "distance": 0.7071,
-            "market_state": "neutral",
-            "news_catalyst_proxy": true,
-            "next_day_return": 0.01751,
-            "return_3d": 0.022,
-            "return_5d": 0.00091,
-            "max_favorable_excursion": 0.04313,
-            "max_adverse_excursion": -0.01267
-          },
-          {
             "date": "2026-11-27",
-            "distance": 0.7079,
+            "distance": 0.7072,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.01146,
@@ -6966,8 +6955,19 @@
             "max_adverse_excursion": -0.0948
           },
           {
+            "date": "2026-08-26",
+            "distance": 0.7086,
+            "market_state": "neutral",
+            "news_catalyst_proxy": true,
+            "next_day_return": 0.01751,
+            "return_3d": 0.022,
+            "return_5d": 0.00091,
+            "max_favorable_excursion": 0.04313,
+            "max_adverse_excursion": -0.01267
+          },
+          {
             "date": "2026-09-01",
-            "distance": 0.7274,
+            "distance": 0.7298,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.00838,
@@ -6991,7 +6991,7 @@
       "historical_similar_samples": [
         {
           "date": "2026-09-02",
-          "distance": 0.6012,
+          "distance": 0.6025,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.02677,
@@ -7002,7 +7002,7 @@
         },
         {
           "date": "2026-10-21",
-          "distance": 0.61,
+          "distance": 0.6114,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.02227,
@@ -7013,7 +7013,7 @@
         },
         {
           "date": "2026-08-24",
-          "distance": 0.641,
+          "distance": 0.6419,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.00903,
@@ -7024,7 +7024,7 @@
         },
         {
           "date": "2026-08-25",
-          "distance": 0.6605,
+          "distance": 0.6618,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.00948,
@@ -7035,7 +7035,7 @@
         },
         {
           "date": "2026-10-23",
-          "distance": 0.7039,
+          "distance": 0.7053,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.01542,
@@ -7045,19 +7045,8 @@
           "max_adverse_excursion": -0.01937
         },
         {
-          "date": "2026-08-26",
-          "distance": 0.7071,
-          "market_state": "neutral",
-          "news_catalyst_proxy": true,
-          "next_day_return": 0.01751,
-          "return_3d": 0.022,
-          "return_5d": 0.00091,
-          "max_favorable_excursion": 0.04313,
-          "max_adverse_excursion": -0.01267
-        },
-        {
           "date": "2026-11-27",
-          "distance": 0.7079,
+          "distance": 0.7072,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.01146,
@@ -7067,8 +7056,19 @@
           "max_adverse_excursion": -0.0948
         },
         {
+          "date": "2026-08-26",
+          "distance": 0.7086,
+          "market_state": "neutral",
+          "news_catalyst_proxy": true,
+          "next_day_return": 0.01751,
+          "return_3d": 0.022,
+          "return_5d": 0.00091,
+          "max_favorable_excursion": 0.04313,
+          "max_adverse_excursion": -0.01267
+        },
+        {
           "date": "2026-09-01",
-          "distance": 0.7274,
+          "distance": 0.7298,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.00838,
@@ -7484,24 +7484,24 @@
       "risk_scenario": "failed_breakout_or_gap_fade",
       "risk_probability": 0.1188,
       "next_day_expected_range": {
-        "expected_low": 159.1563,
+        "expected_low": 159.1549,
         "expected_high": 172.2787,
-        "expected_mid": 165.7175,
-        "expected_low_pct": -0.0346,
+        "expected_mid": 165.7168,
+        "expected_low_pct": -0.03461,
         "expected_high_pct": 0.045,
-        "volatility_adjusted_range": 0.04023,
-        "label": "159.16 to 172.28"
+        "volatility_adjusted_range": 0.04024,
+        "label": "159.15 to 172.28"
       },
       "scenario_prices": {
-        "base_case_price": 165.7175,
+        "base_case_price": 165.7168,
         "upside_case_price": 172.2787,
-        "downside_case_price": 159.1563,
+        "downside_case_price": 159.1549,
         "bounce_target_price": 172.2787,
         "failed_bounce_price": 145.82
       },
       "trigger_levels": {
-        "upside_trigger_level": 166.8861,
-        "downside_risk_level": 162.1725,
+        "upside_trigger_level": 166.8863,
+        "downside_risk_level": 162.1718,
         "invalidation_level": 145.82,
         "gap_fill_level": 164.19,
         "breakout_level": 181.46,
@@ -7509,8 +7509,8 @@
         "nearest_support": 145.82,
         "nearest_resistance": 181.46
       },
-      "upside_trigger_level": 166.8861,
-      "downside_risk_level": 162.1725,
+      "upside_trigger_level": 166.8863,
+      "downside_risk_level": 162.1718,
       "invalidation_level": 145.82,
       "gap_fill_level": 164.19,
       "breakout_level": 181.46,
@@ -7529,8 +7529,8 @@
         "actionable": false,
         "edge_status_note": "edge_status 是预测优势等级，不是交易建议。",
         "entry_condition": "无主动优势，仅观察",
-        "upside_trigger_level": 166.8861,
-        "downside_risk_level": 162.1725,
+        "upside_trigger_level": 166.8863,
+        "downside_risk_level": 162.1718,
         "invalidation_level": 145.82,
         "gap_fill_level": 164.19,
         "breakout_level": 181.46,
@@ -7538,16 +7538,16 @@
         "nearest_support": 145.82,
         "nearest_resistance": 181.46,
         "stop_condition": "无主动优势",
-        "target_low_price": 165.7175,
+        "target_low_price": 165.7168,
         "target_high_price": 172.2787,
         "next_day_expected_range": {
-          "expected_low": 159.1563,
+          "expected_low": 159.1549,
           "expected_high": 172.2787,
-          "expected_mid": 165.7175,
-          "expected_low_pct": -0.0346,
+          "expected_mid": 165.7168,
+          "expected_low_pct": -0.03461,
           "expected_high_pct": 0.045,
-          "volatility_adjusted_range": 0.04023,
-          "label": "159.16 to 172.28"
+          "volatility_adjusted_range": 0.04024,
+          "label": "159.15 to 172.28"
         },
         "overnight_or_intraday": "只适合盘中确认",
         "not_trading_advice": "这些是概率路径点位，不是投资建议、买卖指令或仓位建议。"
@@ -7560,7 +7560,7 @@
         "primary_headline": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 7.3,
+        "primary_event_age_hours": 9.63,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -7573,7 +7573,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c4fb7a023516fae33b0d4ab071a939a63e23905911c88642011d02871ec2c4f5",
             "published_at": "2026-12-24T17:08:39+00:00",
-            "age_hours": 7.3,
+            "age_hours": 9.63,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -7584,7 +7584,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ca55ed2fb8c5b0c2b94e148751f5f83f1c138267a65714b9b4f6fb9dd02e6378",
             "published_at": "2026-12-24T14:30:30+00:00",
-            "age_hours": 9.94,
+            "age_hours": 12.27,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -7595,7 +7595,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2bd5afe291aaadf4e6afbefb8e46b5d909c274334d1b99a269cfd8f9106e9ecd",
             "published_at": "2026-12-24T14:03:19+00:00",
-            "age_hours": 10.39,
+            "age_hours": 12.72,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -7606,7 +7606,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cef6d2b6ce850df6abeee548eacd25424f90deeb84299bc66af1e9c67f04660e",
             "published_at": "2026-12-24T12:59:00+00:00",
-            "age_hours": 11.46,
+            "age_hours": 13.79,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -7617,7 +7617,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ac52bb51ee5481c40f72463d3da88fe7a17cca5dac46d89ee9cbb4935ec7440b",
             "published_at": "2026-12-24T12:55:54+00:00",
-            "age_hours": 11.51,
+            "age_hours": 13.84,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -7628,7 +7628,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0ddbc0019932cd38f29d30008856642501081adcab3e6597a4f95b755d2d7398",
             "published_at": "2026-12-23T18:10:04+00:00",
-            "age_hours": 30.28,
+            "age_hours": 32.61,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -7639,7 +7639,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=92ce9e18ace38818365131cae2bb1cfe23791f9afab60c4d0080fdb80af4d016",
             "published_at": "2026-12-23T16:20:32+00:00",
-            "age_hours": 32.1,
+            "age_hours": 34.43,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -7650,7 +7650,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ff5d187514a0e354192d7ff1a6e40e291728c0e58816b26ae92e8e160e322700",
             "published_at": "2026-12-23T15:52:13+00:00",
-            "age_hours": 32.58,
+            "age_hours": 34.9,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -7674,17 +7674,17 @@
       "relative_volume": 0.308,
       "volume_score": 39.08,
       "technical_score": 27.0,
-      "close_position": 0.579,
+      "close_position": 0.581,
       "dollar_volume_m": 564.81,
       "avg_dollar_volume_m": 1817.599,
-      "atr_pct": 0.0429,
+      "atr_pct": 0.04291,
       "realized_volatility_20d": 0.61887,
       "volume_z_score": -1.624,
       "technical_snapshot": {
         "latest_date": "2026-12-24",
         "last_close": 164.86000061035156,
         "previous_close": 164.19000244140625,
-        "open": 163.60000610351562,
+        "open": 163.6199951171875,
         "ma20": 162.1935,
         "ma50": 167.325,
         "ma20_distance_pct": 0.01644,
@@ -7692,9 +7692,9 @@
         "return_1d": 0.00408,
         "return_5d": -0.01875,
         "return_20d": -0.02253,
-        "gap_pct": -0.00359,
-        "close_position": 0.579,
-        "intraday_range_pct": 0.01929,
+        "gap_pct": -0.00347,
+        "close_position": 0.581,
+        "intraday_range_pct": 0.01941,
         "range_10d_pct": 0.15049,
         "range_20d_pct": 0.21618,
         "compression_ratio": 0.69613,
@@ -7709,15 +7709,15 @@
         "recent_resistance": 181.4600067138672,
         "recent_support_50d": 145.82000732421875,
         "recent_resistance_50d": 185.58999633789062,
-        "vwap_proxy": 164.6933339436849,
+        "vwap_proxy": 164.6866658528646,
         "rsi_14": 45.0,
-        "atr_pct": 0.0429,
+        "atr_pct": 0.04291,
         "realized_volatility_20d": 0.61887,
         "technical_score": 27.0
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 3425995,
+        "volume": 3426000,
         "volume_avg20": 11107300.0,
         "volume_std20": 4729485.44,
         "relative_volume": 0.308,
@@ -8681,18 +8681,18 @@
         },
         {
           "date": "2026-12-24",
-          "open": 163.60000610351562,
+          "open": 163.6199951171875,
           "high": 166.1999969482422,
-          "low": 163.02000427246094,
+          "low": 163.0,
           "close": 164.86000061035156,
-          "volume": 3425995
+          "volume": 3426000
         }
       ],
       "historical_analog": {
         "top_similar_dates": [
           {
             "date": "2026-08-14",
-            "distance": 0.1863,
+            "distance": 0.186,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.02177,
@@ -8703,7 +8703,7 @@
           },
           {
             "date": "2026-10-20",
-            "distance": 0.1932,
+            "distance": 0.1935,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.01281,
@@ -8714,7 +8714,7 @@
           },
           {
             "date": "2026-12-09",
-            "distance": 0.3137,
+            "distance": 0.3138,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.05597,
@@ -8725,7 +8725,7 @@
           },
           {
             "date": "2026-08-19",
-            "distance": 0.4364,
+            "distance": 0.4361,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.00723,
@@ -8736,7 +8736,7 @@
           },
           {
             "date": "2026-12-11",
-            "distance": 0.438,
+            "distance": 0.4378,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.0469,
@@ -8758,7 +8758,7 @@
           },
           {
             "date": "2026-08-20",
-            "distance": 0.4932,
+            "distance": 0.4931,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 6e-05,
@@ -8769,7 +8769,7 @@
           },
           {
             "date": "2026-08-17",
-            "distance": 0.494,
+            "distance": 0.4939,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.01227,
@@ -8793,7 +8793,7 @@
       "historical_similar_samples": [
         {
           "date": "2026-08-14",
-          "distance": 0.1863,
+          "distance": 0.186,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.02177,
@@ -8804,7 +8804,7 @@
         },
         {
           "date": "2026-10-20",
-          "distance": 0.1932,
+          "distance": 0.1935,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.01281,
@@ -8815,7 +8815,7 @@
         },
         {
           "date": "2026-12-09",
-          "distance": 0.3137,
+          "distance": 0.3138,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.05597,
@@ -8826,7 +8826,7 @@
         },
         {
           "date": "2026-08-19",
-          "distance": 0.4364,
+          "distance": 0.4361,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.00723,
@@ -8837,7 +8837,7 @@
         },
         {
           "date": "2026-12-11",
-          "distance": 0.438,
+          "distance": 0.4378,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.0469,
@@ -8859,7 +8859,7 @@
         },
         {
           "date": "2026-08-20",
-          "distance": 0.4932,
+          "distance": 0.4931,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 6e-05,
@@ -8870,7 +8870,7 @@
         },
         {
           "date": "2026-08-17",
-          "distance": 0.494,
+          "distance": 0.4939,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.01227,
@@ -9357,7 +9357,7 @@
         "primary_headline": "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits “The Longest of the Long Term”",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 54.65,
+        "primary_event_age_hours": 56.98,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -9365,12 +9365,23 @@
         "concrete_event_types": [],
         "supporting_events": [
           {
+            "event_type": "earnings_momentum",
+            "headline": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=c35068a980d38bb242e215860df24454d3d33b399006bb07a483115f19363451",
+            "published_at": "2026-12-24T17:36:14+00:00",
+            "age_hours": 9.17,
+            "score_contribution": 7.5,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
             "event_type": "theme_buzz",
             "headline": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2f17697bf1b531b984286c65be2b89917b8d11c08d2399e4a5881fdffdb6d7eb",
             "published_at": "2026-12-23T22:32:01+00:00",
-            "age_hours": 25.91,
+            "age_hours": 28.24,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -9381,7 +9392,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c8159b14e52793d9d098fa3729e4f99dcc493484dc782d84b83c2a8215caa80b",
             "published_at": "2026-12-23T20:15:44+00:00",
-            "age_hours": 28.18,
+            "age_hours": 30.51,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -9392,7 +9403,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f5eaaad7f256cfa736d7495a099a7b6eb96bb215a1d8ce81c982cf3d811ff3d1",
             "published_at": "2026-12-22T17:47:57+00:00",
-            "age_hours": 54.65,
+            "age_hours": 56.98,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -9403,7 +9414,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=18dcc790ef7616b08f785eaa947439c38488db6c7ab0cb38fdf084872f6f91cb",
             "published_at": "2026-12-22T12:40:07+00:00",
-            "age_hours": 59.78,
+            "age_hours": 62.11,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -9414,7 +9425,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=95f0e969e96fccd504dfe18f3d9f9133a324fe103338d12ef1f6990020c2b687",
             "published_at": "2026-12-22T12:10:58+00:00",
-            "age_hours": 60.26,
+            "age_hours": 62.59,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -9425,7 +9436,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f07422d3c2ac17056dc4357e21dbc851acc502c99590e8bff8953cd36c6738a6",
             "published_at": "2026-12-22T06:26:13+00:00",
-            "age_hours": 66.01,
+            "age_hours": 68.34,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -9436,19 +9447,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6a478e8ec2534ac2520762229195e0bf11bc3a0e92614c3129e7fccd41f1e165",
             "published_at": "2026-12-22T00:14:40+00:00",
-            "age_hours": 72.2,
+            "age_hours": 74.53,
             "score_contribution": 2.72,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "confirmed_business_catalyst",
-            "headline": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=01353c49ca74eab0ac78ccd481c4eac961b8aa11444e98fc1c7f6cc8c50841a8",
-            "published_at": "2026-12-21T21:16:24+00:00",
-            "age_hours": 75.17,
-            "score_contribution": 4.08,
             "strong": false,
             "relevance": "provider_related"
           }
@@ -9458,11 +9458,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
+          "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
           "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
           "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?",
           "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits “The Longest of the Long Term”",
-          "Vistra Stock Rose 6.5% On Amazon's Nuclear Power Deal",
-          "What a Fuel Pact Really Means for OKLO Stock After Shares Fell 72% in 2026"
+          "Vistra Stock Rose 6.5% On Amazon's Nuclear Power Deal"
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -9472,7 +9472,7 @@
       "volume_score": 36.91,
       "technical_score": 40.0,
       "close_position": 0.568,
-      "dollar_volume_m": 89.634,
+      "dollar_volume_m": 89.633,
       "avg_dollar_volume_m": 181.024,
       "atr_pct": 0.07377,
       "realized_volatility_20d": 0.8772,
@@ -9514,13 +9514,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 4325944,
+        "volume": 4325900,
         "volume_avg20": 8933855.0,
         "volume_std20": 3151230.9,
         "relative_volume": 0.484,
         "volume_z_score": -1.462,
         "volume_score": 36.91,
-        "dollar_volume_m": 89.634,
+        "dollar_volume_m": 89.633,
         "avg_dollar_volume_m": 181.024
       },
       "price_history": [
@@ -10482,7 +10482,7 @@
           "high": 21.200000762939453,
           "low": 20.09000015258789,
           "close": 20.719999313354492,
-          "volume": 4325944
+          "volume": 4325900
         }
       ],
       "historical_analog": {
@@ -11148,7 +11148,7 @@
         "primary_headline": "Salesforce (CRM) Deepens Its AI Push With A Security Acquisition",
         "primary_event_type": "mna_or_strategic_review",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 26.29,
+        "primary_event_age_hours": 28.62,
         "catalyst_type": "mna_or_strategic_review",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -11163,7 +11163,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=68a0a1f8ac1f322165c7d517720b38e32b237cdc3ca4aa6cb66ea18d2ca9f379",
             "published_at": "2026-12-24T18:38:14+00:00",
-            "age_hours": 5.81,
+            "age_hours": 8.14,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -11174,7 +11174,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a10373396f1f77a27280e6713121e4af5a440331199c612e1b7934a1d3f597b9",
             "published_at": "2026-12-24T18:05:04+00:00",
-            "age_hours": 6.36,
+            "age_hours": 8.69,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -11185,7 +11185,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=db220f962b986b3af3d0176c5ef57cdff2ce7fd1ace634a73e03ee9ee1509d6d",
             "published_at": "2026-12-24T16:06:13+00:00",
-            "age_hours": 8.34,
+            "age_hours": 10.67,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -11196,7 +11196,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0852687a77e275f56963c10c5e316ce16a7125686edb55133b5fea9de7050d96",
             "published_at": "2026-12-24T12:54:10+00:00",
-            "age_hours": 11.54,
+            "age_hours": 13.87,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -11207,7 +11207,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0ccf593ee6aafeb368a154c4f2820dc965a3ff07b6fca327aad53e9ae60691c7",
             "published_at": "2026-12-24T12:41:31+00:00",
-            "age_hours": 11.75,
+            "age_hours": 14.08,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -11218,7 +11218,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=79724b79441914a7636e15ea70198f92954197f13423d576108e5f56f9fd6879",
             "published_at": "2026-12-24T12:24:16+00:00",
-            "age_hours": 12.04,
+            "age_hours": 14.37,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -11229,7 +11229,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d4a4298ac70fa58c980e6c25b097efb5bf14c7c9aa481d32fa412e0baedd000c",
             "published_at": "2026-12-24T12:19:12+00:00",
-            "age_hours": 12.13,
+            "age_hours": 14.46,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -11240,8 +11240,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6f54b5db6d7f81c3f9fbf23487575026421bddf7b477c481579fdd01c7717bd1",
             "published_at": "2026-12-24T01:00:00+00:00",
-            "age_hours": 23.45,
-            "score_contribution": 5.0,
+            "age_hours": 25.78,
+            "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
           }
@@ -11253,7 +11253,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ab7be5f8db3592bd5be5d3ddae265d64244abaedd6d03862d98d4aafd27e6f93",
             "published_at": "2026-12-23T16:51:00+00:00",
-            "age_hours": 31.6,
+            "age_hours": 33.93,
             "score_contribution": 24.0,
             "relevance": "direct"
           },
@@ -11263,7 +11263,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2a5ebbde0bc8ac7614e45516118f92287be8f022ae71469d6fb2623291eb9069",
             "published_at": "2026-12-23T15:08:00+00:00",
-            "age_hours": 33.31,
+            "age_hours": 35.64,
             "score_contribution": 24.0,
             "relevance": "direct"
           }
@@ -11289,7 +11289,7 @@
       "volume_score": 39.86,
       "technical_score": 24.0,
       "close_position": 0.86,
-      "dollar_volume_m": 625.708,
+      "dollar_volume_m": 625.709,
       "avg_dollar_volume_m": 1787.412,
       "atr_pct": 0.03556,
       "realized_volatility_20d": 0.30934,
@@ -11331,13 +11331,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 3993796,
+        "volume": 3993800,
         "volume_avg20": 10353630.0,
         "volume_std20": 5057204.69,
         "relative_volume": 0.386,
         "volume_z_score": -1.258,
         "volume_score": 39.86,
-        "dollar_volume_m": 625.708,
+        "dollar_volume_m": 625.709,
         "avg_dollar_volume_m": 1787.412
       },
       "price_history": [
@@ -12299,7 +12299,7 @@
           "high": 157.02999877929688,
           "low": 154.4499969482422,
           "close": 156.6699981689453,
-          "volume": 3993796
+          "volume": 3993800
         }
       ],
       "historical_analog": {
@@ -12966,7 +12966,7 @@
         "primary_headline": "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 54.26,
+        "primary_event_age_hours": 56.59,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -12979,7 +12979,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=308f4480f0b54ac14b5c88cd19b918497ec8c57f79ace5200023aa3312fd34a7",
             "published_at": "2026-12-24T17:28:00+00:00",
-            "age_hours": 6.98,
+            "age_hours": 9.31,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -12990,7 +12990,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=088b17741ede7c5c6507d33dd83b078efd536639d5511530a37c67b2b7c0aa8c",
             "published_at": "2026-12-24T15:27:00+00:00",
-            "age_hours": 9.0,
+            "age_hours": 11.33,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -13001,7 +13001,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ea6252d8e37de812eb3189688dcf3dbc0f4c1fb7b0a3df49a1f0d0f813115bfc",
             "published_at": "2026-12-23T23:32:27+00:00",
-            "age_hours": 24.91,
+            "age_hours": 27.23,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -13012,7 +13012,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=84f5ebe9b97a322674fd227743ace3ce32ce201d4b8352ab84d3397809b68be6",
             "published_at": "2026-12-23T17:33:57+00:00",
-            "age_hours": 30.88,
+            "age_hours": 33.21,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -13023,7 +13023,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fab91e697ec65618bca3cfdd9a9191dcb68353b921d592224fc4eab4ed019001",
             "published_at": "2026-12-23T16:18:07+00:00",
-            "age_hours": 32.14,
+            "age_hours": 34.47,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -13034,7 +13034,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=e60d8bc3ab1216bf233e2aca38d75b735ee1d403a41c0ca5b102c8435f5f9fc9",
             "published_at": "2026-12-23T12:00:21+00:00",
-            "age_hours": 36.44,
+            "age_hours": 38.77,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -13045,7 +13045,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f2af67878d93ad7652d728427d8866e82f56c2caa284a972cd8a8ff421c5f87f",
             "published_at": "2026-12-22T18:11:18+00:00",
-            "age_hours": 54.26,
+            "age_hours": 56.59,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -13056,7 +13056,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a0111a3ed1604949576b2e83cf80607b7c9d93f6bca827854e34c7f2e282862a",
             "published_at": "2026-12-22T16:52:05+00:00",
-            "age_hours": 55.58,
+            "age_hours": 57.91,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -13069,7 +13069,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2b1a8d46b95065547ef29acaab9ecd33b93d5e70a38093005806841bba76a1ee",
             "published_at": "2026-12-22T15:49:00+00:00",
-            "age_hours": 56.63,
+            "age_hours": 58.96,
             "score_contribution": 24.0,
             "relevance": "direct"
           }
@@ -13093,8 +13093,8 @@
       "relative_volume": 0.333,
       "volume_score": 39.33,
       "technical_score": 21.0,
-      "close_position": 0.57,
-      "dollar_volume_m": 717.986,
+      "close_position": 0.569,
+      "dollar_volume_m": 717.972,
       "avg_dollar_volume_m": 2154.562,
       "atr_pct": 0.02626,
       "realized_volatility_20d": 0.24163,
@@ -13112,8 +13112,8 @@
         "return_5d": 0.00341,
         "return_20d": 0.01202,
         "gap_pct": 0.00309,
-        "close_position": 0.57,
-        "intraday_range_pct": 0.02179,
+        "close_position": 0.569,
+        "intraday_range_pct": 0.02181,
         "range_10d_pct": 0.08163,
         "range_20d_pct": 0.1301,
         "compression_ratio": 0.62747,
@@ -13128,7 +13128,7 @@
         "recent_resistance": 370.8299865722656,
         "recent_support_50d": 319.1300048828125,
         "recent_resistance_50d": 426.54998779296875,
-        "vwap_proxy": 349.99500528971356,
+        "vwap_proxy": 349.9966735839844,
         "rsi_14": 46.48,
         "atr_pct": 0.02626,
         "realized_volatility_20d": 0.24163,
@@ -13136,13 +13136,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 2049338,
+        "volume": 2049300,
         "volume_avg20": 6148585.0,
         "volume_std20": 1442328.64,
         "relative_volume": 0.333,
         "volume_z_score": -2.842,
         "volume_score": 39.33,
-        "dollar_volume_m": 717.986,
+        "dollar_volume_m": 717.972,
         "avg_dollar_volume_m": 2154.562
       },
       "price_history": [
@@ -14101,10 +14101,10 @@
         {
           "date": "2026-12-24",
           "open": 347.3800048828125,
-          "high": 353.635009765625,
+          "high": 353.6400146484375,
           "low": 346.0,
           "close": 350.3500061035156,
-          "volume": 2049338
+          "volume": 2049300
         }
       ],
       "historical_analog": {
@@ -14384,11 +14384,11 @@
       "raw_candidate_type": "pullback_reversal_setup",
       "edge_status": "NO_EDGE",
       "rating": "C",
-      "elasticity_score": 13.16,
-      "elasticity_raw_potential": 26.76,
+      "elasticity_score": 13.17,
+      "elasticity_raw_potential": 26.78,
       "elasticity_confirmation_factor": 0.435,
       "elasticity_interpretation": "normal_volatility",
-      "next_day_move_probability": 0.3643,
+      "next_day_move_probability": 0.3644,
       "upside_momentum_score": 72.3,
       "bounce_score": 46.9,
       "downside_continuation_score": 39.0,
@@ -14798,7 +14798,7 @@
       "volume_score": 37.06,
       "technical_score": 40.0,
       "close_position": 0.725,
-      "dollar_volume_m": 99.337,
+      "dollar_volume_m": 99.338,
       "avg_dollar_volume_m": 166.011,
       "atr_pct": 0.03242,
       "realized_volatility_20d": 0.4089,
@@ -14807,7 +14807,7 @@
         "latest_date": "2026-12-24",
         "last_close": 63.40999984741211,
         "previous_close": 62.84000015258789,
-        "open": 63.20000076293945,
+        "open": 63.220001220703125,
         "ma20": 63.496,
         "ma50": 70.888,
         "ma20_distance_pct": -0.00135,
@@ -14815,7 +14815,7 @@
         "return_1d": 0.00907,
         "return_5d": 0.02439,
         "return_20d": -0.00126,
-        "gap_pct": 0.00573,
+        "gap_pct": 0.00605,
         "close_position": 0.725,
         "intraday_range_pct": 0.01262,
         "range_10d_pct": 0.09746,
@@ -14840,13 +14840,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 1566589,
+        "volume": 1566600,
         "volume_avg20": 2612300.0,
         "volume_std20": 603550.68,
         "relative_volume": 0.6,
         "volume_z_score": -1.733,
         "volume_score": 37.06,
-        "dollar_volume_m": 99.337,
+        "dollar_volume_m": 99.338,
         "avg_dollar_volume_m": 166.011
       },
       "price_history": [
@@ -15804,18 +15804,18 @@
         },
         {
           "date": "2026-12-24",
-          "open": 63.20000076293945,
+          "open": 63.220001220703125,
           "high": 63.630001068115234,
           "low": 62.83000183105469,
           "close": 63.40999984741211,
-          "volume": 1566589
+          "volume": 1566600
         }
       ],
       "historical_analog": {
         "top_similar_dates": [
           {
             "date": "2026-11-11",
-            "distance": 0.3719,
+            "distance": 0.3721,
             "market_state": "neutral",
             "news_catalyst_proxy": false,
             "next_day_return": -0.02671,
@@ -15826,7 +15826,7 @@
           },
           {
             "date": "2026-12-15",
-            "distance": 0.4772,
+            "distance": 0.4774,
             "market_state": "neutral",
             "news_catalyst_proxy": false,
             "next_day_return": -0.01396,
@@ -15837,7 +15837,7 @@
           },
           {
             "date": "2026-10-28",
-            "distance": 0.5067,
+            "distance": 0.5066,
             "market_state": "neutral",
             "news_catalyst_proxy": false,
             "next_day_return": -0.01069,
@@ -15848,7 +15848,7 @@
           },
           {
             "date": "2026-11-10",
-            "distance": 0.5328,
+            "distance": 0.5332,
             "market_state": "neutral",
             "news_catalyst_proxy": false,
             "next_day_return": 0.00063,
@@ -15859,7 +15859,7 @@
           },
           {
             "date": "2026-10-06",
-            "distance": 0.5551,
+            "distance": 0.5549,
             "market_state": "neutral",
             "news_catalyst_proxy": false,
             "next_day_return": -0.0201,
@@ -15870,7 +15870,7 @@
           },
           {
             "date": "2026-10-20",
-            "distance": 0.5862,
+            "distance": 0.5863,
             "market_state": "neutral",
             "news_catalyst_proxy": false,
             "next_day_return": -0.02087,
@@ -15881,7 +15881,7 @@
           },
           {
             "date": "2026-10-13",
-            "distance": 0.5927,
+            "distance": 0.5932,
             "market_state": "neutral",
             "news_catalyst_proxy": false,
             "next_day_return": -0.02245,
@@ -15892,7 +15892,7 @@
           },
           {
             "date": "2026-12-03",
-            "distance": 0.606,
+            "distance": 0.6065,
             "market_state": "neutral",
             "news_catalyst_proxy": false,
             "next_day_return": -0.04684,
@@ -15916,7 +15916,7 @@
       "historical_similar_samples": [
         {
           "date": "2026-11-11",
-          "distance": 0.3719,
+          "distance": 0.3721,
           "market_state": "neutral",
           "news_catalyst_proxy": false,
           "next_day_return": -0.02671,
@@ -15927,7 +15927,7 @@
         },
         {
           "date": "2026-12-15",
-          "distance": 0.4772,
+          "distance": 0.4774,
           "market_state": "neutral",
           "news_catalyst_proxy": false,
           "next_day_return": -0.01396,
@@ -15938,7 +15938,7 @@
         },
         {
           "date": "2026-10-28",
-          "distance": 0.5067,
+          "distance": 0.5066,
           "market_state": "neutral",
           "news_catalyst_proxy": false,
           "next_day_return": -0.01069,
@@ -15949,7 +15949,7 @@
         },
         {
           "date": "2026-11-10",
-          "distance": 0.5328,
+          "distance": 0.5332,
           "market_state": "neutral",
           "news_catalyst_proxy": false,
           "next_day_return": 0.00063,
@@ -15960,7 +15960,7 @@
         },
         {
           "date": "2026-10-06",
-          "distance": 0.5551,
+          "distance": 0.5549,
           "market_state": "neutral",
           "news_catalyst_proxy": false,
           "next_day_return": -0.0201,
@@ -15971,7 +15971,7 @@
         },
         {
           "date": "2026-10-20",
-          "distance": 0.5862,
+          "distance": 0.5863,
           "market_state": "neutral",
           "news_catalyst_proxy": false,
           "next_day_return": -0.02087,
@@ -15982,7 +15982,7 @@
         },
         {
           "date": "2026-10-13",
-          "distance": 0.5927,
+          "distance": 0.5932,
           "market_state": "neutral",
           "news_catalyst_proxy": false,
           "next_day_return": -0.02245,
@@ -15993,7 +15993,7 @@
         },
         {
           "date": "2026-12-03",
-          "distance": 0.606,
+          "distance": 0.6065,
           "market_state": "neutral",
           "news_catalyst_proxy": false,
           "next_day_return": -0.04684,
@@ -16398,7 +16398,7 @@
         "quote_status": "neutral",
         "quote_timestamp": "2026-12-24T20:58:03+00:00",
         "news_status": "available",
-        "news_headline_count": 5
+        "news_headline_count": 6
       },
       "primary_scenario": "no_edge",
       "primary_probability": 0.15,
@@ -16479,11 +16479,11 @@
         "symbol": "CRSP",
         "catalyst_score": 40.72,
         "risk_event_score": 0,
-        "headline_count": 5,
+        "headline_count": 6,
         "primary_headline": "3 Promising Genomics Stocks to Add to Your Investment Portfolio Now",
         "primary_event_type": "theme_buzz",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 154.13,
+        "primary_event_age_hours": 156.46,
         "catalyst_type": "theme_buzz",
         "catalyst_quality": "unconfirmed",
         "recent_confirmed_catalyst": false,
@@ -16496,7 +16496,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e988e8995a28d30561e506ef440b04eb3435b8e4de7325b71be0df030bb15675",
             "published_at": "2026-12-18T14:19:00+00:00",
-            "age_hours": 154.13,
+            "age_hours": 156.46,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "provider_related"
@@ -16517,7 +16517,7 @@
       "volume_score": 28.28,
       "technical_score": 8.0,
       "close_position": 0.645,
-      "dollar_volume_m": 23.916,
+      "dollar_volume_m": 23.917,
       "avg_dollar_volume_m": 72.036,
       "atr_pct": 0.04444,
       "realized_volatility_20d": 0.55529,
@@ -16551,7 +16551,7 @@
         "recent_resistance": 47.939998626708984,
         "recent_support_50d": 38.150001525878906,
         "recent_resistance_50d": 55.81999969482422,
-        "vwap_proxy": 40.1366335550944,
+        "vwap_proxy": 40.13666661580404,
         "rsi_14": 52.81,
         "atr_pct": 0.04444,
         "realized_volatility_20d": 0.55529,
@@ -16559,13 +16559,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 594776,
+        "volume": 594800,
         "volume_avg20": 1711085.0,
         "volume_std20": 950234.47,
         "relative_volume": 0.348,
         "volume_z_score": -1.175,
         "volume_score": 28.28,
-        "dollar_volume_m": 23.916,
+        "dollar_volume_m": 23.917,
         "avg_dollar_volume_m": 72.036
       },
       "price_history": [
@@ -17524,10 +17524,10 @@
         {
           "date": "2026-12-24",
           "open": 40.09000015258789,
-          "high": 40.47990036010742,
+          "high": 40.47999954223633,
           "low": 39.720001220703125,
           "close": 40.209999084472656,
-          "volume": 594776
+          "volume": 594800
         }
       ],
       "historical_analog": {
@@ -18199,7 +18199,7 @@
         "primary_headline": "3 Stocks That Deserve a Spot on Wall Street’s Nice List",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.28,
+        "primary_event_age_hours": 13.61,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -18212,7 +18212,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d7fd1f71dcea61406fc207d91c941c3e767edc07d3be9bb1b64363447934800d",
             "published_at": "2026-12-24T17:00:06+00:00",
-            "age_hours": 7.44,
+            "age_hours": 9.77,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -18223,7 +18223,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=937d17d4f5dfb4896c21b13aee5c745d5cc6410ea52b2ee083548f67cbf0608c",
             "published_at": "2026-12-24T13:21:00+00:00",
-            "age_hours": 11.1,
+            "age_hours": 13.43,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -18234,7 +18234,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bc3609c6dcbd19d258c26c00cbce035120af806188d802fdfe02926259ee2ca6",
             "published_at": "2026-12-24T13:10:00+00:00",
-            "age_hours": 11.28,
+            "age_hours": 13.61,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -18245,7 +18245,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cd7df9e310f26de5dce8f8e6dab2dc84d2a43ee87d9be469ff2c0eac29f0d496",
             "published_at": "2026-12-24T11:14:00+00:00",
-            "age_hours": 13.21,
+            "age_hours": 15.54,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -18256,7 +18256,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=0131c77e2f8ca863c8b7755592386f7a4eac33216501c4986d9deead685007b1",
             "published_at": "2026-12-24T05:01:26+00:00",
-            "age_hours": 19.42,
+            "age_hours": 21.75,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -18267,7 +18267,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8ed219209603b569ab404bcea90db8f19be7d17e2cc2ad62a21d4476377581d6",
             "published_at": "2026-12-23T13:18:37+00:00",
-            "age_hours": 35.14,
+            "age_hours": 37.46,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -18278,7 +18278,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=14732703461a19e9d8653209ddbd7d7bd7cba8bbdbd140db5b0eabc24b2d216d",
             "published_at": "2026-12-23T12:30:43+00:00",
-            "age_hours": 35.93,
+            "age_hours": 38.26,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -18291,7 +18291,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=45c28acc216ff8e911f90b11913ce1d45783d31cd8118748b16d600fb2cf3029",
             "published_at": "2026-12-24T12:37:08+00:00",
-            "age_hours": 11.83,
+            "age_hours": 14.16,
             "score_contribution": 22.5,
             "relevance": "provider_related"
           },
@@ -18301,7 +18301,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8ed219209603b569ab404bcea90db8f19be7d17e2cc2ad62a21d4476377581d6",
             "published_at": "2026-12-23T13:18:37+00:00",
-            "age_hours": 35.14,
+            "age_hours": 37.46,
             "score_contribution": 16.0,
             "relevance": "direct"
           }
@@ -18326,8 +18326,8 @@
       "relative_volume": 0.316,
       "volume_score": 39.16,
       "technical_score": 37.0,
-      "close_position": 0.777,
-      "dollar_volume_m": 796.741,
+      "close_position": 0.776,
+      "dollar_volume_m": 796.746,
       "avg_dollar_volume_m": 2547.753,
       "atr_pct": 0.017,
       "realized_volatility_20d": 0.19279,
@@ -18345,8 +18345,8 @@
         "return_5d": 0.03149,
         "return_20d": -0.0322,
         "gap_pct": 0.0036,
-        "close_position": 0.777,
-        "intraday_range_pct": 0.00542,
+        "close_position": 0.776,
+        "intraday_range_pct": 0.00543,
         "range_10d_pct": 0.07218,
         "range_20d_pct": 0.11541,
         "compression_ratio": 0.62542,
@@ -18361,7 +18361,7 @@
         "recent_resistance": 1118.449951171875,
         "recent_support_50d": 960.0,
         "recent_resistance_50d": 1123.6700439453125,
-        "vwap_proxy": 1050.7583414713542,
+        "vwap_proxy": 1050.760009765625,
         "rsi_14": 46.98,
         "atr_pct": 0.017,
         "realized_volatility_20d": 0.19279,
@@ -18369,13 +18369,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 757495,
+        "volume": 757500,
         "volume_avg20": 2399295.0,
         "volume_std20": 958201.12,
         "relative_volume": 0.316,
         "volume_z_score": -1.713,
         "volume_score": 39.16,
-        "dollar_volume_m": 796.741,
+        "dollar_volume_m": 796.746,
         "avg_dollar_volume_m": 2547.753
       },
       "price_history": [
@@ -19334,10 +19334,10 @@
         {
           "date": "2026-12-24",
           "open": 1050.3399658203125,
-          "high": 1053.0849609375,
+          "high": 1053.0899658203125,
           "low": 1047.3800048828125,
           "close": 1051.81005859375,
-          "volume": 757495
+          "volume": 757500
         }
       ],
       "historical_analog": {
@@ -19611,8 +19611,8 @@
       "raw_candidate_type": "pullback_reversal_setup",
       "edge_status": "NO_EDGE",
       "rating": "C",
-      "elasticity_score": 23.53,
-      "elasticity_raw_potential": 17.94,
+      "elasticity_score": 23.52,
+      "elasticity_raw_potential": 17.93,
       "elasticity_confirmation_factor": 0.46,
       "elasticity_interpretation": "normal_volatility",
       "next_day_move_probability": 0.3708,
@@ -19992,7 +19992,7 @@
         "primary_headline": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 6.98,
+        "primary_event_age_hours": 9.31,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -20005,7 +20005,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ede991bfa043123e367fac4a43b58db673102f16199e2333946b161ea8b75f65",
             "published_at": "2026-12-24T21:20:02+00:00",
-            "age_hours": 3.11,
+            "age_hours": 5.44,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -20016,7 +20016,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a0a824887eb4a250eef9865f546b1c8f5227c2081daf5e8eed7dd8c6dd535ee1",
             "published_at": "2026-12-24T21:20:02+00:00",
-            "age_hours": 3.11,
+            "age_hours": 5.44,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -20027,7 +20027,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6ef18e86ec746682386222922953a4a2d324bd6dec9a54c050dcbaa3a58c68ee",
             "published_at": "2026-12-24T21:10:23+00:00",
-            "age_hours": 3.27,
+            "age_hours": 5.6,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -20038,7 +20038,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=005ebc5db09239f8865dab939b7e038fd1165832ab6695d8b7eb7b2e258741d8",
             "published_at": "2026-12-24T20:04:46+00:00",
-            "age_hours": 4.37,
+            "age_hours": 6.7,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -20049,7 +20049,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=19e54fd3ffa2c1ec3b32e599c806fc61198777cce4a10772eee4b8e395d0b93d",
             "published_at": "2026-12-24T18:35:40+00:00",
-            "age_hours": 5.85,
+            "age_hours": 8.18,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -20060,7 +20060,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4d8afd60259c01dcfbea01e570c3666f90857ac6a6a081535dffc6801e3c554c",
             "published_at": "2026-12-24T18:24:43+00:00",
-            "age_hours": 6.03,
+            "age_hours": 8.36,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -20071,7 +20071,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4412a5c4fd4ec6e94bcc085d43a8e3373692e273f2e392fe207a3abdcae1b86a",
             "published_at": "2026-12-24T17:38:44+00:00",
-            "age_hours": 6.8,
+            "age_hours": 9.13,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -20082,7 +20082,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7763e4293766949047ba9224db4fddc2563eb2eed91fd7498ab9ef10e772bf0b",
             "published_at": "2026-12-24T17:38:28+00:00",
-            "age_hours": 6.81,
+            "age_hours": 9.13,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -20095,7 +20095,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=049a4fc0155d0a80578d10657b2ddd282c0e6871487c1e5a87756211a5724119",
             "published_at": "2026-12-24T17:06:00+00:00",
-            "age_hours": 7.35,
+            "age_hours": 9.68,
             "score_contribution": 30.0,
             "relevance": "provider_related"
           }
@@ -20120,7 +20120,7 @@
       "volume_score": 38.86,
       "technical_score": 64.0,
       "close_position": 0.95,
-      "dollar_volume_m": 4469.488,
+      "dollar_volume_m": 4469.479,
       "avg_dollar_volume_m": 15486.454,
       "atr_pct": 0.01863,
       "realized_volatility_20d": 0.20997,
@@ -20129,7 +20129,7 @@
         "latest_date": "2026-12-24",
         "last_close": 345.6700134277344,
         "previous_close": 342.42999267578125,
-        "open": 343.6199951171875,
+        "open": 343.5799865722656,
         "ma20": 343.416,
         "ma50": 345.6886,
         "ma20_distance_pct": 0.00656,
@@ -20137,7 +20137,7 @@
         "return_1d": 0.00946,
         "return_5d": 0.05153,
         "return_20d": -0.02787,
-        "gap_pct": 0.00348,
+        "gap_pct": 0.00336,
         "close_position": 0.95,
         "intraday_range_pct": 0.00934,
         "range_10d_pct": 0.06547,
@@ -20154,7 +20154,7 @@
         "recent_resistance": 359.5,
         "recent_support_50d": 323.20001220703125,
         "recent_resistance_50d": 360.8299865722656,
-        "vwap_proxy": 344.7001647949219,
+        "vwap_proxy": 344.7000020345052,
         "rsi_14": 49.82,
         "atr_pct": 0.01863,
         "realized_volatility_20d": 0.20997,
@@ -20162,13 +20162,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 12929927,
+        "volume": 12929900,
         "volume_avg20": 45236015.0,
         "volume_std20": 26309368.5,
         "relative_volume": 0.286,
         "volume_z_score": -1.228,
         "volume_score": 38.86,
-        "dollar_volume_m": 4469.488,
+        "dollar_volume_m": 4469.479,
         "avg_dollar_volume_m": 15486.454
       },
       "price_history": [
@@ -21126,11 +21126,11 @@
         },
         {
           "date": "2026-12-24",
-          "open": 343.6199951171875,
+          "open": 343.5799865722656,
           "high": 345.8299865722656,
-          "low": 342.6004943847656,
+          "low": 342.6000061035156,
           "close": 345.6700134277344,
-          "volume": 12929927
+          "volume": 12929900
         }
       ],
       "historical_analog": {
@@ -21148,7 +21148,7 @@
           },
           {
             "date": "2026-09-15",
-            "distance": 0.3609,
+            "distance": 0.3607,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.00323,
@@ -21170,7 +21170,7 @@
           },
           {
             "date": "2026-08-24",
-            "distance": 0.3826,
+            "distance": 0.3827,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.00142,
@@ -21181,7 +21181,7 @@
           },
           {
             "date": "2026-10-06",
-            "distance": 0.3956,
+            "distance": 0.3955,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.00911,
@@ -21249,7 +21249,7 @@
         },
         {
           "date": "2026-09-15",
-          "distance": 0.3609,
+          "distance": 0.3607,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.00323,
@@ -21271,7 +21271,7 @@
         },
         {
           "date": "2026-08-24",
-          "distance": 0.3826,
+          "distance": 0.3827,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.00142,
@@ -21282,7 +21282,7 @@
         },
         {
           "date": "2026-10-06",
-          "distance": 0.3956,
+          "distance": 0.3955,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.00911,
@@ -21411,7 +21411,7 @@
       "edge_status": "NO_EDGE",
       "rating": "C",
       "elasticity_score": 44.58,
-      "elasticity_raw_potential": 50.57,
+      "elasticity_raw_potential": 50.56,
       "elasticity_confirmation_factor": 0.46,
       "elasticity_interpretation": "normal_volatility",
       "next_day_move_probability": 0.4588,
@@ -21423,7 +21423,7 @@
       "bottom_reversal_score": 63.62,
       "bottom_fishing_score": 89.91,
       "swing_durability_score": 100.0,
-      "one_day_pop_risk_score": 28.65,
+      "one_day_pop_risk_score": 28.63,
       "breakout_setup_score": 78.0,
       "extension_risk_score": 18.0,
       "fermentation_score": 47.0,
@@ -21805,7 +21805,7 @@
         "primary_headline": "How Ethereum Control Will Impact Bitmine Immersion Technologies (BMNR) Investors",
         "primary_event_type": "product_or_launch",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 2.27,
+        "primary_event_age_hours": 4.6,
         "catalyst_type": "product_or_launch",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -21818,7 +21818,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7fcdc666deb4ecad2e072baa2385a97d376730f566f7fcbf9881157959a7d644",
             "published_at": "2026-12-24T22:10:38+00:00",
-            "age_hours": 2.27,
+            "age_hours": 4.6,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -21829,7 +21829,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=54dc88737d9323c35c4849aecbfa2dca16ae396e9a57ec6e6b00166ca79ac4fb",
             "published_at": "2026-12-24T22:10:28+00:00",
-            "age_hours": 2.27,
+            "age_hours": 4.6,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -21840,7 +21840,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2799aade254a9694c3ab51ea840db8f3943b6526bc4fa2f49fc68021d5ff4b65",
             "published_at": "2026-12-24T21:39:00+00:00",
-            "age_hours": 2.8,
+            "age_hours": 5.13,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -21851,7 +21851,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=305172abda6e65a3c893f5b68e46b5c2674913b1eb729b84e1265a566c0a0635",
             "published_at": "2026-12-24T19:17:16+00:00",
-            "age_hours": 5.16,
+            "age_hours": 7.49,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -21862,7 +21862,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4eb010bb9dee1034a0af0c69101f9baccf76e2a9ae2640901c193c31915427a8",
             "published_at": "2026-12-24T18:39:42+00:00",
-            "age_hours": 5.78,
+            "age_hours": 8.11,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -21873,7 +21873,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c62771a3027ad7793cdb708b74a3b4051072d9e1c7630b3b109a4c6bc695f4f8",
             "published_at": "2026-12-24T17:40:05+00:00",
-            "age_hours": 6.78,
+            "age_hours": 9.11,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -21884,7 +21884,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e935ca71d0b1d37ca045e4a5ffe67ae51e51c304778f2f30350103f075d0900a",
             "published_at": "2026-12-24T17:00:00+00:00",
-            "age_hours": 7.45,
+            "age_hours": 9.78,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -21895,7 +21895,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6ac94a25505297752072e64788f1e5ab45711ab60e0029d1942dd1d7f7084ef1",
             "published_at": "2026-12-24T16:55:24+00:00",
-            "age_hours": 7.52,
+            "age_hours": 9.85,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -21920,7 +21920,7 @@
       "volume_score": 41.64,
       "technical_score": 54.0,
       "close_position": 0.682,
-      "dollar_volume_m": 596.437,
+      "dollar_volume_m": 596.435,
       "avg_dollar_volume_m": 1020.964,
       "atr_pct": 0.0599,
       "realized_volatility_20d": 0.81754,
@@ -21929,7 +21929,7 @@
         "latest_date": "2026-12-24",
         "last_close": 101.72000122070312,
         "previous_close": 98.2300033569336,
-        "open": 101.20500183105469,
+        "open": 101.19999694824219,
         "ma20": 98.6015,
         "ma50": 124.126,
         "ma20_distance_pct": 0.03163,
@@ -21937,7 +21937,7 @@
         "return_1d": 0.03553,
         "return_5d": 0.09529,
         "return_20d": -0.01928,
-        "gap_pct": 0.03029,
+        "gap_pct": 0.03024,
         "close_position": 0.682,
         "intraday_range_pct": 0.03834,
         "range_10d_pct": 0.17951,
@@ -21962,13 +21962,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 5863513,
+        "volume": 5863500,
         "volume_avg20": 10394180.0,
         "volume_std20": 4638245.35,
         "relative_volume": 0.564,
         "volume_z_score": -0.977,
         "volume_score": 41.64,
-        "dollar_volume_m": 596.437,
+        "dollar_volume_m": 596.435,
         "avg_dollar_volume_m": 1020.964
       },
       "price_history": [
@@ -22926,18 +22926,18 @@
         },
         {
           "date": "2026-12-24",
-          "open": 101.20500183105469,
+          "open": 101.19999694824219,
           "high": 102.95999908447266,
           "low": 99.05999755859375,
           "close": 101.72000122070312,
-          "volume": 5863513
+          "volume": 5863500
         }
       ],
       "historical_analog": {
         "top_similar_dates": [
           {
             "date": "2026-12-11",
-            "distance": 0.4243,
+            "distance": 0.4241,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.02912,
@@ -22948,7 +22948,7 @@
           },
           {
             "date": "2026-12-02",
-            "distance": 0.4958,
+            "distance": 0.4956,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.09917,
@@ -22959,7 +22959,7 @@
           },
           {
             "date": "2026-08-13",
-            "distance": 0.5802,
+            "distance": 0.58,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.03528,
@@ -22981,7 +22981,7 @@
           },
           {
             "date": "2026-10-15",
-            "distance": 0.6484,
+            "distance": 0.6482,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.05794,
@@ -22992,7 +22992,7 @@
           },
           {
             "date": "2026-08-31",
-            "distance": 0.7023,
+            "distance": 0.7022,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.06007,
@@ -23014,7 +23014,7 @@
           },
           {
             "date": "2026-12-10",
-            "distance": 0.7404,
+            "distance": 0.7402,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.03042,
@@ -23038,7 +23038,7 @@
       "historical_similar_samples": [
         {
           "date": "2026-12-11",
-          "distance": 0.4243,
+          "distance": 0.4241,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.02912,
@@ -23049,7 +23049,7 @@
         },
         {
           "date": "2026-12-02",
-          "distance": 0.4958,
+          "distance": 0.4956,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.09917,
@@ -23060,7 +23060,7 @@
         },
         {
           "date": "2026-08-13",
-          "distance": 0.5802,
+          "distance": 0.58,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.03528,
@@ -23082,7 +23082,7 @@
         },
         {
           "date": "2026-10-15",
-          "distance": 0.6484,
+          "distance": 0.6482,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.05794,
@@ -23093,7 +23093,7 @@
         },
         {
           "date": "2026-08-31",
-          "distance": 0.7023,
+          "distance": 0.7022,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.06007,
@@ -23115,7 +23115,7 @@
         },
         {
           "date": "2026-12-10",
-          "distance": 0.7404,
+          "distance": 0.7402,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.03042,
@@ -23601,7 +23601,7 @@
         "primary_headline": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 12.04,
+        "primary_event_age_hours": 14.37,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -23614,7 +23614,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0b30512664a6352836efb41d3bbf6797cfb508bc4aeb78005024d5f3732991c3",
             "published_at": "2026-12-24T18:09:11+00:00",
-            "age_hours": 6.29,
+            "age_hours": 8.62,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -23625,7 +23625,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=79724b79441914a7636e15ea70198f92954197f13423d576108e5f56f9fd6879",
             "published_at": "2026-12-24T12:24:16+00:00",
-            "age_hours": 12.04,
+            "age_hours": 14.37,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -23636,7 +23636,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=9c45192c622adbb4a891863c7d033369b7b2504942410d97c67bd5c8f5c1bc9a",
             "published_at": "2026-12-24T07:51:41+00:00",
-            "age_hours": 16.59,
+            "age_hours": 18.91,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -23647,7 +23647,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4294e2d7187584305e58172ab80ed907df02054625f87708f9e081524f5fc7c5",
             "published_at": "2026-12-23T15:38:47+00:00",
-            "age_hours": 32.8,
+            "age_hours": 35.13,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -23658,7 +23658,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5098eded9a0b3a064422107961445271684ad7ccffd3f21acc2d285c29a19157",
             "published_at": "2026-12-23T12:00:00+00:00",
-            "age_hours": 36.45,
+            "age_hours": 38.78,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -23669,7 +23669,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8cda9d962d6a33b64ab65b1519665a70f221aa90d86f72589cc13f5e4c89638f",
             "published_at": "2026-12-23T07:50:43+00:00",
-            "age_hours": 40.6,
+            "age_hours": 42.93,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -23680,7 +23680,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8174ed350b3d36ee9342784858b349fb52353d9c94ce4d6447f54537f494a493",
             "published_at": "2026-12-22T22:51:15+00:00",
-            "age_hours": 49.59,
+            "age_hours": 51.92,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -23691,7 +23691,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=6fecfe73a4527cbe310692ddfc5338b641595bb7e773cab4a44159f898cf0d11",
             "published_at": "2026-12-22T12:59:10+00:00",
-            "age_hours": 59.46,
+            "age_hours": 61.79,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -23704,7 +23704,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=9c45192c622adbb4a891863c7d033369b7b2504942410d97c67bd5c8f5c1bc9a",
             "published_at": "2026-12-24T07:51:41+00:00",
-            "age_hours": 16.59,
+            "age_hours": 18.91,
             "score_contribution": 20.0,
             "relevance": "direct"
           },
@@ -23714,7 +23714,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8cda9d962d6a33b64ab65b1519665a70f221aa90d86f72589cc13f5e4c89638f",
             "published_at": "2026-12-23T07:50:43+00:00",
-            "age_hours": 40.6,
+            "age_hours": 42.93,
             "score_contribution": 16.0,
             "relevance": "provider_related"
           },
@@ -23724,7 +23724,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=37178b791de34196da98f87fd746a13b853b89c23f64631fc91a63ba54aa70e3",
             "published_at": "2026-12-22T12:50:32+00:00",
-            "age_hours": 59.6,
+            "age_hours": 61.93,
             "score_contribution": 16.0,
             "relevance": "provider_related"
           }
@@ -23751,7 +23751,7 @@
       "volume_score": 39.76,
       "technical_score": 21.0,
       "close_position": 0.711,
-      "dollar_volume_m": 459.2,
+      "dollar_volume_m": 459.204,
       "avg_dollar_volume_m": 1226.307,
       "atr_pct": 0.03686,
       "realized_volatility_20d": 0.34733,
@@ -23793,13 +23793,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 2193980,
+        "volume": 2194000,
         "volume_avg20": 5838790.0,
         "volume_std20": 3558792.36,
         "relative_volume": 0.376,
         "volume_z_score": -1.024,
         "volume_score": 39.76,
-        "dollar_volume_m": 459.2,
+        "dollar_volume_m": 459.204,
         "avg_dollar_volume_m": 1226.307
       },
       "price_history": [
@@ -24761,7 +24761,7 @@
           "high": 210.44000244140625,
           "low": 206.5,
           "close": 209.3000030517578,
-          "volume": 2193980
+          "volume": 2194000
         }
       ],
       "historical_analog": {
@@ -25042,7 +25042,7 @@
       "edge_status": "NO_EDGE",
       "rating": "C",
       "elasticity_score": 9.0,
-      "elasticity_raw_potential": 28.33,
+      "elasticity_raw_potential": 28.34,
       "elasticity_confirmation_factor": 0.34,
       "elasticity_interpretation": "normal_volatility",
       "next_day_move_probability": 0.3216,
@@ -25198,7 +25198,7 @@
             "label": "价格结构",
             "status": "partial",
             "score": 37.0,
-            "reason": "技术分 37.0，低吸分 100.0，收盘位置 1.00，支撑距离 8.1%，20日回撤 15.1%",
+            "reason": "技术分 37.0，低吸分 100.0，收盘位置 0.99，支撑距离 8.1%，20日回撤 15.1%",
             "blocking": false,
             "data": {}
           },
@@ -25380,8 +25380,8 @@
         "failed_bounce_price": 74.24
       },
       "trigger_levels": {
-        "upside_trigger_level": 81.2053,
-        "downside_risk_level": 79.1078,
+        "upside_trigger_level": 81.2054,
+        "downside_risk_level": 79.1075,
         "invalidation_level": 74.24,
         "gap_fill_level": 78.08,
         "breakout_level": 94.57,
@@ -25389,8 +25389,8 @@
         "nearest_support": 74.24,
         "nearest_resistance": 94.57
       },
-      "upside_trigger_level": 81.2053,
-      "downside_risk_level": 79.1078,
+      "upside_trigger_level": 81.2054,
+      "downside_risk_level": 79.1075,
       "invalidation_level": 74.24,
       "gap_fill_level": 78.08,
       "breakout_level": 94.57,
@@ -25409,8 +25409,8 @@
         "actionable": false,
         "edge_status_note": "edge_status 是预测优势等级，不是交易建议。",
         "entry_condition": "无主动优势，仅观察",
-        "upside_trigger_level": 81.2053,
-        "downside_risk_level": 79.1078,
+        "upside_trigger_level": 81.2054,
+        "downside_risk_level": 79.1075,
         "invalidation_level": 74.24,
         "gap_fill_level": 78.08,
         "breakout_level": 94.57,
@@ -25440,7 +25440,7 @@
         "primary_headline": "ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 7.82,
+        "primary_event_age_hours": 10.15,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -25453,7 +25453,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=95cc50bb06ac0bb8169564891c30eeb64e946792ff04d864c7c54233109d9395",
             "published_at": "2026-12-24T16:37:35+00:00",
-            "age_hours": 7.82,
+            "age_hours": 10.15,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -25464,7 +25464,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cdd336abf74a5ce3e0ca4aa51c099883add43d0ee294c58777e5b2451efebefc",
             "published_at": "2026-12-24T16:15:06+00:00",
-            "age_hours": 8.19,
+            "age_hours": 10.52,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -25475,7 +25475,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=eb0b1910151169fc006d11ecdd3746dd1e2fa24c799dae9b8c8d73941f5694d3",
             "published_at": "2026-12-24T14:08:53+00:00",
-            "age_hours": 10.3,
+            "age_hours": 12.63,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -25486,7 +25486,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=79724b79441914a7636e15ea70198f92954197f13423d576108e5f56f9fd6879",
             "published_at": "2026-12-24T12:24:16+00:00",
-            "age_hours": 12.04,
+            "age_hours": 14.37,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -25497,7 +25497,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=497a6aab25692c63ac53521c71e5ab2c97b63c553f88b2a7be1c87e2cf991ec9",
             "published_at": "2026-12-24T10:30:48+00:00",
-            "age_hours": 13.93,
+            "age_hours": 16.26,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -25508,7 +25508,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=9a8dcb08b9d2fea4d61ccdc74fa7c20c1a84afae92a87b1d1e5c00ca727dc860",
             "published_at": "2026-12-24T06:40:00+00:00",
-            "age_hours": 17.78,
+            "age_hours": 20.11,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -25519,7 +25519,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=84f5ebe9b97a322674fd227743ace3ce32ce201d4b8352ab84d3397809b68be6",
             "published_at": "2026-12-23T17:33:57+00:00",
-            "age_hours": 30.88,
+            "age_hours": 33.21,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -25530,7 +25530,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=897b36ff9d21a38ba1d56eba9b44459b89ee89e704273fe77f6c713cb8d7b63c",
             "published_at": "2026-12-23T14:49:33+00:00",
-            "age_hours": 33.62,
+            "age_hours": 35.95,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -25543,7 +25543,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=9a8dcb08b9d2fea4d61ccdc74fa7c20c1a84afae92a87b1d1e5c00ca727dc860",
             "published_at": "2026-12-24T06:40:00+00:00",
-            "age_hours": 17.78,
+            "age_hours": 20.11,
             "score_contribution": 20.0,
             "relevance": "direct"
           },
@@ -25553,7 +25553,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9f7be645b34d5624b04cca70e7bc9324ba33fd538daf5735b92ca929c067062d",
             "published_at": "2026-12-22T16:10:29+00:00",
-            "age_hours": 56.27,
+            "age_hours": 58.6,
             "score_contribution": 18.0,
             "relevance": "direct"
           },
@@ -25563,7 +25563,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4e493bd40187c9c406baccef071505fc0a958d5f0c51d7f3a87f5aac51babc51",
             "published_at": "2026-12-22T14:22:29+00:00",
-            "age_hours": 58.07,
+            "age_hours": 60.4,
             "score_contribution": 16.0,
             "relevance": "direct"
           }
@@ -25589,10 +25589,10 @@
       "relative_volume": 0.351,
       "volume_score": 39.51,
       "technical_score": 37.0,
-      "close_position": 0.997,
-      "dollar_volume_m": 552.398,
+      "close_position": 0.994,
+      "dollar_volume_m": 552.397,
       "avg_dollar_volume_m": 1613.227,
-      "atr_pct": 0.03778,
+      "atr_pct": 0.03779,
       "realized_volatility_20d": 0.41904,
       "volume_z_score": -1.738,
       "technical_snapshot": {
@@ -25608,8 +25608,8 @@
         "return_5d": 0.01415,
         "return_20d": -0.12912,
         "gap_pct": 0.00538,
-        "close_position": 0.997,
-        "intraday_range_pct": 0.02199,
+        "close_position": 0.994,
+        "intraday_range_pct": 0.02205,
         "range_10d_pct": 0.0932,
         "range_20d_pct": 0.2533,
         "compression_ratio": 0.36793,
@@ -25624,21 +25624,21 @@
         "recent_resistance": 94.56999969482422,
         "recent_support_50d": 74.23999786376953,
         "recent_resistance_50d": 159.5,
-        "vwap_proxy": 79.6750005086263,
+        "vwap_proxy": 79.67666625976562,
         "rsi_14": 49.22,
-        "atr_pct": 0.03778,
+        "atr_pct": 0.03779,
         "realized_volatility_20d": 0.41904,
         "technical_score": 37.0
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 6882609,
+        "volume": 6882600,
         "volume_avg20": 19608635.0,
         "volume_std20": 7321737.67,
         "relative_volume": 0.351,
         "volume_z_score": -1.738,
         "volume_score": 39.51,
-        "dollar_volume_m": 552.398,
+        "dollar_volume_m": 552.397,
         "avg_dollar_volume_m": 1613.227
       },
       "price_history": [
@@ -26597,10 +26597,10 @@
         {
           "date": "2026-12-24",
           "open": 78.5,
-          "high": 80.26499938964844,
+          "high": 80.2699966430664,
           "low": 78.5,
           "close": 80.26000213623047,
-          "volume": 6882609
+          "volume": 6882600
         }
       ],
       "historical_analog": {
@@ -26874,11 +26874,11 @@
       "raw_candidate_type": "pullback_reversal_setup",
       "edge_status": "NO_EDGE",
       "rating": "C",
-      "elasticity_score": 21.91,
-      "elasticity_raw_potential": 17.14,
+      "elasticity_score": 21.92,
+      "elasticity_raw_potential": 17.16,
       "elasticity_confirmation_factor": 0.56,
       "elasticity_interpretation": "normal_volatility",
-      "next_day_move_probability": 0.4654,
+      "next_day_move_probability": 0.4655,
       "upside_momentum_score": 100.0,
       "bounce_score": 43.02,
       "downside_continuation_score": 29.75,
@@ -27022,7 +27022,7 @@
             "label": "价格结构",
             "status": "confirmed",
             "score": 100.0,
-            "reason": "技术分 100.0，低吸分 86.0，收盘位置 0.99，支撑距离 8.4%，20日回撤 0.0%",
+            "reason": "技术分 100.0，低吸分 86.0，收盘位置 0.98，支撑距离 8.4%，20日回撤 0.0%",
             "blocking": false,
             "data": {}
           },
@@ -27202,7 +27202,7 @@
       },
       "trigger_levels": {
         "upside_trigger_level": 451.8841,
-        "downside_risk_level": 444.6183,
+        "downside_risk_level": 444.6166,
         "invalidation_level": 412.56,
         "gap_fill_level": 440.76,
         "breakout_level": 455.4634,
@@ -27211,7 +27211,7 @@
         "nearest_resistance": 441.78
       },
       "upside_trigger_level": 451.8841,
-      "downside_risk_level": 444.6183,
+      "downside_risk_level": 444.6166,
       "invalidation_level": 412.56,
       "gap_fill_level": 440.76,
       "breakout_level": 455.4634,
@@ -27231,7 +27231,7 @@
         "edge_status_note": "edge_status 是预测优势等级，不是交易建议。",
         "entry_condition": "无主动优势，仅观察",
         "upside_trigger_level": 451.8841,
-        "downside_risk_level": 444.6183,
+        "downside_risk_level": 444.6166,
         "invalidation_level": 412.56,
         "gap_fill_level": 440.76,
         "breakout_level": 455.4634,
@@ -27261,7 +27261,7 @@
         "primary_headline": "MoonPay Launches Stablecoin Visa Card For Businesses",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 33.5,
+        "primary_event_age_hours": 35.83,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -27276,7 +27276,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=65f9d069070a890ddb6f92e2008697de457437161c796fd8cda6f6afd239d34a",
             "published_at": "2026-12-24T18:00:00+00:00",
-            "age_hours": 6.45,
+            "age_hours": 8.78,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -27287,7 +27287,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c22e86b657b5e8943c35ac235aae99040dad4e02d2967a89f26082a2dc2b9178",
             "published_at": "2026-12-24T08:00:00+00:00",
-            "age_hours": 16.45,
+            "age_hours": 18.78,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -27298,7 +27298,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4e9b03b4ea6a34ebba7fcbe0cc145ad18a42dac8f49199a4cad9b90aaf6ea3c6",
             "published_at": "2026-12-23T20:40:05+00:00",
-            "age_hours": 27.78,
+            "age_hours": 30.11,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -27309,7 +27309,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0442ca8c9fd7f4ac261df3b2def59ecd20dc399888e1dc75e03aadcd15546c67",
             "published_at": "2026-12-23T18:09:34+00:00",
-            "age_hours": 30.29,
+            "age_hours": 32.62,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -27320,7 +27320,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=89c8628104877572da585833845ad342703c73f920c87b96944e81943fba64ba",
             "published_at": "2026-12-23T18:04:26+00:00",
-            "age_hours": 30.37,
+            "age_hours": 32.7,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -27331,7 +27331,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=88df37ac92895557e9f8d7e502282a8c55c2b42b030522187b9e62fb371c3379",
             "published_at": "2026-12-23T14:57:00+00:00",
-            "age_hours": 33.5,
+            "age_hours": 35.83,
             "score_contribution": 15.0,
             "strong": true,
             "relevance": "direct"
@@ -27342,7 +27342,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3ca32e1730d5b9531ac4664a37798dede1b94ac2683a68c52e7fe36aeb04db12",
             "published_at": "2026-12-23T14:40:01+00:00",
-            "age_hours": 33.78,
+            "age_hours": 36.11,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -27353,7 +27353,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f20cb07f44dab70198664a14530e45332a3cbd1cb852e92980028337cd0ac7a0",
             "published_at": "2026-12-23T14:19:00+00:00",
-            "age_hours": 34.13,
+            "age_hours": 36.46,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -27366,7 +27366,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f20cb07f44dab70198664a14530e45332a3cbd1cb852e92980028337cd0ac7a0",
             "published_at": "2026-12-23T14:19:00+00:00",
-            "age_hours": 34.13,
+            "age_hours": 36.46,
             "score_contribution": 24.0,
             "relevance": "direct"
           },
@@ -27376,7 +27376,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0440ca06d852d78ce62697400c39ebcbb222126963031239bfd6d46de96b7afa",
             "published_at": "2026-12-23T12:00:00+00:00",
-            "age_hours": 36.45,
+            "age_hours": 38.78,
             "score_contribution": 24.0,
             "relevance": "direct"
           }
@@ -27401,10 +27401,10 @@
       "relative_volume": 0.308,
       "volume_score": 39.08,
       "technical_score": 100.0,
-      "close_position": 0.993,
-      "dollar_volume_m": 894.794,
+      "close_position": 0.976,
+      "dollar_volume_m": 894.775,
       "avg_dollar_volume_m": 2784.908,
-      "atr_pct": 0.01642,
+      "atr_pct": 0.01643,
       "realized_volatility_20d": 0.18697,
       "volume_z_score": -1.543,
       "technical_snapshot": {
@@ -27420,10 +27420,10 @@
         "return_5d": 0.05611,
         "return_20d": 0.05424,
         "gap_pct": 0.00402,
-        "close_position": 0.993,
-        "intraday_range_pct": 0.01214,
-        "range_10d_pct": 0.07798,
-        "range_20d_pct": 0.07798,
+        "close_position": 0.976,
+        "intraday_range_pct": 0.01234,
+        "range_10d_pct": 0.07818,
+        "range_20d_pct": 0.07818,
         "compression_ratio": 1.0,
         "distance_to_resistance_pct": -0.01258,
         "distance_to_support_pct": 0.08447,
@@ -27436,21 +27436,21 @@
         "recent_resistance": 441.7799987792969,
         "recent_support_50d": 389.55999755859375,
         "recent_resistance_50d": 442.2300109863281,
-        "vwap_proxy": 445.626708984375,
+        "vwap_proxy": 445.6566670735677,
         "rsi_14": 40.84,
-        "atr_pct": 0.01642,
+        "atr_pct": 0.01643,
         "realized_volatility_20d": 0.18697,
         "technical_score": 100.0
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 1999941,
+        "volume": 1999900,
         "volume_avg20": 6493900.0,
         "volume_std20": 2912936.52,
         "relative_volume": 0.308,
         "volume_z_score": -1.543,
         "volume_score": 39.08,
-        "dollar_volume_m": 894.794,
+        "dollar_volume_m": 894.775,
         "avg_dollar_volume_m": 2784.908
       },
       "price_history": [
@@ -28409,10 +28409,10 @@
         {
           "date": "2026-12-24",
           "open": 442.5299987792969,
-          "high": 447.45001220703125,
-          "low": 442.0201110839844,
+          "high": 447.5400085449219,
+          "low": 442.0199890136719,
           "close": 447.4100036621094,
-          "volume": 1999941
+          "volume": 1999900
         }
       ],
       "historical_analog": {
@@ -28686,7 +28686,7 @@
       "raw_candidate_type": "pullback_reversal_setup",
       "edge_status": "NO_EDGE",
       "rating": "C",
-      "elasticity_score": 37.17,
+      "elasticity_score": 37.18,
       "elasticity_raw_potential": 49.56,
       "elasticity_confirmation_factor": 0.435,
       "elasticity_interpretation": "normal_volatility",
@@ -29082,7 +29082,7 @@
         "primary_headline": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
         "primary_event_type": "analyst_upgrade",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 3.11,
+        "primary_event_age_hours": 5.44,
         "catalyst_type": "analyst_upgrade",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -29095,7 +29095,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9525168e19581eed9a47c1c312f4c4beccf3f425c3d9dbf4802999cae974e51b",
             "published_at": "2026-12-24T23:27:17+00:00",
-            "age_hours": 0.99,
+            "age_hours": 3.32,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -29106,7 +29106,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5201abd8df29925727c7e121b718e68a2084cf085b906e7a36e974775394b8e6",
             "published_at": "2026-12-24T22:36:22+00:00",
-            "age_hours": 1.84,
+            "age_hours": 4.17,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -29117,7 +29117,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=28aa2a2945607e7ae09526a039b044b5c2e1014a38e59c249dc80f64a1350014",
             "published_at": "2026-12-24T22:24:47+00:00",
-            "age_hours": 2.03,
+            "age_hours": 4.36,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -29128,7 +29128,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=baf2690da064bd4a88add72a90013d37a48db3e52d30e5e33a9223816d5122ef",
             "published_at": "2026-12-24T22:20:02+00:00",
-            "age_hours": 2.11,
+            "age_hours": 4.44,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -29139,7 +29139,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a827c297faf20c3df5c806f1cb73cf6441e1e097ae8b2fbcc36560488d010a44",
             "published_at": "2026-12-24T22:11:26+00:00",
-            "age_hours": 2.26,
+            "age_hours": 4.58,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -29150,7 +29150,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=802e758de2a3284da0e0eacaaee677737d6d21152460dfa2ed21a8bcc74165f4",
             "published_at": "2026-12-24T22:05:02+00:00",
-            "age_hours": 2.36,
+            "age_hours": 4.69,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -29161,7 +29161,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=755d0479ac8b8f69929b97c648a18323cbb742782e22db7afaa1089c2dbcec36",
             "published_at": "2026-12-24T21:50:02+00:00",
-            "age_hours": 2.61,
+            "age_hours": 4.94,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -29172,7 +29172,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f7b3e5143e7ba5cd984d88c52542cba4ef7de08bc2dc11dbb0acfbb7be199357",
             "published_at": "2026-12-24T21:20:02+00:00",
-            "age_hours": 3.11,
+            "age_hours": 5.44,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -29197,7 +29197,7 @@
       "volume_score": 40.24,
       "technical_score": 48.0,
       "close_position": 0.528,
-      "dollar_volume_m": 16568.796,
+      "dollar_volume_m": 16568.794,
       "avg_dollar_volume_m": 37946.698,
       "atr_pct": 0.04975,
       "realized_volatility_20d": 0.70088,
@@ -29206,7 +29206,7 @@
         "latest_date": "2026-12-24",
         "last_close": 141.8300018310547,
         "previous_close": 140.80999755859375,
-        "open": 140.02999877929688,
+        "open": 140.02000427246094,
         "ma20": 137.579,
         "ma50": 167.2102,
         "ma20_distance_pct": 0.0309,
@@ -29214,9 +29214,9 @@
         "return_1d": 0.00724,
         "return_5d": 0.02947,
         "return_20d": -0.05003,
-        "gap_pct": -0.00554,
+        "gap_pct": -0.00561,
         "close_position": 0.528,
-        "intraday_range_pct": 0.02597,
+        "intraday_range_pct": 0.02602,
         "range_10d_pct": 0.19516,
         "range_20d_pct": 0.29423,
         "compression_ratio": 0.66331,
@@ -29231,7 +29231,7 @@
         "recent_resistance": 159.97999572753906,
         "recent_support_50d": 118.25,
         "recent_resistance_50d": 226.0,
-        "vwap_proxy": 141.7611338297526,
+        "vwap_proxy": 141.76000467936197,
         "rsi_14": 45.15,
         "atr_pct": 0.04975,
         "realized_volatility_20d": 0.70088,
@@ -29239,13 +29239,13 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 116821516,
+        "volume": 116821500,
         "volume_avg20": 275696365.0,
         "volume_std20": 62866029.98,
         "relative_volume": 0.424,
         "volume_z_score": -2.527,
         "volume_score": 40.24,
-        "dollar_volume_m": 16568.796,
+        "dollar_volume_m": 16568.794,
         "avg_dollar_volume_m": 37946.698
       },
       "price_history": [
@@ -30203,11 +30203,11 @@
         },
         {
           "date": "2026-12-24",
-          "open": 140.02999877929688,
-          "high": 143.5684051513672,
-          "low": 139.88499450683594,
+          "open": 140.02000427246094,
+          "high": 143.57000732421875,
+          "low": 139.8800048828125,
           "close": 141.8300018310547,
-          "volume": 116821516
+          "volume": 116821500
         }
       ],
       "historical_analog": {
@@ -30225,7 +30225,7 @@
           },
           {
             "date": "2026-08-14",
-            "distance": 0.5355,
+            "distance": 0.5356,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.00067,
@@ -30258,7 +30258,7 @@
           },
           {
             "date": "2026-10-07",
-            "distance": 0.7518,
+            "distance": 0.7517,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.02944,
@@ -30269,7 +30269,7 @@
           },
           {
             "date": "2026-08-12",
-            "distance": 0.7773,
+            "distance": 0.7774,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.0054,
@@ -30280,7 +30280,7 @@
           },
           {
             "date": "2026-10-27",
-            "distance": 0.7775,
+            "distance": 0.7776,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.01175,
@@ -30326,7 +30326,7 @@
         },
         {
           "date": "2026-08-14",
-          "distance": 0.5355,
+          "distance": 0.5356,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.00067,
@@ -30359,7 +30359,7 @@
         },
         {
           "date": "2026-10-07",
-          "distance": 0.7518,
+          "distance": 0.7517,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.02944,
@@ -30370,7 +30370,7 @@
         },
         {
           "date": "2026-08-12",
-          "distance": 0.7773,
+          "distance": 0.7774,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.0054,
@@ -30381,7 +30381,7 @@
         },
         {
           "date": "2026-10-27",
-          "distance": 0.7775,
+          "distance": 0.7776,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.01175,
@@ -30624,7 +30624,7 @@
             "label": "事件催化",
             "status": "partial",
             "score": 54.0,
-            "reason": "Cathie Wood Keeps Buying Archer Aviation Even as It’s Down 62% This Year. Here’s What It Means for a 65-Year-Old With $150,000 in ACHR Stock",
+            "reason": "Archer Aviation Just Gained 12% in a Week, and Cathie Wood Keeps Buying. Time to Follow Her?",
             "blocking": false,
             "data": {
               "quality": "weak",
@@ -30873,10 +30873,10 @@
         "catalyst_score": 54.0,
         "risk_event_score": 0,
         "headline_count": 18,
-        "primary_headline": "Cathie Wood Keeps Buying Archer Aviation Even as It’s Down 62% This Year. Here’s What It Means for a 65-Year-Old With $150,000 in ACHR Stock",
+        "primary_headline": "Archer Aviation Just Gained 12% in a Week, and Cathie Wood Keeps Buying. Time to Follow Her?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 55.59,
+        "primary_event_age_hours": 14.46,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -30885,11 +30885,33 @@
         "supporting_events": [
           {
             "event_type": "theme_buzz",
+            "headline": "Cathie Wood Sees Opportunity in Beaten-Down Air Taxi Stock",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=7b7d2aec851879a7410fa248be16b27453a328e51302f52ddb2a9ed7e4fe3767",
+            "published_at": "2026-12-24T17:38:02+00:00",
+            "age_hours": 9.14,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "earnings_momentum",
+            "headline": "Archer Aviation Just Gained 12% in a Week, and Cathie Wood Keeps Buying. Time to Follow Her?",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=beadd36882305ff3cd94f54452f244c058b618fce32ec6adb54facf7e9cc7910",
+            "published_at": "2026-12-24T12:18:51+00:00",
+            "age_hours": 14.46,
+            "score_contribution": 10.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
             "headline": "5 Best NYSE Penny Stocks to Buy According to Hedge Funds",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e5ad246936394c61f552e0b5a826d0f87ee7f0d41f47b51a37588f0780045ec4",
             "published_at": "2026-12-23T23:18:38+00:00",
-            "age_hours": 25.14,
+            "age_hours": 27.46,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -30900,7 +30922,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5fa8af64e3daaab19d16ff5f0b744349c3eb2deb96a6ead0c0fa0d2d328761b3",
             "published_at": "2026-12-23T20:42:42+00:00",
-            "age_hours": 27.73,
+            "age_hours": 30.06,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -30911,7 +30933,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d7fd23d01fb1ef0e8f06f20e1920223baba2e0fe2024df6b9d8745b93d968700",
             "published_at": "2026-12-23T18:50:03+00:00",
-            "age_hours": 29.61,
+            "age_hours": 31.94,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -30922,7 +30944,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b08561a8994df9f020377b4abb422569b8cdbb445f79c4225709f2d6ec70877a",
             "published_at": "2026-12-23T13:00:25+00:00",
-            "age_hours": 35.44,
+            "age_hours": 37.77,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -30933,7 +30955,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8c3fe03dd9c61a6e6ea57f772466c0934c266f82b6bacf84aeca9639ff06fa73",
             "published_at": "2026-12-23T11:08:26+00:00",
-            "age_hours": 37.31,
+            "age_hours": 39.63,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "direct"
@@ -30944,29 +30966,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=762f3d3f7558f603cd35b1edd773d9183970717c447b3d016bb574af2be5c514",
             "published_at": "2026-12-23T10:06:14+00:00",
-            "age_hours": 38.34,
-            "score_contribution": 4.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Joby Aviation Is Down 75% in 2026. Its Dubai Passengers Now Wait Until 2027",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=5636db154140f509d439fd3b427b11dbdb33c952dbc972a65e8926158eb66dbd",
-            "published_at": "2026-12-23T03:08:00+00:00",
-            "age_hours": 45.31,
-            "score_contribution": 4.0,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Cathie Wood’s ARK Invest Buys This Fintech Stock, Adds ACHR For Third Straight Day — Here Are The Two Stocks It Sold Near Their Highs",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=63211195fe3812773a89a8d2296dd0b4f1940eb09f338784db9298699b567ff0",
-            "published_at": "2026-12-23T02:20:04+00:00",
-            "age_hours": 46.11,
+            "age_hours": 40.67,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -30977,11 +30977,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
+          "Cathie Wood Sees Opportunity in Beaten-Down Air Taxi Stock",
+          "Archer Aviation Just Gained 12% in a Week, and Cathie Wood Keeps Buying. Time to Follow Her?",
           "5 Best NYSE Penny Stocks to Buy According to Hedge Funds",
           "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-          "What Matters Now For Joby Aviation Stock?",
-          "Did The Market Read Archer Aviation Stock Right?",
-          "Archer Aviation (ACHR) Stock May Be Reasonable On Fresh UAE Approval"
+          "What Matters Now For Joby Aviation Stock?"
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -31033,7 +31033,7 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 9670766,
+        "volume": 9670800,
         "volume_avg20": 23514670.0,
         "volume_std20": 5707892.98,
         "relative_volume": 0.411,
@@ -32001,7 +32001,7 @@
           "high": 3.0,
           "low": 2.890000104904175,
           "close": 2.990000009536743,
-          "volume": 9670766
+          "volume": 9670800
         }
       ],
       "historical_analog": {
@@ -32678,7 +32678,7 @@
         "primary_headline": "Recursion Pharmaceuticals Stock Faces Questions Over Clinical Progress and Pipeline Prospects",
         "primary_event_type": "regulatory_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 145.17,
+        "primary_event_age_hours": 147.5,
         "catalyst_type": "regulatory_catalyst",
         "catalyst_quality": "unconfirmed",
         "recent_confirmed_catalyst": false,
@@ -32691,7 +32691,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1b12ce6055f5ed02aff06e497b55adbaf4a1e58c87f5edbb975d4ce536ec289b",
             "published_at": "2026-12-19T21:55:01+00:00",
-            "age_hours": 122.53,
+            "age_hours": 124.86,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -32702,7 +32702,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7e23315820dc880df353ca622c7e74d1bee60ce2bc982de733f5cadf0997590f",
             "published_at": "2026-12-18T23:16:31+00:00",
-            "age_hours": 145.17,
+            "age_hours": 147.5,
             "score_contribution": 5.44,
             "strong": false,
             "relevance": "direct"
@@ -32713,7 +32713,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e988e8995a28d30561e506ef440b04eb3435b8e4de7325b71be0df030bb15675",
             "published_at": "2026-12-18T14:19:00+00:00",
-            "age_hours": 154.13,
+            "age_hours": 156.46,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -32778,7 +32778,7 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 7313024,
+        "volume": 7313000,
         "volume_avg20": 19562440.0,
         "volume_std20": 7285743.17,
         "relative_volume": 0.374,
@@ -33746,7 +33746,7 @@
           "high": 2.940000057220459,
           "low": 2.8499999046325684,
           "close": 2.940000057220459,
-          "volume": 7313024
+          "volume": 7313000
         }
       ],
       "historical_analog": {
@@ -34026,11 +34026,11 @@
       "raw_candidate_type": "pullback_reversal_setup",
       "edge_status": "NO_EDGE",
       "rating": "C",
-      "elasticity_score": 41.5,
-      "elasticity_raw_potential": 61.33,
+      "elasticity_score": 41.45,
+      "elasticity_raw_potential": 61.23,
       "elasticity_confirmation_factor": 0.46,
       "elasticity_interpretation": "normal_volatility",
-      "next_day_move_probability": 0.4503,
+      "next_day_move_probability": 0.4501,
       "upside_momentum_score": 56.54,
       "bounce_score": 54.16,
       "downside_continuation_score": 48.04,
@@ -34352,14 +34352,14 @@
       "next_day_expected_range": {
         "expected_low": 2.6319,
         "expected_high": 3.129,
-        "expected_mid": 2.8804,
-        "expected_low_pct": -0.07977,
+        "expected_mid": 2.8805,
+        "expected_low_pct": -0.07976,
         "expected_high_pct": 0.09407,
-        "volatility_adjusted_range": 0.09275,
+        "volatility_adjusted_range": 0.09274,
         "label": "2.63 to 3.13"
       },
       "scenario_prices": {
-        "base_case_price": 2.8804,
+        "base_case_price": 2.8805,
         "upside_case_price": 3.129,
         "downside_case_price": 2.6319,
         "bounce_target_price": 3.129,
@@ -34404,15 +34404,15 @@
         "nearest_support": 2.23,
         "nearest_resistance": 3.355,
         "stop_condition": "无主动优势",
-        "target_low_price": 2.8804,
+        "target_low_price": 2.8805,
         "target_high_price": 3.129,
         "next_day_expected_range": {
           "expected_low": 2.6319,
           "expected_high": 3.129,
-          "expected_mid": 2.8804,
-          "expected_low_pct": -0.07977,
+          "expected_mid": 2.8805,
+          "expected_low_pct": -0.07976,
           "expected_high_pct": 0.09407,
-          "volatility_adjusted_range": 0.09275,
+          "volatility_adjusted_range": 0.09274,
           "label": "2.63 to 3.13"
         },
         "overnight_or_intraday": "只适合盘中确认",
@@ -34426,7 +34426,7 @@
         "primary_headline": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 34.04,
+        "primary_event_age_hours": 36.37,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -34434,12 +34434,45 @@
         "concrete_event_types": [],
         "supporting_events": [
           {
+            "event_type": "theme_buzz",
+            "headline": "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=92b139316c8a7050243459606c0c617096b46fa3ef20d949536375c205a026d8",
+            "published_at": "2026-12-24T21:34:34+00:00",
+            "age_hours": 5.2,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "mna_or_strategic_review",
+            "headline": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=d7dc66921d8acf0cb63625546b16c16499096fb6084020216c249ba8515a1401",
+            "published_at": "2026-12-24T17:55:46+00:00",
+            "age_hours": 8.85,
+            "score_contribution": 7.5,
+            "strong": false,
+            "relevance": "provider_related"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "Cybercabs Are “Quickly Becoming My Daily Driver,” Says Uber Co-Founder Travis Kalanick. That’s a Warning for Uber",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=3b952f0b232cde4529f4fdc4521949b28ab0a7deb630d73a66cf1db29bdc1f75",
+            "published_at": "2026-12-24T10:10:17+00:00",
+            "age_hours": 16.6,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "provider_related"
+          },
+          {
             "event_type": "mna_or_strategic_review",
             "headline": "‘Tesla Went From Zero to 2M Cars/Year,’ Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=68ef5254a1386ea2c09e0bdbca3ab8c9f3618f7f429d3f0f8f2be8daae05388e",
             "published_at": "2026-12-23T16:04:23+00:00",
-            "age_hours": 32.37,
+            "age_hours": 34.7,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -34450,7 +34483,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ccda4c3176d53cbc5c184a572dea017f7c32a58ddeecfab57244c51f99a5b97f",
             "published_at": "2026-12-23T14:24:32+00:00",
-            "age_hours": 34.04,
+            "age_hours": 36.37,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -34461,7 +34494,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c5ac53cb34a6469bd19eb804ccb76ba770bd18a890c7fa2116ce3f3441e67253",
             "published_at": "2026-12-23T14:07:22+00:00",
-            "age_hours": 34.32,
+            "age_hours": 36.65,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -34472,7 +34505,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e4ca63c83221290027c20d2c31a45655f59ff078830c61c502d4057bf1dadb9d",
             "published_at": "2026-12-22T16:50:31+00:00",
-            "age_hours": 55.6,
+            "age_hours": 57.93,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -34483,41 +34516,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2aae2e6b5e5570cd01f7df4bfce84f435db54bfb091b91f096dcdbdb5375c4b4",
             "published_at": "2026-12-22T15:09:25+00:00",
-            "age_hours": 57.29,
+            "age_hours": 59.62,
             "score_contribution": 4.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "earnings_momentum",
-            "headline": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=fbf3f5ad0746e6433c7699d7867989378f150db955524c5233671dabdfad744b",
-            "published_at": "2026-12-21T17:54:51+00:00",
-            "age_hours": 78.53,
-            "score_contribution": 4.08,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "mna_or_strategic_review",
-            "headline": "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=fc306ce4f1a234ef82a212b36d4b0d6872483e8cdec205ab4fe2b7480e43778a",
-            "published_at": "2026-12-21T17:47:19+00:00",
-            "age_hours": 78.66,
-            "score_contribution": 4.08,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=a8aeaba2a0fe40d0a1f1ff87a721079110329933e7d7721030f97692bba23136",
-            "published_at": "2026-12-21T15:05:02+00:00",
-            "age_hours": 81.36,
-            "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
           }
@@ -34527,11 +34527,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
+          "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
+          "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+          "Cybercabs Are “Quickly Becoming My Daily Driver,” Says Uber Co-Founder Travis Kalanick. That’s a Warning for Uber",
           "‘Tesla Went From Zero to 2M Cars/Year,’ Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
-          "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-          "Lucid Just Gained 22% in a Month. Did December’s Record Low Mark the Bottom?",
-          "Why Did General Motors Stock Move?",
-          "How Lower Cost EV Plans At Lucid Group (LCID) Have Changed Its Investment Story"
+          "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side"
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -34550,7 +34550,7 @@
         "latest_date": "2026-12-24",
         "last_close": 2.859999895095825,
         "previous_close": 2.859999895095825,
-        "open": 2.890000104904175,
+        "open": 2.884999990463257,
         "ma20": 2.7985,
         "ma50": 3.0032,
         "ma20_distance_pct": 0.02198,
@@ -34558,7 +34558,7 @@
         "return_1d": 0.0,
         "return_5d": -0.04348,
         "return_20d": 0.11719,
-        "gap_pct": 0.01049,
+        "gap_pct": 0.00874,
         "close_position": 0.615,
         "intraday_range_pct": 0.04545,
         "range_10d_pct": 0.29021,
@@ -34583,7 +34583,7 @@
       },
       "volume_snapshot": {
         "latest_date": "2026-12-24",
-        "volume": 6378772,
+        "volume": 6378800,
         "volume_avg20": 12112315.0,
         "volume_std20": 4892198.85,
         "relative_volume": 0.527,
@@ -35547,18 +35547,18 @@
         },
         {
           "date": "2026-12-24",
-          "open": 2.890000104904175,
+          "open": 2.884999990463257,
           "high": 2.9100000858306885,
           "low": 2.7799999713897705,
           "close": 2.859999895095825,
-          "volume": 6378772
+          "volume": 6378800
         }
       ],
       "historical_analog": {
         "top_similar_dates": [
           {
             "date": "2026-09-24",
-            "distance": 0.3638,
+            "distance": 0.3604,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.01928,
@@ -35569,7 +35569,7 @@
           },
           {
             "date": "2026-10-09",
-            "distance": 0.3958,
+            "distance": 0.3971,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.09367,
@@ -35580,7 +35580,7 @@
           },
           {
             "date": "2026-11-03",
-            "distance": 0.4105,
+            "distance": 0.4117,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.11589,
@@ -35591,7 +35591,7 @@
           },
           {
             "date": "2026-09-08",
-            "distance": 0.4197,
+            "distance": 0.4173,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.07775,
@@ -35602,7 +35602,7 @@
           },
           {
             "date": "2026-09-30",
-            "distance": 0.4421,
+            "distance": 0.4431,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.02948,
@@ -35613,7 +35613,7 @@
           },
           {
             "date": "2026-08-12",
-            "distance": 0.4643,
+            "distance": 0.4634,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.01529,
@@ -35624,7 +35624,7 @@
           },
           {
             "date": "2026-11-27",
-            "distance": 0.4729,
+            "distance": 0.481,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": 0.05769,
@@ -35635,7 +35635,7 @@
           },
           {
             "date": "2026-08-13",
-            "distance": 0.4888,
+            "distance": 0.4817,
             "market_state": "neutral",
             "news_catalyst_proxy": true,
             "next_day_return": -0.03416,
@@ -35645,12 +35645,12 @@
             "max_adverse_excursion": -0.15994
           }
         ],
-        "next_day_return_avg": -0.01777,
-        "next_day_hit_rate": 0.16667,
-        "forward_return_3d_avg": -0.02963,
-        "forward_return_5d_avg": -0.02692,
-        "max_favorable_excursion_avg": 0.07402,
-        "max_adverse_excursion_avg": -0.10117,
+        "next_day_return_avg": -0.01306,
+        "next_day_hit_rate": 0.25,
+        "forward_return_3d_avg": -0.02103,
+        "forward_return_5d_avg": -0.02055,
+        "max_favorable_excursion_avg": 0.08243,
+        "max_adverse_excursion_avg": -0.10653,
         "worst_case": -0.10571,
         "best_case": 0.11589,
         "sample_size": 12,
@@ -35659,7 +35659,7 @@
       "historical_similar_samples": [
         {
           "date": "2026-09-24",
-          "distance": 0.3638,
+          "distance": 0.3604,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.01928,
@@ -35670,7 +35670,7 @@
         },
         {
           "date": "2026-10-09",
-          "distance": 0.3958,
+          "distance": 0.3971,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.09367,
@@ -35681,7 +35681,7 @@
         },
         {
           "date": "2026-11-03",
-          "distance": 0.4105,
+          "distance": 0.4117,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.11589,
@@ -35692,7 +35692,7 @@
         },
         {
           "date": "2026-09-08",
-          "distance": 0.4197,
+          "distance": 0.4173,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.07775,
@@ -35703,7 +35703,7 @@
         },
         {
           "date": "2026-09-30",
-          "distance": 0.4421,
+          "distance": 0.4431,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.02948,
@@ -35714,7 +35714,7 @@
         },
         {
           "date": "2026-08-12",
-          "distance": 0.4643,
+          "distance": 0.4634,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.01529,
@@ -35725,7 +35725,7 @@
         },
         {
           "date": "2026-11-27",
-          "distance": 0.4729,
+          "distance": 0.481,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": 0.05769,
@@ -35736,7 +35736,7 @@
         },
         {
           "date": "2026-08-13",
-          "distance": 0.4888,
+          "distance": 0.4817,
           "market_state": "neutral",
           "news_catalyst_proxy": true,
           "next_day_return": -0.03416,
