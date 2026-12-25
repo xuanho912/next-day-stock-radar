@@ -2,10 +2,10 @@
 
 - version: `radar_agency_review_v1`
 - source_framework: `msitarzewski/agency-agents`
-- generated_at: `2026-12-24T20:45:52.034808+00:00`
-- overall_decision: `防守`
-- agency_quality_gate: `不通过`
-- market_permission: `防守优先；候选降级，避免把弱信号当成机会。`
+- generated_at: `2026-12-25T00:26:48.415846+00:00`
+- overall_decision: `观察`
+- agency_quality_gate: `谨慎通过`
+- market_permission: `只观察候选，不强行追逐；等待盘前刷新和触发确认。`
 
 ## Hard Warnings
 
@@ -31,16 +31,16 @@
 
 ### 预期差代理
 
-- status: `fail`
+- status: `warn`
 - conclusion: 验证催化、成交和价格是否真的形成超预期，而不是只靠热度。
-- evidence: avg_top5_gap=53.72; min_top5_gap=49.15; confirmed_signal_count=2
-- warning: 预期差不足，容易变成表面热闹但没有交易价值。
+- evidence: avg_top5_gap=58.0; min_top5_gap=58.0; confirmed_signal_count=2
+- warning: Top 5 平均预期差尚可，但最低预期差偏弱。
 
 ### 执行质量代理
 
 - status: `pass`
 - conclusion: 检查触发价、失效价、赔率质量和流动性是否可执行。
-- evidence: avg_payoff=58.66; avg_execution=56.03; avg_risk=8.8
+- evidence: avg_payoff=57.28; avg_execution=61.88; avg_risk=8.8
 
 ### 当前价确认代理
 
@@ -61,7 +61,7 @@
 
 - status: `warn`
 - conclusion: 检查 Forecast Ledger、Baseline/Challenger 和前向样本是否支持模型升级。
-- evidence: validation=early_evidence; completed=2831; leaderboard=validated
+- evidence: validation=early_evidence; completed=2857; leaderboard=validated
 - warning: 已有早期样本，但还没有达到 30-60 个交易日前向验证标准。
 
 ### 数据质量代理
@@ -82,8 +82,8 @@
 
 | Rank | Ticker | Verdict | Key Check | Warnings |
 | ---: | --- | --- | --- | --- |
-| 1 | MRK | 可观察候选 | 共振 76.77; 预期差 58; 赔率 68.12; 风险 0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
-| 2 | BABA | 可观察候选 | 共振 76.14; 预期差 54; 赔率 50.56; 风险 13.2; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
-| 3 | LLY | 可观察候选 | 共振 67; 预期差 49.15; 赔率 57.31; 风险 13.2; 闸门 不具备高置信优势; 信号 blocked | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 / 信号闸门：blocked |
+| 1 | MRK | 可观察候选 | 共振 76.95; 预期差 58; 赔率 64.37; 风险 0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
+| 2 | CRM | 可观察候选 | 共振 76.78; 预期差 58; 赔率 54.64; 风险 26.4; 闸门 不具备高置信优势; 信号 partial | 风险标记：news_reversal_or_event_risk / 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
+| 3 | LLY | 可观察候选 | 共振 76.56; 预期差 58; 赔率 52.83; 风险 0; 闸门 不具备高置信优势; 信号 confirmed | 历史相似样本不足 / 逼空/期权相关数据为 proxy / 精准闸门未通过 |
 
 这是次日高弹性概率雷达，不是投资建议、买卖指令或仓位建议。
