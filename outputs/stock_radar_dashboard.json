@@ -1,6 +1,6 @@
 {
   "version": "stock_radar_dashboard_v1",
-  "generated_at": "2026-12-30T03:40:06.468623+00:00",
+  "generated_at": "2026-12-30T08:20:34.988319+00:00",
   "latest_data_date": "2026-12-29",
   "expected_latest_trading_date": "2026-12-29",
   "data_freshness_status": "partial_fallback",
@@ -66,9 +66,9 @@
     "version": "automation_status_v1",
     "status": "running",
     "status_label": "自动更新正常",
-    "generated_at_utc": "2026-12-30T03:40:06.468630+00:00",
+    "generated_at_utc": "2026-12-30T08:20:34.988326+00:00",
     "github_event_name": "schedule",
-    "github_run_id": "52672633888",
+    "github_run_id": "52710570625",
     "github_run_attempt": "1",
     "schedule_utc": [
       "13:00 UTC 周一至周五盘前刷新",
@@ -98,7 +98,7 @@
     ]
   },
   "market_context": {
-    "generated_at": "2026-12-30T03:39:26.819920+00:00",
+    "generated_at": "2026-12-30T08:19:47.573173+00:00",
     "latest_data_date": "2026-12-29",
     "expected_latest_trading_date": "2026-12-29",
     "forecast_target_trading_dates": [
@@ -568,7 +568,7 @@
         "primary_headline": "Why Merck (MRK) Is Getting Attention Today",
         "primary_event_type": "regulatory_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 36.51,
+        "primary_event_age_hours": 41.19,
         "catalyst_type": "regulatory_catalyst",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -581,7 +581,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c9d0d03326cd808b210eb42f94a66d28a13a8d06fa90d911b83985a1868a0572",
             "published_at": "2026-12-29T21:32:12+00:00",
-            "age_hours": 6.13,
+            "age_hours": 10.81,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -592,7 +592,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=783437a9a195abd6f4572be5e1bedf5f02435e627495925ac928ea3160a890b0",
             "published_at": "2026-12-29T16:35:06+00:00",
-            "age_hours": 11.08,
+            "age_hours": 15.76,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -603,7 +603,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f52865ab8203a90f49fb85315312be793260e7907006e80be8434446a9b86a16",
             "published_at": "2026-12-29T15:45:03+00:00",
-            "age_hours": 11.92,
+            "age_hours": 16.59,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -614,7 +614,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4b4e7c8fb67742ee36691a6da16a2155057326383b1f2b1f59e559d1526f8b6a",
             "published_at": "2026-12-29T13:07:48+00:00",
-            "age_hours": 14.54,
+            "age_hours": 19.21,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -625,7 +625,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4636646ad170218cb99f04dac95a4b1f399ffd7dbd75d3d6376fe83a6d470831",
             "published_at": "2026-12-28T17:20:44+00:00",
-            "age_hours": 34.32,
+            "age_hours": 39.0,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -636,7 +636,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a91a35007d93fd4b0c6b92f8110ac65dd0eae457e8c3233b0af3d5e14056c298",
             "published_at": "2026-12-28T15:09:16+00:00",
-            "age_hours": 36.51,
+            "age_hours": 41.19,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -647,7 +647,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=23fbdcac2b4f506c104b6af36607313dfabbb2b6d68a5c2fc05d4f08a7798ed3",
             "published_at": "2026-12-28T14:59:00+00:00",
-            "age_hours": 36.68,
+            "age_hours": 41.36,
             "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
@@ -658,7 +658,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fbaf533e97dba431e48891800232d50d92bfa0e9b66e3a43c4556ddbb3cdf710",
             "published_at": "2026-12-28T14:27:15+00:00",
-            "age_hours": 37.21,
+            "age_hours": 41.89,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -2358,7 +2358,7 @@
         "primary_headline": "Salesforce (CRM) Closes $3.6 Billion Fin Deal As Software Pricing Gets Rewritten",
         "primary_event_type": "mna_or_strategic_review",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 13.56,
+        "primary_event_age_hours": 18.24,
         "catalyst_type": "mna_or_strategic_review",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -2373,7 +2373,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a0042f2c6c030b543b708c6cbde40f1a57ba0f9c79a982eb2bd225048a3a7d11",
             "published_at": "2026-12-29T21:46:33+00:00",
-            "age_hours": 5.89,
+            "age_hours": 10.57,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -2384,7 +2384,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5996fe240cf807d79e0f4de5a47f527f973ea6f872ac04df05fe19d733d15c47",
             "published_at": "2026-12-29T17:17:15+00:00",
-            "age_hours": 10.38,
+            "age_hours": 15.06,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -2395,7 +2395,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=402f2ec1b1c2d7475d64b09e14124b4609a715347fdda7e42399c780fc9af078",
             "published_at": "2026-12-29T16:21:37+00:00",
-            "age_hours": 11.31,
+            "age_hours": 15.98,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -2406,7 +2406,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b11affa0609d6730cebcf8478d4c43241f0df9d898e4bfa132d65e64920ba64c",
             "published_at": "2026-12-29T15:06:46+00:00",
-            "age_hours": 12.56,
+            "age_hours": 17.23,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -2417,7 +2417,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4f70425cbb88b968450be5897b65ea76a517b721575610dc9d4ad992f7ebc2d3",
             "published_at": "2026-12-29T15:04:31+00:00",
-            "age_hours": 12.59,
+            "age_hours": 17.27,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -2428,7 +2428,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e1692bea605358c41f0b6871a9ca9b735af54d754dcdbf3b2770a6c272b11e01",
             "published_at": "2026-12-29T14:52:40+00:00",
-            "age_hours": 12.79,
+            "age_hours": 17.47,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -2439,7 +2439,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ff3ad20a3cd475240c5ea82dbe3df7af67a0836cac614c948b8662c8b0551bc5",
             "published_at": "2026-12-29T14:36:45+00:00",
-            "age_hours": 13.06,
+            "age_hours": 17.73,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -2450,7 +2450,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=17988b6964481739a6439163f6904f8885c8537640fab77673aadc5b4cda0b01",
             "published_at": "2026-12-29T14:06:28+00:00",
-            "age_hours": 13.56,
+            "age_hours": 18.24,
             "score_contribution": 20.0,
             "strong": true,
             "relevance": "direct"
@@ -4149,7 +4149,7 @@
         "primary_headline": "Eli Lilly Is Probably “the Most Important Non-AI Stock.” Only About 10% of Eligible Americans Get Obesity Care, CEO Says",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 16.18,
+        "primary_event_age_hours": 20.85,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -4162,7 +4162,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c9d0d03326cd808b210eb42f94a66d28a13a8d06fa90d911b83985a1868a0572",
             "published_at": "2026-12-29T21:32:12+00:00",
-            "age_hours": 6.13,
+            "age_hours": 10.81,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -4173,7 +4173,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3f744849723ffc2f4036c61831cd892de2dff4c3abe6bbbb144d3deb0f1720f3",
             "published_at": "2026-12-29T20:10:00+00:00",
-            "age_hours": 7.5,
+            "age_hours": 12.18,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -4184,7 +4184,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1f01ac604cb6b6b50756aeb44be75d0729dc5260762637f4535eccc6023d5e5b",
             "published_at": "2026-12-29T12:25:01+00:00",
-            "age_hours": 15.25,
+            "age_hours": 19.93,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -4195,7 +4195,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7ae3e6f3622631741942f73facb41ce67d751b223c29fff56fc2add5c7dad561",
             "published_at": "2026-12-29T11:40:24+00:00",
-            "age_hours": 15.99,
+            "age_hours": 20.67,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -4206,7 +4206,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=01d43f81acb10df755aaf84227ae5d78334df87e8ee2babdeab59c10d672f019",
             "published_at": "2026-12-29T11:29:21+00:00",
-            "age_hours": 16.18,
+            "age_hours": 20.85,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -4217,7 +4217,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7b9c7e09728628501e2a516b7dcce5a7545dbeb1f57b046ea440029f3e3eb13c",
             "published_at": "2026-12-29T11:11:49+00:00",
-            "age_hours": 16.47,
+            "age_hours": 21.15,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -4228,8 +4228,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=95e72bb3d814cdebe250c62400b18e7d0556123d58800818f57b57e2d415fefc",
             "published_at": "2026-12-29T06:04:38+00:00",
-            "age_hours": 21.59,
-            "score_contribution": 7.5,
+            "age_hours": 26.27,
+            "score_contribution": 6.0,
             "strong": false,
             "relevance": "direct"
           },
@@ -4239,8 +4239,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4189bd6813d0055791573bade90c6ee18835bf58cf417d175c9d726e70dac488",
             "published_at": "2026-12-29T04:07:00+00:00",
-            "age_hours": 23.55,
-            "score_contribution": 5.0,
+            "age_hours": 28.23,
+            "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
           }
@@ -5941,7 +5941,7 @@
         "primary_headline": "Can Costco's AI-Powered Digital Push Unlock Its Next Growth Phase?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 36.12,
+        "primary_event_age_hours": 40.79,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -5954,7 +5954,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=aab7879c28f62afded73f7264bf7aa6d05d70a2f99611a1db9cbb6867324151b",
             "published_at": "2026-12-30T00:30:06+00:00",
-            "age_hours": 3.17,
+            "age_hours": 7.84,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -5965,7 +5965,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4dbdf07e446f1144089aa3da83880233410b1feb070002eb29437636fffae124",
             "published_at": "2026-12-29T21:50:21+00:00",
-            "age_hours": 5.83,
+            "age_hours": 10.5,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -5976,7 +5976,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=df9a955a76eceb5e6cfe264a49acecd5db4d7f901920b4b444cc9407eff5bab5",
             "published_at": "2026-12-29T14:00:00+00:00",
-            "age_hours": 13.67,
+            "age_hours": 18.34,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -5987,7 +5987,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5e688ab8b6c5a41f594d05aaef6586c53418b55f7d7626691c8b20d21389abea",
             "published_at": "2026-12-29T13:04:39+00:00",
-            "age_hours": 14.59,
+            "age_hours": 19.27,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -5998,7 +5998,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=79e4f1e00140596d20ba84689e70603fb758d25b6b8da81cf564a12084684e88",
             "published_at": "2026-12-29T12:36:00+00:00",
-            "age_hours": 15.07,
+            "age_hours": 19.74,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -6009,7 +6009,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=64019aa82c9f75eeca9e20240b493c69581cdbe0363aa5019df80258f072ec02",
             "published_at": "2026-12-29T10:15:30+00:00",
-            "age_hours": 17.41,
+            "age_hours": 22.08,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -6020,8 +6020,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9c0e5cd551b4cac4707a0c89d6e9552b955f7c4ff84cce3274ea8647f2846513",
             "published_at": "2026-12-29T05:50:37+00:00",
-            "age_hours": 21.82,
-            "score_contribution": 7.5,
+            "age_hours": 26.5,
+            "score_contribution": 6.0,
             "strong": false,
             "relevance": "provider_related"
           },
@@ -6031,7 +6031,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a1f830ae0d153f68af0ff9542f41dd6b7e9fbd1a3ca1971f002cdec5a1161045",
             "published_at": "2026-12-28T18:00:05+00:00",
-            "age_hours": 33.67,
+            "age_hours": 38.34,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -7742,7 +7742,7 @@
         "primary_headline": "ServiceNow Fell 39%, But The Business Changed Far Less",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.31,
+        "primary_event_age_hours": 15.98,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -7755,7 +7755,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a0042f2c6c030b543b708c6cbde40f1a57ba0f9c79a982eb2bd225048a3a7d11",
             "published_at": "2026-12-29T21:46:33+00:00",
-            "age_hours": 5.89,
+            "age_hours": 10.57,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -7766,7 +7766,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6ede3ca0712c2d7c0e25df53204617d4762012e57bcb785a81dd0a44ecc8cd6d",
             "published_at": "2026-12-29T21:19:10+00:00",
-            "age_hours": 6.35,
+            "age_hours": 11.02,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -7777,7 +7777,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4f94faefcfc001448bd4c5ba89f491ed965fa8d27ec1a779610885a672877b0e",
             "published_at": "2026-12-29T19:19:24+00:00",
-            "age_hours": 8.34,
+            "age_hours": 13.02,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -7788,7 +7788,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3cab0247041a7db0650cdecc098158d91f548c628c7dcedecfbe5c9dec8ee8c4",
             "published_at": "2026-12-29T18:06:43+00:00",
-            "age_hours": 9.56,
+            "age_hours": 14.23,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -7799,7 +7799,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=402f2ec1b1c2d7475d64b09e14124b4609a715347fdda7e42399c780fc9af078",
             "published_at": "2026-12-29T16:21:37+00:00",
-            "age_hours": 11.31,
+            "age_hours": 15.98,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -7810,7 +7810,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b4b7e7e47ebc38799f4f5c6dab7307da35f159b4185cae6512d240d2088b9d90",
             "published_at": "2026-12-29T15:07:51+00:00",
-            "age_hours": 12.54,
+            "age_hours": 17.21,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -7821,7 +7821,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e1692bea605358c41f0b6871a9ca9b735af54d754dcdbf3b2770a6c272b11e01",
             "published_at": "2026-12-29T14:52:40+00:00",
-            "age_hours": 12.79,
+            "age_hours": 17.47,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -7832,7 +7832,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ff3ad20a3cd475240c5ea82dbe3df7af67a0836cac614c948b8662c8b0551bc5",
             "published_at": "2026-12-29T14:36:45+00:00",
-            "age_hours": 13.06,
+            "age_hours": 17.73,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -7845,7 +7845,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3cab0247041a7db0650cdecc098158d91f548c628c7dcedecfbe5c9dec8ee8c4",
             "published_at": "2026-12-29T18:06:43+00:00",
-            "age_hours": 9.56,
+            "age_hours": 14.23,
             "score_contribution": 22.5,
             "relevance": "direct"
           }
@@ -11254,7 +11254,7 @@
         "primary_headline": "Archer Aviation Is Down 62% This Year and 12% in the Past Month. Can ACHR Stock Get Back to $4 by 2028?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 9.76,
+        "primary_event_age_hours": 14.44,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -11267,7 +11267,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bddc2f10f48d18481680e588967e14b2e04e0517c5af3891761bb5d235ef9298",
             "published_at": "2026-12-29T17:54:28+00:00",
-            "age_hours": 9.76,
+            "age_hours": 14.44,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -11278,7 +11278,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=22612349f6c07691e266d0c290635fdf370481008c64e217711b0e68dea17dd5",
             "published_at": "2026-12-29T15:03:00+00:00",
-            "age_hours": 12.62,
+            "age_hours": 17.29,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -11289,7 +11289,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b9c9daf8d9191ea451db35c931f0e2208c9663e666aad308c24b679273721cac",
             "published_at": "2026-12-29T13:53:01+00:00",
-            "age_hours": 13.78,
+            "age_hours": 18.46,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -11300,7 +11300,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d951ec0ed567e0d8068791587ef76f9ba020524f74fdc89b5e195ce773e56991",
             "published_at": "2026-12-29T11:50:38+00:00",
-            "age_hours": 15.82,
+            "age_hours": 20.5,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -11311,7 +11311,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=011b435607a317ecdee38d0fbb652acd04aa540bc557fd68b7681e769f4ce597",
             "published_at": "2026-12-29T11:06:40+00:00",
-            "age_hours": 16.56,
+            "age_hours": 21.23,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -11322,7 +11322,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0a67f23639ad5f2171173ebc441fc4615026fae8357200583c786406e494b83d",
             "published_at": "2026-12-28T19:45:04+00:00",
-            "age_hours": 31.92,
+            "age_hours": 36.59,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -11333,7 +11333,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=117ddfc5522853183e6a31c01aa3c216efdb538f31d5049ea8f9efbfde6ff16f",
             "published_at": "2026-12-28T13:20:23+00:00",
-            "age_hours": 38.33,
+            "age_hours": 43.0,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -11344,7 +11344,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=6a2607e47ca4d14cc9065184fe5b1b8e6e6ac7e9adc86946761259a524f0e995",
             "published_at": "2026-12-28T12:27:52+00:00",
-            "age_hours": 39.2,
+            "age_hours": 43.88,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -11357,7 +11357,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bddc2f10f48d18481680e588967e14b2e04e0517c5af3891761bb5d235ef9298",
             "published_at": "2026-12-29T17:54:28+00:00",
-            "age_hours": 9.76,
+            "age_hours": 14.44,
             "score_contribution": 30.0,
             "relevance": "direct"
           },
@@ -11367,7 +11367,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=117ddfc5522853183e6a31c01aa3c216efdb538f31d5049ea8f9efbfde6ff16f",
             "published_at": "2026-12-28T13:20:23+00:00",
-            "age_hours": 38.33,
+            "age_hours": 43.0,
             "score_contribution": 16.0,
             "relevance": "direct"
           }
@@ -12820,11 +12820,11 @@
             "label": "事件催化",
             "status": "weak",
             "score": 39.6,
-            "reason": "Own Visa? Mastercard Leans Less On US Shoppers",
+            "reason": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
             "blocking": false,
             "data": {
               "quality": "conflicted",
-              "event_type": "earnings_momentum",
+              "event_type": "product_or_launch",
               "risk_event_score": 20.0,
               "strong_event_count": 0
             }
@@ -13067,23 +13067,34 @@
         "catalyst_score": 39.6,
         "risk_event_score": 20.0,
         "headline_count": 18,
-        "primary_headline": "Own Visa? Mastercard Leans Less On US Shoppers",
-        "primary_event_type": "earnings_momentum",
+        "primary_headline": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
+        "primary_event_type": "product_or_launch",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 12.16,
-        "catalyst_type": "earnings_momentum",
+        "primary_event_age_hours": 6.13,
+        "catalyst_type": "product_or_launch",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
         "strong_event_count": 0,
         "concrete_event_types": [],
         "supporting_events": [
           {
+            "event_type": "product_or_launch",
+            "headline": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=83681803333de87095c74d9587b9b601f559e511f167a8582e92b15d851688d3",
+            "published_at": "2026-12-30T02:13:00+00:00",
+            "age_hours": 6.13,
+            "score_contribution": 10.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
             "event_type": "theme_buzz",
             "headline": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cba91029b8d23d49562c549aaa1aa0ac2cc0c3c8ae01f842b6aa6e5b75a7f89e",
             "published_at": "2026-12-29T22:28:00+00:00",
-            "age_hours": 5.2,
+            "age_hours": 9.88,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -13094,7 +13105,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3d85b5bdcd397521d88fe7a4618c4a649853beb938c41b69717e97ce3ab4a78e",
             "published_at": "2026-12-29T15:30:23+00:00",
-            "age_hours": 12.16,
+            "age_hours": 16.84,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -13105,7 +13116,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=22b1f96eb8190cff596658d4566a826ec7820f103dd56498e1ea69a461e24f10",
             "published_at": "2026-12-29T13:43:42+00:00",
-            "age_hours": 13.94,
+            "age_hours": 18.61,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -13116,7 +13127,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2bba0585112912f6efffb47bfc99935035d34f424f74bf432a3e9d7903a7866b",
             "published_at": "2026-12-29T12:55:00+00:00",
-            "age_hours": 14.75,
+            "age_hours": 19.43,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -13127,7 +13138,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=31e010b5832653b690bc66635a869366e33d0160cc2871ceebd5867ed422e55b",
             "published_at": "2026-12-29T10:42:30+00:00",
-            "age_hours": 16.96,
+            "age_hours": 21.63,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -13138,7 +13149,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=d063219f4bf90abe6a62ef11b3d8d0ab24b7dfce736420cd79205a6f0d727d95",
             "published_at": "2026-12-29T10:01:35+00:00",
-            "age_hours": 17.64,
+            "age_hours": 22.32,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -13149,18 +13160,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f96353e54d88050133e7070765dbb8dda75167de10d03f49bbfc0a66553ceaa7",
             "published_at": "2026-12-29T09:42:00+00:00",
-            "age_hours": 17.97,
-            "score_contribution": 10.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "earnings_momentum",
-            "headline": "Visa, Lockheed Martin, Dollar Tree And A Health Care Stock: CNBC’s ‘Final Trades’",
-            "source": "Benzinga",
-            "url": "https://finnhub.io/api/news?id=56bb2725013de01bcd7a8b27d48b219f652db90336df194d9f9b4a04ee3080e3",
-            "published_at": "2026-12-29T08:56:22+00:00",
-            "age_hours": 18.73,
+            "age_hours": 22.64,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -13173,7 +13173,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=d063219f4bf90abe6a62ef11b3d8d0ab24b7dfce736420cd79205a6f0d727d95",
             "published_at": "2026-12-29T10:01:35+00:00",
-            "age_hours": 17.64,
+            "age_hours": 22.32,
             "score_contribution": 20.0,
             "relevance": "direct"
           }
@@ -13182,11 +13182,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
+          "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
           "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
           "Own Visa? Mastercard Leans Less On US Shoppers",
           "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
-          "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
-          "Halan taps Modupay to roll out Visa prepaid cards in Egypt"
+          "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International"
         ],
         "conflicting_headlines": [
           "Visa: The Upside Is Already Priced In (Rating Downgrade)"
@@ -14620,11 +14620,11 @@
             "label": "事件催化",
             "status": "partial",
             "score": 54.0,
-            "reason": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
+            "reason": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
             "blocking": false,
             "data": {
               "quality": "weak",
-              "event_type": "earnings_momentum",
+              "event_type": "analyst_upgrade",
               "risk_event_score": 0.0,
               "strong_event_count": 0
             }
@@ -14868,23 +14868,67 @@
         "catalyst_score": 54.0,
         "risk_event_score": 0,
         "headline_count": 18,
-        "primary_headline": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
-        "primary_event_type": "earnings_momentum",
+        "primary_headline": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+        "primary_event_type": "analyst_upgrade",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 3.47,
-        "catalyst_type": "earnings_momentum",
+        "primary_event_age_hours": 1.3,
+        "catalyst_type": "analyst_upgrade",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
         "strong_event_count": 0,
         "concrete_event_types": [],
         "supporting_events": [
           {
+            "event_type": "analyst_upgrade",
+            "headline": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=98d8e7d35fe193bff492a220f42b70266c0ddf8fd2ea0f064011be09e376ab10",
+            "published_at": "2026-12-30T07:02:29+00:00",
+            "age_hours": 1.3,
+            "score_contribution": 12.5,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "Amazon sends a surprising signal to SpaceX stock investors",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=c8c4ac73768276158a99278d83c5d82ac40a7776d3ffd60020a5e3ca5217816d",
+            "published_at": "2026-12-30T05:03:00+00:00",
+            "age_hours": 3.29,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "earnings_momentum",
+            "headline": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=ba9b1698b3b66c4c48b3ccec8439dab073bc3bfb9b05d943168fe6c6298d153a",
+            "published_at": "2026-12-30T02:26:27+00:00",
+            "age_hours": 5.9,
+            "score_contribution": 10.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=b7322d8b7043e497a1f4fe666235dc2d1aa8b3ccc375517a434da5194351e0c8",
+            "published_at": "2026-12-30T02:05:34+00:00",
+            "age_hours": 6.25,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
             "event_type": "theme_buzz",
             "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=aab7879c28f62afded73f7264bf7aa6d05d70a2f99611a1db9cbb6867324151b",
             "published_at": "2026-12-30T00:30:06+00:00",
-            "age_hours": 3.17,
+            "age_hours": 7.84,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -14895,7 +14939,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f6bdac4f57504f40ede4d22cdb1bb0bf7e1b927d1ac9ec6c6790ec847e20565d",
             "published_at": "2026-12-30T00:20:02+00:00",
-            "age_hours": 3.33,
+            "age_hours": 8.01,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -14906,7 +14950,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bf46d65b38055203d53e773dbf2569de6c0dd6939ba3b8d5303d108f995ab3b7",
             "published_at": "2026-12-30T00:12:08+00:00",
-            "age_hours": 3.47,
+            "age_hours": 8.14,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -14917,52 +14961,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6fe0082ed51d0634cfb55202aad55c96be91b540ac98f1c0c95ac48f8d592a93",
             "published_at": "2026-12-29T21:58:34+00:00",
-            "age_hours": 5.69,
+            "age_hours": 10.37,
             "score_contribution": 7.5,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=4dbdf07e446f1144089aa3da83880233410b1feb070002eb29437636fffae124",
-            "published_at": "2026-12-29T21:50:21+00:00",
-            "age_hours": 5.83,
-            "score_contribution": 5.0,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "3 of My Favorite AI Stocks for 2027",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=67dbae71c0b607930d9fad21458745761dfbbffe6af9259d9e09188db4540f58",
-            "published_at": "2026-12-29T21:50:02+00:00",
-            "age_hours": 5.83,
-            "score_contribution": 5.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=b80fde0f51fee5bd0af6f95ad321db60f3132e16af6e8675fae4b525142a18df",
-            "published_at": "2026-12-29T21:07:38+00:00",
-            "age_hours": 6.54,
-            "score_contribution": 5.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Beloved children's retailer shuts some of its California stores",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=92420705a801c190109d3a7f5efad023c11acfea4bdb934af54d81ac633a595c",
-            "published_at": "2026-12-29T20:56:45+00:00",
-            "age_hours": 6.72,
-            "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
           }
@@ -14972,11 +14972,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
-          "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-          "One AI Stock to Buy in 2027 and Hold for Five Years",
-          "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
-          "Oracle Stock Halved, Yet Buying Now May Be Early",
-          "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company"
+          "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+          "Amazon sends a surprising signal to SpaceX stock investors",
+          "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+          "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+          "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’"
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -16656,7 +16656,7 @@
         "primary_headline": "Does Adobe (ADBE) Trade At A Discount After Its AI Push?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.55,
+        "primary_event_age_hours": 16.22,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -16669,7 +16669,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a0042f2c6c030b543b708c6cbde40f1a57ba0f9c79a982eb2bd225048a3a7d11",
             "published_at": "2026-12-29T21:46:33+00:00",
-            "age_hours": 5.89,
+            "age_hours": 10.57,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -16680,7 +16680,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5d11936372912d7f7a0baccd56b9ff9a417f8c12a44ca8d0174c23188ff883fb",
             "published_at": "2026-12-29T16:07:10+00:00",
-            "age_hours": 11.55,
+            "age_hours": 16.22,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -16691,7 +16691,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ff3ad20a3cd475240c5ea82dbe3df7af67a0836cac614c948b8662c8b0551bc5",
             "published_at": "2026-12-29T14:36:45+00:00",
-            "age_hours": 13.06,
+            "age_hours": 17.73,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -16702,7 +16702,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ed644529c062fa31d68eb29596bfd10e52b12ffb58a23a7b3a235e16434ee2e0",
             "published_at": "2026-12-29T14:34:02+00:00",
-            "age_hours": 13.1,
+            "age_hours": 17.78,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -16713,7 +16713,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=dfcb11cf6bb12157c73136ca3432fb7266213a7056cc9795a6fb207a83dcbe3a",
             "published_at": "2026-12-29T12:47:26+00:00",
-            "age_hours": 14.88,
+            "age_hours": 19.55,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -16724,7 +16724,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a30633b19cb423b24bbfd0d53ef35a82f46502b24e25d4af08bcdb97aca5ec71",
             "published_at": "2026-12-29T10:17:20+00:00",
-            "age_hours": 17.38,
+            "age_hours": 22.05,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -16735,8 +16735,8 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=f59e0ac79186db94d21ca36d8a223a93f94a44d0a76edef7a627e8456595eae2",
             "published_at": "2026-12-29T04:29:04+00:00",
-            "age_hours": 23.18,
-            "score_contribution": 5.0,
+            "age_hours": 27.86,
+            "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
           },
@@ -16746,7 +16746,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fc0f99e2b174d9d3fb6f32a90f24d20bc79ab7a1bc68bcb9ace75a59c1511acb",
             "published_at": "2026-12-28T14:05:05+00:00",
-            "age_hours": 37.58,
+            "age_hours": 42.26,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -18453,7 +18453,7 @@
         "primary_headline": "Recursion Pharmaceuticals (RXRX) Stock Still Looks Pricey After Early AI Drug Results",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 26.58,
+        "primary_event_age_hours": 31.25,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "unconfirmed",
         "recent_confirmed_catalyst": false,
@@ -18466,7 +18466,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c4a4b0f30b6d3a3ec8c7ceec1ad8f4a26205d65cca39b35fbdc8901ed4766439",
             "published_at": "2026-12-29T01:05:35+00:00",
-            "age_hours": 26.58,
+            "age_hours": 31.25,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -18477,7 +18477,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=54ff3d45f40dabdae4e1344b8617bdd6fc6510e95cfd0bcf6e4169decfb5f898",
             "published_at": "2026-12-28T13:16:26+00:00",
-            "age_hours": 38.39,
+            "age_hours": 43.07,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -21881,7 +21881,7 @@
         "primary_headline": "UnitedHealth Group (UNH) Made An Unsolicited Offer For A Care Provider",
         "primary_event_type": "mna_or_strategic_review",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 31.55,
+        "primary_event_age_hours": 36.23,
         "catalyst_type": "mna_or_strategic_review",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -21896,7 +21896,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e75a9b1a854c1eb8fd189a8c4ccb485d1341d4e04060b9f0ce3ffd88bf6bd762",
             "published_at": "2026-12-29T21:30:33+00:00",
-            "age_hours": 6.16,
+            "age_hours": 10.83,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -21907,7 +21907,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=50f287a885cf319b0aa056c0e539ec270e08deba9fad0c6182461b30f21546df",
             "published_at": "2026-12-29T20:05:19+00:00",
-            "age_hours": 7.58,
+            "age_hours": 12.25,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -21918,7 +21918,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8d640f1ab503622fd8c43c82d30281f7d5b94e2f233d9d2a427983689e312182",
             "published_at": "2026-12-29T19:50:04+00:00",
-            "age_hours": 7.83,
+            "age_hours": 12.51,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -21929,7 +21929,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=1dd674f991d8531fb101c94b733b1b389c4f4af64b29592642f551ca0d2bab5f",
             "published_at": "2026-12-29T13:57:41+00:00",
-            "age_hours": 13.71,
+            "age_hours": 18.38,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -21940,7 +21940,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=53c730bffe3641cfe1d1f0074b2a3b02e78791374a211d6958e253f0acb7698c",
             "published_at": "2026-12-29T13:41:00+00:00",
-            "age_hours": 13.98,
+            "age_hours": 18.66,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -21951,7 +21951,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=70d50158a0be3d787e9d14abede2d6cd3be98095a33f97b8061288614eaf42c2",
             "published_at": "2026-12-29T10:16:53+00:00",
-            "age_hours": 17.39,
+            "age_hours": 22.06,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -21962,7 +21962,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=441da2c45d1bbf1e010d2146f79031722059a7131ebbe09908cf4c9523631b7e",
             "published_at": "2026-12-28T21:51:52+00:00",
-            "age_hours": 29.8,
+            "age_hours": 34.48,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -21973,7 +21973,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e2e9ddb435df62bc64a354fb9a86f16d48537ec08a501e581139d2e268dcab1f",
             "published_at": "2026-12-28T21:07:40+00:00",
-            "age_hours": 30.54,
+            "age_hours": 35.22,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -23669,7 +23669,7 @@
         "primary_headline": "ASP.NET to Shopify Migration Guide Released After .NET 8 and .NET 9 End of Support",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 9.67,
+        "primary_event_age_hours": 14.34,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -23678,11 +23678,22 @@
         "supporting_events": [
           {
             "event_type": "theme_buzz",
+            "headline": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=cfd542808c2fb3d91e3f95c1130d299c91d7cf76b43a56fe2e8ccbe30484161f",
+            "published_at": "2026-12-30T04:28:38+00:00",
+            "age_hours": 3.87,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
             "headline": "After 167%, Palo Alto Networks' Upside Starts Small",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=231cbee64ac606eb18be0a19c9d12ef0f56dfa151ecdf9c00456c2917ad9bc0e",
             "published_at": "2026-12-29T22:23:19+00:00",
-            "age_hours": 5.28,
+            "age_hours": 9.95,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -23693,7 +23704,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5bc0478365850e0006f2d6648b8a26afc0a7bfaf4ba3c1c171a853a87137bc3b",
             "published_at": "2026-12-29T22:14:31+00:00",
-            "age_hours": 5.43,
+            "age_hours": 10.1,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -23704,7 +23715,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e05481a88b9aa6c5e9f3f83c2df13126e2ded15d99c46ec517d8d1f9e4898cc2",
             "published_at": "2026-12-29T22:07:55+00:00",
-            "age_hours": 5.54,
+            "age_hours": 10.21,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -23715,7 +23726,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6fe0082ed51d0634cfb55202aad55c96be91b540ac98f1c0c95ac48f8d592a93",
             "published_at": "2026-12-29T21:58:34+00:00",
-            "age_hours": 5.69,
+            "age_hours": 10.37,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -23726,7 +23737,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=758bc164b6a5172fd4e20f28ed4bb880d543c4b925b4509ca1e68acca6431363",
             "published_at": "2026-12-29T20:53:00+00:00",
-            "age_hours": 6.78,
+            "age_hours": 11.46,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -23737,7 +23748,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=eb7c615b1d53ce0540a933330edf6ef789bea339887c07a94f65483bdb6c6600",
             "published_at": "2026-12-29T20:15:05+00:00",
-            "age_hours": 7.42,
+            "age_hours": 12.09,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -23748,19 +23759,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=75b8add8e9bd4a6fa1334f529c68786a8eabd649d9db2f6c6efc36f3165f682a",
             "published_at": "2026-12-29T19:38:57+00:00",
-            "age_hours": 8.02,
+            "age_hours": 12.69,
             "score_contribution": 7.5,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Is Rigetti Stock A Buy After Its Steep Fall?",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=111683fad1094829dd550a1a09ee92f34a254ac123b77a7ef59cc5aaa8f8dffd",
-            "published_at": "2026-12-29T19:31:56+00:00",
-            "age_hours": 8.14,
-            "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
           }
@@ -23770,11 +23770,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
+          "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
           "After 167%, Palo Alto Networks' Upside Starts Small",
           "Google's Gemini breach: Can AI labs protect their most valuable asset?",
           "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
-          "Oracle Stock Halved, Yet Buying Now May Be Early",
-          "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast"
+          "Oracle Stock Halved, Yet Buying Now May Be Early"
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -25459,7 +25459,7 @@
         "primary_headline": "Vertex Pharmaceuticals: Alyftrek Growth Strengthens The Bull Case",
         "primary_event_type": "regulatory_catalyst",
         "primary_event_source": "SeekingAlpha",
-        "primary_event_age_hours": 18.97,
+        "primary_event_age_hours": 23.64,
         "catalyst_type": "regulatory_catalyst",
         "catalyst_quality": "unconfirmed",
         "recent_confirmed_catalyst": false,
@@ -25472,7 +25472,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=6244ca4ad12e2253867187835c8bc517cc48e4a9b73e1c621a5dd38c4024b377",
             "published_at": "2026-12-29T08:41:56+00:00",
-            "age_hours": 18.97,
+            "age_hours": 23.64,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -27163,7 +27163,7 @@
         "primary_headline": "Nvidia Will Move to Recurring Revenue “Just Like Apple Did,” per Brad Gerstner. Its Balance Sheet Pays for the Shift",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.06,
+        "primary_event_age_hours": 15.73,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -27176,7 +27176,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9121995b361f3b2f0326f55b0ab372e916c07da5e201502fb3c148515d3beca1",
             "published_at": "2026-12-29T23:23:53+00:00",
-            "age_hours": 4.27,
+            "age_hours": 8.94,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -27187,7 +27187,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2",
             "published_at": "2026-12-29T21:48:40+00:00",
-            "age_hours": 5.86,
+            "age_hours": 10.53,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -27198,7 +27198,29 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cf07a47a3bbec31294721219e3d3cfe47dcd9577417a767b4ad10d851c1bb805",
             "published_at": "2026-12-29T21:37:05+00:00",
-            "age_hours": 6.05,
+            "age_hours": 10.72,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "provider_related"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "Why Yorkville Ives Is Still Bullish on Apple Stock for 2027",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=a8e880155bc517dec02cd01328b62b5700e0e1f47e30682d8e08436d67f01002",
+            "published_at": "2026-12-29T21:14:08+00:00",
+            "age_hours": 11.11,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027.",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=92704f2ec66e3a29a3f83863f6988cabb9d7d540b97620201cd44ae63ab6a4fd",
+            "published_at": "2026-12-29T19:55:08+00:00",
+            "age_hours": 12.42,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -27209,7 +27231,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1b1fa0dbfbf6ae91055c8878aa4a6f93797d67c44ade9a65dc36e010e46acd6e",
             "published_at": "2026-12-29T19:22:35+00:00",
-            "age_hours": 8.29,
+            "age_hours": 12.97,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -27220,7 +27242,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0f08dfde3992b828407b4b465ac2491694e6f498e3c9e25244600a372064fdf6",
             "published_at": "2026-12-29T17:50:02+00:00",
-            "age_hours": 9.83,
+            "age_hours": 14.51,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -27231,32 +27253,10 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2c3e6ec25c8de2bdd63833d9315b93f73872ba97c02efaa65ab4ed3c8b683ce4",
             "published_at": "2026-12-29T16:36:35+00:00",
-            "age_hours": 11.06,
+            "age_hours": 15.73,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
-          },
-          {
-            "event_type": "earnings_momentum",
-            "headline": "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=3adb3d020e6b36d717e3ec646307dcb6fc5600a5bb7c3a4af7f6390a3aab7477",
-            "published_at": "2026-12-29T16:16:21+00:00",
-            "age_hours": 11.4,
-            "score_contribution": 10.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "earnings_momentum",
-            "headline": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=d17a5fda936ba9999701bab98c3f2606fc548ab4b3445be7d5cd8ea3e4efcdf6",
-            "published_at": "2026-12-29T15:53:41+00:00",
-            "age_hours": 11.77,
-            "score_contribution": 7.5,
-            "strong": false,
-            "relevance": "provider_related"
           }
         ],
         "risk_events": [],
@@ -27267,8 +27267,8 @@
           "HPQ Owners Should Watch Profit Per Share, Not P/E",
           "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
           "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
-          "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
-          "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?"
+          "Why Yorkville Ives Is Still Bullish on Apple Stock for 2027",
+          "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027."
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -28945,7 +28945,7 @@
         "primary_headline": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 13.56,
+        "primary_event_age_hours": 18.23,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -28958,7 +28958,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4139f57538d0bf2cf6aba5605c3e16c5ddde6d3b029e852d107f0dda0f903536",
             "published_at": "2026-12-29T21:22:18+00:00",
-            "age_hours": 6.3,
+            "age_hours": 10.97,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -28969,7 +28969,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f9eab0d981d38a31c11a35707bbfab50f73c3972d4130b96780cf0280ce1889d",
             "published_at": "2026-12-29T20:30:05+00:00",
-            "age_hours": 7.17,
+            "age_hours": 11.84,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -28980,7 +28980,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5b9f24368ab66b5fbf1cd38c40d901d7a86dcd0c2ecbefa029df35f0e0d85760",
             "published_at": "2026-12-29T14:06:45+00:00",
-            "age_hours": 13.56,
+            "age_hours": 18.23,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -28991,7 +28991,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2242ca70f70ac5d8d86d792c5cc699a717a6567da4f8eedb42b91ad5a27e541f",
             "published_at": "2026-12-29T13:22:24+00:00",
-            "age_hours": 14.29,
+            "age_hours": 18.97,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -29002,7 +29002,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7c0d4ecdb3407d98819a79e77ca43d704c926a4eb4cb5d6892bc0374d684877b",
             "published_at": "2026-12-29T13:02:00+00:00",
-            "age_hours": 14.63,
+            "age_hours": 19.31,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -29013,7 +29013,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=ae8220a1a9864d21e9961f23e823785a56964b176b005f167a84588371418b4d",
             "published_at": "2026-12-29T12:44:19+00:00",
-            "age_hours": 14.93,
+            "age_hours": 19.6,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -29024,7 +29024,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=64019aa82c9f75eeca9e20240b493c69581cdbe0363aa5019df80258f072ec02",
             "published_at": "2026-12-29T10:15:30+00:00",
-            "age_hours": 17.41,
+            "age_hours": 22.08,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -29035,7 +29035,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=282badc7f4a8df9e4a1e9123a1c25df0a2cbd58b0800326617b43af2d2387880",
             "published_at": "2026-12-29T09:32:04+00:00",
-            "age_hours": 18.13,
+            "age_hours": 22.81,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -30736,7 +30736,7 @@
         "primary_headline": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 8.29,
+        "primary_event_age_hours": 12.97,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -30749,7 +30749,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1b1fa0dbfbf6ae91055c8878aa4a6f93797d67c44ade9a65dc36e010e46acd6e",
             "published_at": "2026-12-29T19:22:35+00:00",
-            "age_hours": 8.29,
+            "age_hours": 12.97,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -30760,7 +30760,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a7b97b75ff0a10bb07c09bc533a9981fb9ad77f2e3cb805fe199c48028c3b6a1",
             "published_at": "2026-12-29T18:50:28+00:00",
-            "age_hours": 8.83,
+            "age_hours": 13.5,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -30771,7 +30771,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=29afce75f6d73df26c5c4aa21e8f289b8dbb322cc13410dcfb046e6c1b1d201d",
             "published_at": "2026-12-29T15:11:47+00:00",
-            "age_hours": 12.47,
+            "age_hours": 17.15,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -30782,7 +30782,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=1dd674f991d8531fb101c94b733b1b389c4f4af64b29592642f551ca0d2bab5f",
             "published_at": "2026-12-29T13:57:41+00:00",
-            "age_hours": 13.71,
+            "age_hours": 18.38,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -30793,7 +30793,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1aa6c09d4711013a4504f650d67be5e5653e9c4864ef9bfe67aa170e0b5dc6b8",
             "published_at": "2026-12-29T12:50:39+00:00",
-            "age_hours": 14.82,
+            "age_hours": 19.5,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -30804,7 +30804,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fc8c968764dddba640c2ce7c0cf3bfc4f73a9a390c66bc46719811e33bfa3c62",
             "published_at": "2026-12-29T12:15:03+00:00",
-            "age_hours": 15.42,
+            "age_hours": 20.09,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -30815,7 +30815,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=67e35a5f499210014e888f47d37e072dcb6b9f3fe06be028262da01f5d64695a",
             "published_at": "2026-12-28T19:13:21+00:00",
-            "age_hours": 32.45,
+            "age_hours": 37.12,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -30826,7 +30826,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0456794a11bb0955bb46cafacd3df3fec2d9c11820414d0cdf5a0e1a4f5371d8",
             "published_at": "2026-12-28T15:40:05+00:00",
-            "age_hours": 36.0,
+            "age_hours": 40.67,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -32526,7 +32526,7 @@
         "primary_headline": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 13.22,
+        "primary_event_age_hours": 17.89,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -32539,7 +32539,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6e4535ae441b021b7edb3f5a48dc7804c5bbe8f19e06ffc019c95339e6ab0c9f",
             "published_at": "2026-12-29T14:27:00+00:00",
-            "age_hours": 13.22,
+            "age_hours": 17.89,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -32550,7 +32550,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8f1e22b348c7b5ef2781eeee38559df541682950d03ecc4718493b190b5502b4",
             "published_at": "2026-12-29T13:27:00+00:00",
-            "age_hours": 14.22,
+            "age_hours": 18.89,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -32561,7 +32561,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7c946cd004a922a4cc1610177fb05923f70b092ea8f2be4c72dd54d7b7cf5646",
             "published_at": "2026-12-29T13:15:18+00:00",
-            "age_hours": 14.41,
+            "age_hours": 19.09,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -32572,7 +32572,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=f498f176a0980265263ff25741b60675bb731095ccddc2897134e686e47cf716",
             "published_at": "2026-12-29T13:09:29+00:00",
-            "age_hours": 14.51,
+            "age_hours": 19.18,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -32583,7 +32583,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=db13c0545eb36489c7b0d3d622ab388a8f93d8bfa166f442c4843f18f049fb96",
             "published_at": "2026-12-29T12:48:53+00:00",
-            "age_hours": 14.85,
+            "age_hours": 19.53,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -32594,7 +32594,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9e5c6d6617ff825a7ef570cac79ef79cc2706a39ef6c8e725b313f08977836de",
             "published_at": "2026-12-29T12:43:43+00:00",
-            "age_hours": 14.94,
+            "age_hours": 19.61,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -32605,7 +32605,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=afc06961f49c39794c4cc599f632ec6ad96300d69fc268ce915abe99dac5f861",
             "published_at": "2026-12-28T22:59:56+00:00",
-            "age_hours": 28.67,
+            "age_hours": 33.34,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -32616,7 +32616,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=441da2c45d1bbf1e010d2146f79031722059a7131ebbe09908cf4c9523631b7e",
             "published_at": "2026-12-28T21:51:52+00:00",
-            "age_hours": 29.8,
+            "age_hours": 34.48,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -34317,7 +34317,7 @@
         "primary_headline": "KWEB’s Prospectus Says Investors in China’s VIE Structures Have “No Ownership” of the Companies Behind Them",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 146.12,
+        "primary_event_age_hours": 150.79,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -34330,7 +34330,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f93024bb9b89e8d34c6010db550e206ebadb3a68c880b06da26392e6dd4abc28",
             "published_at": "2026-12-24T01:33:01+00:00",
-            "age_hours": 146.12,
+            "age_hours": 150.79,
             "score_contribution": 4.08,
             "strong": false,
             "relevance": "provider_related"
@@ -34341,7 +34341,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=fe6c9bf6a432a5bcac3c5704c4b03a1b4bb8f6a749a4289953f258669dd74aaf",
             "published_at": "2026-12-23T15:17:50+00:00",
-            "age_hours": 156.37,
+            "age_hours": 161.05,
             "score_contribution": 4.08,
             "strong": false,
             "relevance": "provider_related"
@@ -34354,7 +34354,7 @@
             "source": "Benzinga",
             "url": "https://finnhub.io/api/news?id=fe6c9bf6a432a5bcac3c5704c4b03a1b4bb8f6a749a4289953f258669dd74aaf",
             "published_at": "2026-12-23T15:17:50+00:00",
-            "age_hours": 156.37,
+            "age_hours": 161.05,
             "score_contribution": 16.32,
             "relevance": "provider_related"
           }
@@ -36049,7 +36049,7 @@
         "primary_headline": "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 29.59,
+        "primary_event_age_hours": 34.26,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -36062,7 +36062,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2acfe39236c6525dc648c07739d99ae279455f393d776e4cec08880d4e48286e",
             "published_at": "2026-12-29T21:36:44+00:00",
-            "age_hours": 6.06,
+            "age_hours": 10.73,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -36073,7 +36073,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5290e2ad4acbf63492fe74f4865525076d24ec9f6bc7426f7d1df105682ec5f2",
             "published_at": "2026-12-29T18:31:00+00:00",
-            "age_hours": 9.15,
+            "age_hours": 13.83,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -36084,7 +36084,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ccd8bc67874caa43c68e930ec194e5a86ccabfac057ef86124864f53ec2892ef",
             "published_at": "2026-12-29T14:07:00+00:00",
-            "age_hours": 13.55,
+            "age_hours": 18.23,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -36095,7 +36095,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d4249922877d04e808a6e0285e52c3b6db9db2c68582bcc7b1620bc5fed8a346",
             "published_at": "2026-12-29T13:30:00+00:00",
-            "age_hours": 14.17,
+            "age_hours": 18.84,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -36106,7 +36106,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=095cb4f53bc23f7b42d3ba8fc60163a268c8fab74832f3254a5b8763e8fa20a0",
             "published_at": "2026-12-29T12:00:00+00:00",
-            "age_hours": 15.67,
+            "age_hours": 20.34,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -36117,7 +36117,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=dc0dabb1d29d79ca7689a8e01559506ad94795627af0480a19a5ef6a39dc0822",
             "published_at": "2026-12-29T11:00:00+00:00",
-            "age_hours": 16.67,
+            "age_hours": 21.34,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -36128,7 +36128,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cd458e4eed61b5878063c9f880a772f1d39b9c9b78b5debc7c3a14352c4e6861",
             "published_at": "2026-12-29T10:39:00+00:00",
-            "age_hours": 17.02,
+            "age_hours": 21.69,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -36139,7 +36139,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=0d6783985c7fb11017c97dba0c9c34cd9c03f18d6901b76234c1842c559c2c5c",
             "published_at": "2026-12-29T08:52:01+00:00",
-            "age_hours": 18.8,
+            "age_hours": 23.48,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -36152,7 +36152,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c7d7e895e108da87705ba1ab3419ee01184884aae977c5ca177316c90b7a771e",
             "published_at": "2026-12-28T22:04:59+00:00",
-            "age_hours": 29.59,
+            "age_hours": 34.26,
             "score_contribution": 24.0,
             "relevance": "direct"
           }
@@ -37847,7 +37847,7 @@
         "primary_headline": "Own Visa? Mastercard Leans Less On US Shoppers",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 12.16,
+        "primary_event_age_hours": 16.84,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -37860,7 +37860,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cba91029b8d23d49562c549aaa1aa0ac2cc0c3c8ae01f842b6aa6e5b75a7f89e",
             "published_at": "2026-12-29T22:28:00+00:00",
-            "age_hours": 5.2,
+            "age_hours": 9.88,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -37871,7 +37871,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3d85b5bdcd397521d88fe7a4618c4a649853beb938c41b69717e97ce3ab4a78e",
             "published_at": "2026-12-29T15:30:23+00:00",
-            "age_hours": 12.16,
+            "age_hours": 16.84,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -37882,7 +37882,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=d063219f4bf90abe6a62ef11b3d8d0ab24b7dfce736420cd79205a6f0d727d95",
             "published_at": "2026-12-29T10:01:35+00:00",
-            "age_hours": 17.64,
+            "age_hours": 22.32,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -37893,7 +37893,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=948f4128eac00f16e485913fcedfca8ca5446516cdc7ba91f883c2bf0cb128e6",
             "published_at": "2026-12-28T17:10:40+00:00",
-            "age_hours": 34.49,
+            "age_hours": 39.17,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -37904,7 +37904,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=40f56e53d5c58b6e1f3ba5c8b60240d40a0feb21373a14ca69bd19cde3b5ce2a",
             "published_at": "2026-12-27T16:40:02+00:00",
-            "age_hours": 59.0,
+            "age_hours": 63.68,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -37915,7 +37915,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=67fcc9047d6f2c2a0d4ba231669f9d585a6f7742f244bbd305c43d0de7f8ce26",
             "published_at": "2026-12-27T16:07:51+00:00",
-            "age_hours": 59.54,
+            "age_hours": 64.21,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -37926,7 +37926,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9b05c3e70584f635a3a3082a42479be9ed3f5ab93e30191d3dfc0034ef19bb83",
             "published_at": "2026-12-27T14:07:31+00:00",
-            "age_hours": 61.54,
+            "age_hours": 66.22,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -37937,7 +37937,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=173abee638733ec6d5b8a1f2ddea601608c73601304236319a0446933fdb2f37",
             "published_at": "2026-12-26T13:08:38+00:00",
-            "age_hours": 86.52,
+            "age_hours": 91.2,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -37950,7 +37950,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=d063219f4bf90abe6a62ef11b3d8d0ab24b7dfce736420cd79205a6f0d727d95",
             "published_at": "2026-12-29T10:01:35+00:00",
-            "age_hours": 17.64,
+            "age_hours": 22.32,
             "score_contribution": 20.0,
             "relevance": "provider_related"
           },
@@ -37960,7 +37960,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=49f7e60a2bfc2cdf73ce087964ea1da0e933ad6b6388e4db35e0c39dbda72feb",
             "published_at": "2026-12-26T07:45:00+00:00",
-            "age_hours": 91.92,
+            "age_hours": 96.59,
             "score_contribution": 10.88,
             "relevance": "provider_related"
           },
@@ -37970,7 +37970,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=7ee1cd7303be00580242ee242c77d937bdf0f67d380636b3a1b2e87cf344c9fc",
             "published_at": "2026-12-25T19:02:05+00:00",
-            "age_hours": 104.63,
+            "age_hours": 109.31,
             "score_contribution": 10.88,
             "relevance": "provider_related"
           }
@@ -39676,7 +39676,7 @@
         "primary_headline": "An AI Analyst Just Said Avoid SoundHound Under $3. Wall Street Completely Disagreed",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 35.7,
+        "primary_event_age_hours": 40.38,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -39689,7 +39689,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2b3842a78c4ad6c5582933146ca1b525de4cc94536940975b9cc21c9a2486622",
             "published_at": "2026-12-29T13:00:06+00:00",
-            "age_hours": 14.67,
+            "age_hours": 19.34,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -39700,7 +39700,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=89caa55386bcf7f80ad75ac5e96d1ca19f725ef9bbd4b6b33b3f85a062b4a868",
             "published_at": "2026-12-28T15:58:01+00:00",
-            "age_hours": 35.7,
+            "age_hours": 40.38,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -39711,7 +39711,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=637140d72e11ae5543e56bc4dbabb83a9e9bb4616c94c1151cd562bbeac0ece8",
             "published_at": "2026-12-28T13:10:00+00:00",
-            "age_hours": 38.5,
+            "age_hours": 43.18,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -39722,7 +39722,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=887604110bdf6bcde0cc79ddfbb89ea2956a119dbee08fd384be0e0c247f1b2d",
             "published_at": "2026-12-25T12:02:14+00:00",
-            "age_hours": 111.63,
+            "age_hours": 116.31,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -39733,7 +39733,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d3ba85fde405f6207adcf11cc320ed254829cc8bb3b9cf6e3f45f58dd5409a55",
             "published_at": "2026-12-25T02:08:44+00:00",
-            "age_hours": 121.52,
+            "age_hours": 126.2,
             "score_contribution": 4.08,
             "strong": false,
             "relevance": "direct"
@@ -39744,7 +39744,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=8e5041cc2d70f7bd20012eb9537eed5a47bf1ff736774d064c8625186400d12c",
             "published_at": "2026-12-24T16:58:28+00:00",
-            "age_hours": 130.69,
+            "age_hours": 135.37,
             "score_contribution": 4.08,
             "strong": false,
             "relevance": "direct"
@@ -39755,7 +39755,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9818acd5e209a1c7b375fb3721253476f77c53eb4b2c8a793e32525d90fb982c",
             "published_at": "2026-12-24T15:10:51+00:00",
-            "age_hours": 132.49,
+            "age_hours": 137.16,
             "score_contribution": 5.44,
             "strong": false,
             "relevance": "direct"
@@ -39766,7 +39766,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4ee1023e1c56bd34767bfd34a44be5ce04eb24b20093473917f4279d31b4f7fd",
             "published_at": "2026-12-24T14:07:59+00:00",
-            "age_hours": 133.54,
+            "age_hours": 138.21,
             "score_contribution": 2.72,
             "strong": false,
             "relevance": "direct"
@@ -39779,7 +39779,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=637140d72e11ae5543e56bc4dbabb83a9e9bb4616c94c1151cd562bbeac0ece8",
             "published_at": "2026-12-28T13:10:00+00:00",
-            "age_hours": 38.5,
+            "age_hours": 43.18,
             "score_contribution": 24.0,
             "relevance": "direct"
           },
@@ -39789,7 +39789,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=887604110bdf6bcde0cc79ddfbb89ea2956a119dbee08fd384be0e0c247f1b2d",
             "published_at": "2026-12-25T12:02:14+00:00",
-            "age_hours": 111.63,
+            "age_hours": 116.31,
             "score_contribution": 16.32,
             "relevance": "direct"
           },
@@ -39799,7 +39799,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=8e5041cc2d70f7bd20012eb9537eed5a47bf1ff736774d064c8625186400d12c",
             "published_at": "2026-12-24T16:58:28+00:00",
-            "age_hours": 130.69,
+            "age_hours": 135.37,
             "score_contribution": 16.32,
             "relevance": "direct"
           }
@@ -41514,7 +41514,7 @@
         "primary_headline": "ServiceNow Fell 39%, But The Business Changed Far Less",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.31,
+        "primary_event_age_hours": 15.98,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -41527,7 +41527,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a0042f2c6c030b543b708c6cbde40f1a57ba0f9c79a982eb2bd225048a3a7d11",
             "published_at": "2026-12-29T21:46:33+00:00",
-            "age_hours": 5.89,
+            "age_hours": 10.57,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -41538,7 +41538,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6ede3ca0712c2d7c0e25df53204617d4762012e57bcb785a81dd0a44ecc8cd6d",
             "published_at": "2026-12-29T21:19:10+00:00",
-            "age_hours": 6.35,
+            "age_hours": 11.02,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -41549,7 +41549,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=4f94faefcfc001448bd4c5ba89f491ed965fa8d27ec1a779610885a672877b0e",
             "published_at": "2026-12-29T19:19:24+00:00",
-            "age_hours": 8.34,
+            "age_hours": 13.02,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -41560,7 +41560,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3cab0247041a7db0650cdecc098158d91f548c628c7dcedecfbe5c9dec8ee8c4",
             "published_at": "2026-12-29T18:06:43+00:00",
-            "age_hours": 9.56,
+            "age_hours": 14.23,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -41571,7 +41571,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=402f2ec1b1c2d7475d64b09e14124b4609a715347fdda7e42399c780fc9af078",
             "published_at": "2026-12-29T16:21:37+00:00",
-            "age_hours": 11.31,
+            "age_hours": 15.98,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -41582,7 +41582,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b4b7e7e47ebc38799f4f5c6dab7307da35f159b4185cae6512d240d2088b9d90",
             "published_at": "2026-12-29T15:07:51+00:00",
-            "age_hours": 12.54,
+            "age_hours": 17.21,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -41593,7 +41593,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e1692bea605358c41f0b6871a9ca9b735af54d754dcdbf3b2770a6c272b11e01",
             "published_at": "2026-12-29T14:52:40+00:00",
-            "age_hours": 12.79,
+            "age_hours": 17.47,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -41604,7 +41604,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ff3ad20a3cd475240c5ea82dbe3df7af67a0836cac614c948b8662c8b0551bc5",
             "published_at": "2026-12-29T14:36:45+00:00",
-            "age_hours": 13.06,
+            "age_hours": 17.73,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -41617,7 +41617,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3cab0247041a7db0650cdecc098158d91f548c628c7dcedecfbe5c9dec8ee8c4",
             "published_at": "2026-12-29T18:06:43+00:00",
-            "age_hours": 9.56,
+            "age_hours": 14.23,
             "score_contribution": 22.5,
             "relevance": "direct"
           }
@@ -45026,7 +45026,7 @@
         "primary_headline": "Archer Aviation Is Down 62% This Year and 12% in the Past Month. Can ACHR Stock Get Back to $4 by 2028?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 9.76,
+        "primary_event_age_hours": 14.44,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
@@ -45039,7 +45039,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bddc2f10f48d18481680e588967e14b2e04e0517c5af3891761bb5d235ef9298",
             "published_at": "2026-12-29T17:54:28+00:00",
-            "age_hours": 9.76,
+            "age_hours": 14.44,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -45050,7 +45050,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=22612349f6c07691e266d0c290635fdf370481008c64e217711b0e68dea17dd5",
             "published_at": "2026-12-29T15:03:00+00:00",
-            "age_hours": 12.62,
+            "age_hours": 17.29,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -45061,7 +45061,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=b9c9daf8d9191ea451db35c931f0e2208c9663e666aad308c24b679273721cac",
             "published_at": "2026-12-29T13:53:01+00:00",
-            "age_hours": 13.78,
+            "age_hours": 18.46,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -45072,7 +45072,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=d951ec0ed567e0d8068791587ef76f9ba020524f74fdc89b5e195ce773e56991",
             "published_at": "2026-12-29T11:50:38+00:00",
-            "age_hours": 15.82,
+            "age_hours": 20.5,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -45083,7 +45083,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=011b435607a317ecdee38d0fbb652acd04aa540bc557fd68b7681e769f4ce597",
             "published_at": "2026-12-29T11:06:40+00:00",
-            "age_hours": 16.56,
+            "age_hours": 21.23,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -45094,7 +45094,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0a67f23639ad5f2171173ebc441fc4615026fae8357200583c786406e494b83d",
             "published_at": "2026-12-28T19:45:04+00:00",
-            "age_hours": 31.92,
+            "age_hours": 36.59,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -45105,7 +45105,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=117ddfc5522853183e6a31c01aa3c216efdb538f31d5049ea8f9efbfde6ff16f",
             "published_at": "2026-12-28T13:20:23+00:00",
-            "age_hours": 38.33,
+            "age_hours": 43.0,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -45116,7 +45116,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=6a2607e47ca4d14cc9065184fe5b1b8e6e6ac7e9adc86946761259a524f0e995",
             "published_at": "2026-12-28T12:27:52+00:00",
-            "age_hours": 39.2,
+            "age_hours": 43.88,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
@@ -45129,7 +45129,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bddc2f10f48d18481680e588967e14b2e04e0517c5af3891761bb5d235ef9298",
             "published_at": "2026-12-29T17:54:28+00:00",
-            "age_hours": 9.76,
+            "age_hours": 14.44,
             "score_contribution": 30.0,
             "relevance": "direct"
           },
@@ -45139,7 +45139,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=117ddfc5522853183e6a31c01aa3c216efdb538f31d5049ea8f9efbfde6ff16f",
             "published_at": "2026-12-28T13:20:23+00:00",
-            "age_hours": 38.33,
+            "age_hours": 43.0,
             "score_contribution": 16.0,
             "relevance": "direct"
           }
@@ -46592,11 +46592,11 @@
             "label": "事件催化",
             "status": "weak",
             "score": 39.6,
-            "reason": "Own Visa? Mastercard Leans Less On US Shoppers",
+            "reason": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
             "blocking": false,
             "data": {
               "quality": "conflicted",
-              "event_type": "earnings_momentum",
+              "event_type": "product_or_launch",
               "risk_event_score": 20.0,
               "strong_event_count": 0
             }
@@ -46839,23 +46839,34 @@
         "catalyst_score": 39.6,
         "risk_event_score": 20.0,
         "headline_count": 18,
-        "primary_headline": "Own Visa? Mastercard Leans Less On US Shoppers",
-        "primary_event_type": "earnings_momentum",
+        "primary_headline": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
+        "primary_event_type": "product_or_launch",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 12.16,
-        "catalyst_type": "earnings_momentum",
+        "primary_event_age_hours": 6.13,
+        "catalyst_type": "product_or_launch",
         "catalyst_quality": "conflicted",
         "recent_confirmed_catalyst": false,
         "strong_event_count": 0,
         "concrete_event_types": [],
         "supporting_events": [
           {
+            "event_type": "product_or_launch",
+            "headline": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=83681803333de87095c74d9587b9b601f559e511f167a8582e92b15d851688d3",
+            "published_at": "2026-12-30T02:13:00+00:00",
+            "age_hours": 6.13,
+            "score_contribution": 10.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
             "event_type": "theme_buzz",
             "headline": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cba91029b8d23d49562c549aaa1aa0ac2cc0c3c8ae01f842b6aa6e5b75a7f89e",
             "published_at": "2026-12-29T22:28:00+00:00",
-            "age_hours": 5.2,
+            "age_hours": 9.88,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -46866,7 +46877,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=3d85b5bdcd397521d88fe7a4618c4a649853beb938c41b69717e97ce3ab4a78e",
             "published_at": "2026-12-29T15:30:23+00:00",
-            "age_hours": 12.16,
+            "age_hours": 16.84,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -46877,7 +46888,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=22b1f96eb8190cff596658d4566a826ec7820f103dd56498e1ea69a461e24f10",
             "published_at": "2026-12-29T13:43:42+00:00",
-            "age_hours": 13.94,
+            "age_hours": 18.61,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -46888,7 +46899,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2bba0585112912f6efffb47bfc99935035d34f424f74bf432a3e9d7903a7866b",
             "published_at": "2026-12-29T12:55:00+00:00",
-            "age_hours": 14.75,
+            "age_hours": 19.43,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -46899,7 +46910,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=31e010b5832653b690bc66635a869366e33d0160cc2871ceebd5867ed422e55b",
             "published_at": "2026-12-29T10:42:30+00:00",
-            "age_hours": 16.96,
+            "age_hours": 21.63,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -46910,7 +46921,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=d063219f4bf90abe6a62ef11b3d8d0ab24b7dfce736420cd79205a6f0d727d95",
             "published_at": "2026-12-29T10:01:35+00:00",
-            "age_hours": 17.64,
+            "age_hours": 22.32,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -46921,18 +46932,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f96353e54d88050133e7070765dbb8dda75167de10d03f49bbfc0a66553ceaa7",
             "published_at": "2026-12-29T09:42:00+00:00",
-            "age_hours": 17.97,
-            "score_contribution": 10.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "earnings_momentum",
-            "headline": "Visa, Lockheed Martin, Dollar Tree And A Health Care Stock: CNBC’s ‘Final Trades’",
-            "source": "Benzinga",
-            "url": "https://finnhub.io/api/news?id=56bb2725013de01bcd7a8b27d48b219f652db90336df194d9f9b4a04ee3080e3",
-            "published_at": "2026-12-29T08:56:22+00:00",
-            "age_hours": 18.73,
+            "age_hours": 22.64,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -46945,7 +46945,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=d063219f4bf90abe6a62ef11b3d8d0ab24b7dfce736420cd79205a6f0d727d95",
             "published_at": "2026-12-29T10:01:35+00:00",
-            "age_hours": 17.64,
+            "age_hours": 22.32,
             "score_contribution": 20.0,
             "relevance": "direct"
           }
@@ -46954,11 +46954,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
+          "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
           "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
           "Own Visa? Mastercard Leans Less On US Shoppers",
           "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
-          "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
-          "Halan taps Modupay to roll out Visa prepaid cards in Egypt"
+          "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International"
         ],
         "conflicting_headlines": [
           "Visa: The Upside Is Already Priced In (Rating Downgrade)"
@@ -48392,11 +48392,11 @@
             "label": "事件催化",
             "status": "partial",
             "score": 54.0,
-            "reason": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
+            "reason": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
             "blocking": false,
             "data": {
               "quality": "weak",
-              "event_type": "earnings_momentum",
+              "event_type": "analyst_upgrade",
               "risk_event_score": 0.0,
               "strong_event_count": 0
             }
@@ -48640,23 +48640,67 @@
         "catalyst_score": 54.0,
         "risk_event_score": 0,
         "headline_count": 18,
-        "primary_headline": "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
-        "primary_event_type": "earnings_momentum",
+        "primary_headline": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+        "primary_event_type": "analyst_upgrade",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 3.47,
-        "catalyst_type": "earnings_momentum",
+        "primary_event_age_hours": 1.3,
+        "catalyst_type": "analyst_upgrade",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
         "strong_event_count": 0,
         "concrete_event_types": [],
         "supporting_events": [
           {
+            "event_type": "analyst_upgrade",
+            "headline": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=98d8e7d35fe193bff492a220f42b70266c0ddf8fd2ea0f064011be09e376ab10",
+            "published_at": "2026-12-30T07:02:29+00:00",
+            "age_hours": 1.3,
+            "score_contribution": 12.5,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "Amazon sends a surprising signal to SpaceX stock investors",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=c8c4ac73768276158a99278d83c5d82ac40a7776d3ffd60020a5e3ca5217816d",
+            "published_at": "2026-12-30T05:03:00+00:00",
+            "age_hours": 3.29,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "earnings_momentum",
+            "headline": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=ba9b1698b3b66c4c48b3ccec8439dab073bc3bfb9b05d943168fe6c6298d153a",
+            "published_at": "2026-12-30T02:26:27+00:00",
+            "age_hours": 5.9,
+            "score_contribution": 10.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=b7322d8b7043e497a1f4fe666235dc2d1aa8b3ccc375517a434da5194351e0c8",
+            "published_at": "2026-12-30T02:05:34+00:00",
+            "age_hours": 6.25,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
             "event_type": "theme_buzz",
             "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=aab7879c28f62afded73f7264bf7aa6d05d70a2f99611a1db9cbb6867324151b",
             "published_at": "2026-12-30T00:30:06+00:00",
-            "age_hours": 3.17,
+            "age_hours": 7.84,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -48667,7 +48711,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=f6bdac4f57504f40ede4d22cdb1bb0bf7e1b927d1ac9ec6c6790ec847e20565d",
             "published_at": "2026-12-30T00:20:02+00:00",
-            "age_hours": 3.33,
+            "age_hours": 8.01,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -48678,7 +48722,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=bf46d65b38055203d53e773dbf2569de6c0dd6939ba3b8d5303d108f995ab3b7",
             "published_at": "2026-12-30T00:12:08+00:00",
-            "age_hours": 3.47,
+            "age_hours": 8.14,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -48689,52 +48733,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6fe0082ed51d0634cfb55202aad55c96be91b540ac98f1c0c95ac48f8d592a93",
             "published_at": "2026-12-29T21:58:34+00:00",
-            "age_hours": 5.69,
+            "age_hours": 10.37,
             "score_contribution": 7.5,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=4dbdf07e446f1144089aa3da83880233410b1feb070002eb29437636fffae124",
-            "published_at": "2026-12-29T21:50:21+00:00",
-            "age_hours": 5.83,
-            "score_contribution": 5.0,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "3 of My Favorite AI Stocks for 2027",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=67dbae71c0b607930d9fad21458745761dfbbffe6af9259d9e09188db4540f58",
-            "published_at": "2026-12-29T21:50:02+00:00",
-            "age_hours": 5.83,
-            "score_contribution": 5.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=b80fde0f51fee5bd0af6f95ad321db60f3132e16af6e8675fae4b525142a18df",
-            "published_at": "2026-12-29T21:07:38+00:00",
-            "age_hours": 6.54,
-            "score_contribution": 5.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Beloved children's retailer shuts some of its California stores",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=92420705a801c190109d3a7f5efad023c11acfea4bdb934af54d81ac633a595c",
-            "published_at": "2026-12-29T20:56:45+00:00",
-            "age_hours": 6.72,
-            "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
           }
@@ -48744,11 +48744,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
-          "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-          "One AI Stock to Buy in 2027 and Hold for Five Years",
-          "Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals",
-          "Oracle Stock Halved, Yet Buying Now May Be Early",
-          "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company"
+          "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+          "Amazon sends a surprising signal to SpaceX stock investors",
+          "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+          "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+          "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’"
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -50428,7 +50428,7 @@
         "primary_headline": "Does Adobe (ADBE) Trade At A Discount After Its AI Push?",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.55,
+        "primary_event_age_hours": 16.22,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -50441,7 +50441,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a0042f2c6c030b543b708c6cbde40f1a57ba0f9c79a982eb2bd225048a3a7d11",
             "published_at": "2026-12-29T21:46:33+00:00",
-            "age_hours": 5.89,
+            "age_hours": 10.57,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -50452,7 +50452,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5d11936372912d7f7a0baccd56b9ff9a417f8c12a44ca8d0174c23188ff883fb",
             "published_at": "2026-12-29T16:07:10+00:00",
-            "age_hours": 11.55,
+            "age_hours": 16.22,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -50463,7 +50463,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ff3ad20a3cd475240c5ea82dbe3df7af67a0836cac614c948b8662c8b0551bc5",
             "published_at": "2026-12-29T14:36:45+00:00",
-            "age_hours": 13.06,
+            "age_hours": 17.73,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -50474,7 +50474,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=ed644529c062fa31d68eb29596bfd10e52b12ffb58a23a7b3a235e16434ee2e0",
             "published_at": "2026-12-29T14:34:02+00:00",
-            "age_hours": 13.1,
+            "age_hours": 17.78,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -50485,7 +50485,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=dfcb11cf6bb12157c73136ca3432fb7266213a7056cc9795a6fb207a83dcbe3a",
             "published_at": "2026-12-29T12:47:26+00:00",
-            "age_hours": 14.88,
+            "age_hours": 19.55,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -50496,7 +50496,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=a30633b19cb423b24bbfd0d53ef35a82f46502b24e25d4af08bcdb97aca5ec71",
             "published_at": "2026-12-29T10:17:20+00:00",
-            "age_hours": 17.38,
+            "age_hours": 22.05,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -50507,8 +50507,8 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=f59e0ac79186db94d21ca36d8a223a93f94a44d0a76edef7a627e8456595eae2",
             "published_at": "2026-12-29T04:29:04+00:00",
-            "age_hours": 23.18,
-            "score_contribution": 5.0,
+            "age_hours": 27.86,
+            "score_contribution": 4.0,
             "strong": false,
             "relevance": "direct"
           },
@@ -50518,7 +50518,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=fc0f99e2b174d9d3fb6f32a90f24d20bc79ab7a1bc68bcb9ace75a59c1511acb",
             "published_at": "2026-12-28T14:05:05+00:00",
-            "age_hours": 37.58,
+            "age_hours": 42.26,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -52225,7 +52225,7 @@
         "primary_headline": "Recursion Pharmaceuticals (RXRX) Stock Still Looks Pricey After Early AI Drug Results",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 26.58,
+        "primary_event_age_hours": 31.25,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "unconfirmed",
         "recent_confirmed_catalyst": false,
@@ -52238,7 +52238,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=c4a4b0f30b6d3a3ec8c7ceec1ad8f4a26205d65cca39b35fbdc8901ed4766439",
             "published_at": "2026-12-29T01:05:35+00:00",
-            "age_hours": 26.58,
+            "age_hours": 31.25,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -52249,7 +52249,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=54ff3d45f40dabdae4e1344b8617bdd6fc6510e95cfd0bcf6e4169decfb5f898",
             "published_at": "2026-12-28T13:16:26+00:00",
-            "age_hours": 38.39,
+            "age_hours": 43.07,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -55653,7 +55653,7 @@
         "primary_headline": "UnitedHealth Group (UNH) Made An Unsolicited Offer For A Care Provider",
         "primary_event_type": "mna_or_strategic_review",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 31.55,
+        "primary_event_age_hours": 36.23,
         "catalyst_type": "mna_or_strategic_review",
         "catalyst_quality": "strong",
         "recent_confirmed_catalyst": true,
@@ -55668,7 +55668,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e75a9b1a854c1eb8fd189a8c4ccb485d1341d4e04060b9f0ce3ffd88bf6bd762",
             "published_at": "2026-12-29T21:30:33+00:00",
-            "age_hours": 6.16,
+            "age_hours": 10.83,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -55679,7 +55679,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=50f287a885cf319b0aa056c0e539ec270e08deba9fad0c6182461b30f21546df",
             "published_at": "2026-12-29T20:05:19+00:00",
-            "age_hours": 7.58,
+            "age_hours": 12.25,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -55690,7 +55690,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=8d640f1ab503622fd8c43c82d30281f7d5b94e2f233d9d2a427983689e312182",
             "published_at": "2026-12-29T19:50:04+00:00",
-            "age_hours": 7.83,
+            "age_hours": 12.51,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
@@ -55701,7 +55701,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=1dd674f991d8531fb101c94b733b1b389c4f4af64b29592642f551ca0d2bab5f",
             "published_at": "2026-12-29T13:57:41+00:00",
-            "age_hours": 13.71,
+            "age_hours": 18.38,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -55712,7 +55712,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=53c730bffe3641cfe1d1f0074b2a3b02e78791374a211d6958e253f0acb7698c",
             "published_at": "2026-12-29T13:41:00+00:00",
-            "age_hours": 13.98,
+            "age_hours": 18.66,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -55723,7 +55723,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=70d50158a0be3d787e9d14abede2d6cd3be98095a33f97b8061288614eaf42c2",
             "published_at": "2026-12-29T10:16:53+00:00",
-            "age_hours": 17.39,
+            "age_hours": 22.06,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -55734,7 +55734,7 @@
             "source": "ChartMill",
             "url": "https://finnhub.io/api/news?id=441da2c45d1bbf1e010d2146f79031722059a7131ebbe09908cf4c9523631b7e",
             "published_at": "2026-12-28T21:51:52+00:00",
-            "age_hours": 29.8,
+            "age_hours": 34.48,
             "score_contribution": 4.0,
             "strong": false,
             "relevance": "provider_related"
@@ -55745,7 +55745,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e2e9ddb435df62bc64a354fb9a86f16d48537ec08a501e581139d2e268dcab1f",
             "published_at": "2026-12-28T21:07:40+00:00",
-            "age_hours": 30.54,
+            "age_hours": 35.22,
             "score_contribution": 8.0,
             "strong": false,
             "relevance": "direct"
@@ -57441,7 +57441,7 @@
         "primary_headline": "ASP.NET to Shopify Migration Guide Released After .NET 8 and .NET 9 End of Support",
         "primary_event_type": "confirmed_business_catalyst",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 9.67,
+        "primary_event_age_hours": 14.34,
         "catalyst_type": "confirmed_business_catalyst",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -57450,11 +57450,22 @@
         "supporting_events": [
           {
             "event_type": "theme_buzz",
+            "headline": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=cfd542808c2fb3d91e3f95c1130d299c91d7cf76b43a56fe2e8ccbe30484161f",
+            "published_at": "2026-12-30T04:28:38+00:00",
+            "age_hours": 3.87,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
             "headline": "After 167%, Palo Alto Networks' Upside Starts Small",
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=231cbee64ac606eb18be0a19c9d12ef0f56dfa151ecdf9c00456c2917ad9bc0e",
             "published_at": "2026-12-29T22:23:19+00:00",
-            "age_hours": 5.28,
+            "age_hours": 9.95,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -57465,7 +57476,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=5bc0478365850e0006f2d6648b8a26afc0a7bfaf4ba3c1c171a853a87137bc3b",
             "published_at": "2026-12-29T22:14:31+00:00",
-            "age_hours": 5.43,
+            "age_hours": 10.1,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -57476,7 +57487,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=e05481a88b9aa6c5e9f3f83c2df13126e2ded15d99c46ec517d8d1f9e4898cc2",
             "published_at": "2026-12-29T22:07:55+00:00",
-            "age_hours": 5.54,
+            "age_hours": 10.21,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -57487,7 +57498,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=6fe0082ed51d0634cfb55202aad55c96be91b540ac98f1c0c95ac48f8d592a93",
             "published_at": "2026-12-29T21:58:34+00:00",
-            "age_hours": 5.69,
+            "age_hours": 10.37,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -57498,7 +57509,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=758bc164b6a5172fd4e20f28ed4bb880d543c4b925b4509ca1e68acca6431363",
             "published_at": "2026-12-29T20:53:00+00:00",
-            "age_hours": 6.78,
+            "age_hours": 11.46,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -57509,7 +57520,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=eb7c615b1d53ce0540a933330edf6ef789bea339887c07a94f65483bdb6c6600",
             "published_at": "2026-12-29T20:15:05+00:00",
-            "age_hours": 7.42,
+            "age_hours": 12.09,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -57520,19 +57531,8 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=75b8add8e9bd4a6fa1334f529c68786a8eabd649d9db2f6c6efc36f3165f682a",
             "published_at": "2026-12-29T19:38:57+00:00",
-            "age_hours": 8.02,
+            "age_hours": 12.69,
             "score_contribution": 7.5,
-            "strong": false,
-            "relevance": "provider_related"
-          },
-          {
-            "event_type": "theme_buzz",
-            "headline": "Is Rigetti Stock A Buy After Its Steep Fall?",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=111683fad1094829dd550a1a09ee92f34a254ac123b77a7ef59cc5aaa8f8dffd",
-            "published_at": "2026-12-29T19:31:56+00:00",
-            "age_hours": 8.14,
-            "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
           }
@@ -57542,11 +57542,11 @@
           "status": "missing"
         },
         "supporting_headlines": [
+          "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
           "After 167%, Palo Alto Networks' Upside Starts Small",
           "Google's Gemini breach: Can AI labs protect their most valuable asset?",
           "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
-          "Oracle Stock Halved, Yet Buying Now May Be Early",
-          "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast"
+          "Oracle Stock Halved, Yet Buying Now May Be Early"
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -59231,7 +59231,7 @@
         "primary_headline": "Vertex Pharmaceuticals: Alyftrek Growth Strengthens The Bull Case",
         "primary_event_type": "regulatory_catalyst",
         "primary_event_source": "SeekingAlpha",
-        "primary_event_age_hours": 18.97,
+        "primary_event_age_hours": 23.64,
         "catalyst_type": "regulatory_catalyst",
         "catalyst_quality": "unconfirmed",
         "recent_confirmed_catalyst": false,
@@ -59244,7 +59244,7 @@
             "source": "SeekingAlpha",
             "url": "https://finnhub.io/api/news?id=6244ca4ad12e2253867187835c8bc517cc48e4a9b73e1c621a5dd38c4024b377",
             "published_at": "2026-12-29T08:41:56+00:00",
-            "age_hours": 18.97,
+            "age_hours": 23.64,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -60935,7 +60935,7 @@
         "primary_headline": "Nvidia Will Move to Recurring Revenue “Just Like Apple Did,” per Brad Gerstner. Its Balance Sheet Pays for the Shift",
         "primary_event_type": "earnings_momentum",
         "primary_event_source": "Yahoo",
-        "primary_event_age_hours": 11.06,
+        "primary_event_age_hours": 15.73,
         "catalyst_type": "earnings_momentum",
         "catalyst_quality": "weak",
         "recent_confirmed_catalyst": false,
@@ -60948,7 +60948,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=9121995b361f3b2f0326f55b0ab372e916c07da5e201502fb3c148515d3beca1",
             "published_at": "2026-12-29T23:23:53+00:00",
-            "age_hours": 4.27,
+            "age_hours": 8.94,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "direct"
@@ -60959,7 +60959,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2",
             "published_at": "2026-12-29T21:48:40+00:00",
-            "age_hours": 5.86,
+            "age_hours": 10.53,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -60970,7 +60970,29 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=cf07a47a3bbec31294721219e3d3cfe47dcd9577417a767b4ad10d851c1bb805",
             "published_at": "2026-12-29T21:37:05+00:00",
-            "age_hours": 6.05,
+            "age_hours": 10.72,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "provider_related"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "Why Yorkville Ives Is Still Bullish on Apple Stock for 2027",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=a8e880155bc517dec02cd01328b62b5700e0e1f47e30682d8e08436d67f01002",
+            "published_at": "2026-12-29T21:14:08+00:00",
+            "age_hours": 11.11,
+            "score_contribution": 5.0,
+            "strong": false,
+            "relevance": "direct"
+          },
+          {
+            "event_type": "theme_buzz",
+            "headline": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027.",
+            "source": "Yahoo",
+            "url": "https://finnhub.io/api/news?id=92704f2ec66e3a29a3f83863f6988cabb9d7d540b97620201cd44ae63ab6a4fd",
+            "published_at": "2026-12-29T19:55:08+00:00",
+            "age_hours": 12.42,
             "score_contribution": 5.0,
             "strong": false,
             "relevance": "provider_related"
@@ -60981,7 +61003,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=1b1fa0dbfbf6ae91055c8878aa4a6f93797d67c44ade9a65dc36e010e46acd6e",
             "published_at": "2026-12-29T19:22:35+00:00",
-            "age_hours": 8.29,
+            "age_hours": 12.97,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "provider_related"
@@ -60992,7 +61014,7 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=0f08dfde3992b828407b4b465ac2491694e6f498e3c9e25244600a372064fdf6",
             "published_at": "2026-12-29T17:50:02+00:00",
-            "age_hours": 9.83,
+            "age_hours": 14.51,
             "score_contribution": 7.5,
             "strong": false,
             "relevance": "direct"
@@ -61003,32 +61025,10 @@
             "source": "Yahoo",
             "url": "https://finnhub.io/api/news?id=2c3e6ec25c8de2bdd63833d9315b93f73872ba97c02efaa65ab4ed3c8b683ce4",
             "published_at": "2026-12-29T16:36:35+00:00",
-            "age_hours": 11.06,
+            "age_hours": 15.73,
             "score_contribution": 10.0,
             "strong": false,
             "relevance": "direct"
-          },
-          {
-            "event_type": "earnings_momentum",
-            "headline": "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=3adb3d020e6b36d717e3ec646307dcb6fc5600a5bb7c3a4af7f6390a3aab7477",
-            "published_at": "2026-12-29T16:16:21+00:00",
-            "age_hours": 11.4,
-            "score_contribution": 10.0,
-            "strong": false,
-            "relevance": "direct"
-          },
-          {
-            "event_type": "earnings_momentum",
-            "headline": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year",
-            "source": "Yahoo",
-            "url": "https://finnhub.io/api/news?id=d17a5fda936ba9999701bab98c3f2606fc548ab4b3445be7d5cd8ea3e4efcdf6",
-            "published_at": "2026-12-29T15:53:41+00:00",
-            "age_hours": 11.77,
-            "score_contribution": 7.5,
-            "strong": false,
-            "relevance": "provider_related"
           }
         ],
         "risk_events": [],
@@ -61039,8 +61039,8 @@
           "HPQ Owners Should Watch Profit Per Share, Not P/E",
           "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
           "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
-          "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
-          "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?"
+          "Why Yorkville Ives Is Still Bullish on Apple Stock for 2027",
+          "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027."
         ],
         "conflicting_headlines": [],
         "news_data_status": "available"
@@ -64038,8 +64038,8 @@
     },
     "Crypto Miners": {
       "sector": "Crypto Miners",
-      "score": 69.62,
-      "level": "mainline",
+      "score": 54.7,
+      "level": "weak",
       "benchmarks": [
         "BTC-USD",
         "RIOT",
@@ -64049,8 +64049,8 @@
     },
     "Crypto Proxy": {
       "sector": "Crypto Proxy",
-      "score": 75.07,
-      "level": "mainline",
+      "score": 60.14,
+      "level": "watch",
       "benchmarks": [
         "BTC-USD",
         "COIN",
@@ -64156,7 +64156,7 @@
   },
   "validation": {
     "version": "validation_scorecard_v2",
-    "generated_at": "2026-12-30T03:40:06.190599+00:00",
+    "generated_at": "2026-12-30T08:20:34.691874+00:00",
     "validation_status": "early_evidence",
     "not_high_precision_warning": "Do not call this high precision until forward validation proves it.",
     "pending_forecasts": 21,
@@ -65467,7 +65467,7 @@
   },
   "model_leaderboard": {
     "version": "stock_model_leaderboard_v1",
-    "generated_at": "2026-12-30T03:40:06.467792+00:00",
+    "generated_at": "2026-12-30T08:20:34.987506+00:00",
     "active_baseline": "stock_radar_baseline_v1",
     "validation_status": "validated",
     "models": [
@@ -65574,7 +65574,7 @@
   },
   "data_quality": {
     "version": "data_quality_report_v1",
-    "generated_at": "2026-12-30T03:40:06.467870+00:00",
+    "generated_at": "2026-12-30T08:20:34.987590+00:00",
     "score": 66,
     "latest_data_date": "2026-12-29",
     "expected_latest_trading_date": "2026-12-29",
@@ -65628,7 +65628,7 @@
   },
   "agency_review": {
     "version": "radar_agency_review_v1",
-    "generated_at": "2026-12-30T03:40:06.470604+00:00",
+    "generated_at": "2026-12-30T08:20:34.990512+00:00",
     "source_framework": "msitarzewski/agency-agents",
     "source_method": "specialist_agents_quality_gates_evidence_review",
     "overall_decision": "观察",
