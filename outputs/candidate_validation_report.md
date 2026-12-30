@@ -2,7 +2,7 @@
 
 - validation_status: `early_evidence`
 - pending_forecasts: `21`
-- completed_next_day_forecasts: `2906`
+- completed_next_day_forecasts: `2907`
 - top5_hit_rate: `0.080065`
 - avg_trigger_condition_return: `0.030069`
-- avg_max_drawdown: `-0.009726`
+- avg_max_drawdown: `-0.009728`
