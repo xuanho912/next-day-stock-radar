@@ -1,6 +1,6 @@
 # 次日高弹性股票雷达日报
 
-- generated_at: `2027-01-01T03:57:07.177270+00:00`
+- generated_at: `2027-01-01T08:46:42.639613+00:00`
 - latest_data_date: `2026-12-31`
 - expected_latest_trading_date: `2026-12-31`
 - data_freshness_status: `partial_fallback`
